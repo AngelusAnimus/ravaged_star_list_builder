@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='UTF-8'?>
-<catalogue xmlns="http://www.battlescribe.net/schema/catalogueSchema" name="Veil-Touched" id="rs000000-0000-4000-8000-000000000002" battleScribeVersion="2.03" gameSystemId="rs000000-0000-4000-8000-000000000001" gameSystemRevision="5" revision="4" library="false">
+<catalogue xmlns="http://www.battlescribe.net/schema/catalogueSchema" name="Veil-Touched" id="rs000000-0000-4000-8000-000000000002" battleScribeVersion="2.03" gameSystemId="rs000000-0000-4000-8000-000000000001" gameSystemRevision="6" revision="5" library="false">
   <entryLinks>
     <entryLink name="Lord Davicus the Afflicted" id="rs000000-0000-4000-8000-000000000535" hidden="false" import="true" targetId="rs000000-0000-4000-8000-000000000404" type="selectionEntry" />
     <entryLink name="Lord Davicus the Corrupted" id="rs000000-0000-4000-8000-000000000536" hidden="false" import="true" targetId="rs000000-0000-4000-8000-00000000040b" type="selectionEntry" />
@@ -108,6 +108,8 @@ Boost 2: Swift and Impact (4)</characteristic>
         <infoLink name="Stun" id="1de1111e-7616-57f2-ad5b-66a90ff48c8f" hidden="false" targetId="rs000000-0000-4000-8000-00000000062e" type="rule" />
         <infoLink name="Swift" id="bce3d6b5-4e33-5c65-9619-54293356933d" hidden="false" targetId="rs000000-0000-4000-8000-00000000062f" type="rule" />
         <infoLink name="Target Coordination (12&quot;)" id="9296f7f5-5e37-583e-ab55-1bc90b5d2e32" hidden="false" targetId="72c9188b-04b2-5068-be7c-f893a9c99eb3" type="rule" />
+      
+        <infoLink name="Unique" id="unique-link-rs000000-0000-4000-8000-000000000404" hidden="false" targetId="9a2e5f8c-7d31-4be9-a629-1c0b4dfe2631" type="rule" />
       </infoLinks>
       <categoryLinks>
         <categoryLink name="Commander" id="rs000000-0000-4000-8000-00000000040a" hidden="false" primary="true" targetId="rs000000-0000-4000-8000-0000000003ec" />
@@ -115,6 +117,9 @@ Boost 2: Swift and Impact (4)</characteristic>
       <costs>
         <cost name="pts" typeId="rs000000-0000-4000-8000-0000000003e8" value="90" />
       </costs>
+      <constraints>
+        <constraint field="selections" scope="roster" value="1.0" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="true" id="unique-max-rs000000-0000-4000-8000-000000000404" type="max" />
+      </constraints>
     </selectionEntry>
     <selectionEntry name="Lord Davicus the Corrupted" id="rs000000-0000-4000-8000-00000000040b" hidden="false" import="true" type="unit">
       <profiles>
@@ -179,6 +184,8 @@ Boost 2: Swift and Impact (4)</characteristic>
         <infoLink name="Short" id="a51b23cf-00bf-5ea8-8d92-d22e1bfc1559" hidden="false" targetId="rs000000-0000-4000-8000-000000000629" type="rule" />
         <infoLink name="Stun" id="49d4ed52-812d-5e88-9c00-49db2a372481" hidden="false" targetId="rs000000-0000-4000-8000-00000000062e" type="rule" />
         <infoLink name="Swift" id="78bdf81a-621e-597e-8f24-598a7bd8282c" hidden="false" targetId="rs000000-0000-4000-8000-00000000062f" type="rule" />
+      
+        <infoLink name="Unique" id="unique-link-rs000000-0000-4000-8000-00000000040b" hidden="false" targetId="9a2e5f8c-7d31-4be9-a629-1c0b4dfe2631" type="rule" />
       </infoLinks>
       <categoryLinks>
         <categoryLink name="Commander" id="rs000000-0000-4000-8000-000000000411" hidden="false" primary="true" targetId="rs000000-0000-4000-8000-0000000003ec" />
@@ -186,6 +193,9 @@ Boost 2: Swift and Impact (4)</characteristic>
       <costs>
         <cost name="pts" typeId="rs000000-0000-4000-8000-0000000003e8" value="95" />
       </costs>
+      <constraints>
+        <constraint field="selections" scope="roster" value="1.0" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="true" id="unique-max-rs000000-0000-4000-8000-00000000040b" type="max" />
+      </constraints>
     </selectionEntry>
     <selectionEntry name="Yisharra, Shepherd of the Damned" id="rs000000-0000-4000-8000-000000000412" hidden="false" import="true" type="unit">
       <profiles>
@@ -265,6 +275,8 @@ Boost 2: Aura of Fear gains Stun, RNG 12", and Nova (4)</characteristic>
         <infoLink name="Short" id="22e46ebe-87b3-5a6d-afff-788be3e1434f" hidden="false" targetId="rs000000-0000-4000-8000-000000000629" type="rule" />
         <infoLink name="Stun" id="e96de776-9572-5eb0-b628-28ceb63029ae" hidden="false" targetId="rs000000-0000-4000-8000-00000000062e" type="rule" />
         <infoLink name="Swift" id="adb9616d-6a5b-5f45-bda3-4f78b829024c" hidden="false" targetId="rs000000-0000-4000-8000-00000000062f" type="rule" />
+      
+        <infoLink name="Unique" id="unique-link-rs000000-0000-4000-8000-000000000412" hidden="false" targetId="9a2e5f8c-7d31-4be9-a629-1c0b4dfe2631" type="rule" />
       </infoLinks>
       <categoryLinks>
         <categoryLink name="Commander" id="rs000000-0000-4000-8000-000000000419" hidden="false" primary="true" targetId="rs000000-0000-4000-8000-0000000003ec" />
@@ -272,6 +284,9 @@ Boost 2: Aura of Fear gains Stun, RNG 12", and Nova (4)</characteristic>
       <costs>
         <cost name="pts" typeId="rs000000-0000-4000-8000-0000000003e8" value="105" />
       </costs>
+      <constraints>
+        <constraint field="selections" scope="roster" value="1.0" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="true" id="unique-max-rs000000-0000-4000-8000-000000000412" type="max" />
+      </constraints>
     </selectionEntry>
     <selectionEntry name="Lord Tyrach" id="rs000000-0000-4000-8000-00000000041a" hidden="false" import="true" type="unit">
       <profiles>
@@ -323,6 +338,8 @@ Boost 2: Melee weapons gain Piercing (7+, 4) and Reaping (7+, 2)</characteristic
         <infoLink name="Reaping (8+, 2)" id="a4b0e9d9-abeb-5cfa-abb1-0a85b359cf22" hidden="false" targetId="076344b9-4758-5ca2-8507-25f73a279ee7" type="rule" />
         <infoLink name="Stun" id="8d73d10c-a3c0-518f-b578-2ca8a481344c" hidden="false" targetId="rs000000-0000-4000-8000-00000000062e" type="rule" />
         <infoLink name="Swift" id="efda5896-1575-5925-b459-3a83992e5e6a" hidden="false" targetId="rs000000-0000-4000-8000-00000000062f" type="rule" />
+      
+        <infoLink name="Unique" id="unique-link-rs000000-0000-4000-8000-00000000041a" hidden="false" targetId="9a2e5f8c-7d31-4be9-a629-1c0b4dfe2631" type="rule" />
       </infoLinks>
       <categoryLinks>
         <categoryLink name="Commander" id="rs000000-0000-4000-8000-00000000041f" hidden="false" primary="true" targetId="rs000000-0000-4000-8000-0000000003ec" />
@@ -330,6 +347,9 @@ Boost 2: Melee weapons gain Piercing (7+, 4) and Reaping (7+, 2)</characteristic
       <costs>
         <cost name="pts" typeId="rs000000-0000-4000-8000-0000000003e8" value="85" />
       </costs>
+      <constraints>
+        <constraint field="selections" scope="roster" value="1.0" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="true" id="unique-max-rs000000-0000-4000-8000-00000000041a" type="max" />
+      </constraints>
     </selectionEntry>
     <selectionEntry name="Lord Tyrach riding Asalian Devourer" id="rs000000-0000-4000-8000-000000000420" hidden="false" import="true" type="unit">
       <profiles>
@@ -418,6 +438,8 @@ Boost 2: Can fight with ALL close combat weapons</characteristic>
         <infoLink name="Short" id="042de888-f135-52db-9950-8746144d6567" hidden="false" targetId="rs000000-0000-4000-8000-000000000629" type="rule" />
         <infoLink name="Stun" id="1c5324e9-9239-59de-bfff-f782a613a6b0" hidden="false" targetId="rs000000-0000-4000-8000-00000000062e" type="rule" />
         <infoLink name="Swift" id="d931c515-d66b-5dad-a9ff-41e6b832872e" hidden="false" targetId="rs000000-0000-4000-8000-00000000062f" type="rule" />
+      
+        <infoLink name="Unique" id="unique-link-rs000000-0000-4000-8000-000000000420" hidden="false" targetId="9a2e5f8c-7d31-4be9-a629-1c0b4dfe2631" type="rule" />
       </infoLinks>
       <categoryLinks>
         <categoryLink name="Commander" id="rs000000-0000-4000-8000-000000000428" hidden="false" primary="true" targetId="rs000000-0000-4000-8000-0000000003ec" />
@@ -425,6 +447,9 @@ Boost 2: Can fight with ALL close combat weapons</characteristic>
       <costs>
         <cost name="pts" typeId="rs000000-0000-4000-8000-0000000003e8" value="175" />
       </costs>
+      <constraints>
+        <constraint field="selections" scope="roster" value="1.0" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="true" id="unique-max-rs000000-0000-4000-8000-000000000420" type="max" />
+      </constraints>
     </selectionEntry>
     <selectionEntry name="Lord Emerath" id="rs000000-0000-4000-8000-000000000429" hidden="false" import="true" type="unit">
       <profiles>
@@ -629,6 +654,8 @@ Boost 2: Fear Me More (Interact Single): All friendly units within 12" that are 
         <infoLink name="Nova (2)" id="c2ca502a-d992-589d-bd00-74985e3fe69b" hidden="false" targetId="fadf2482-5a84-5123-a35d-53eb83bc7597" type="rule" />
         <infoLink name="Short" id="ad6629c9-4e26-51a8-9e37-4acdf831c6bb" hidden="false" targetId="rs000000-0000-4000-8000-000000000629" type="rule" />
         <infoLink name="Stun" id="8ace46af-b66b-5162-9851-b6e6670a0df9" hidden="false" targetId="rs000000-0000-4000-8000-00000000062e" type="rule" />
+      
+        <infoLink name="Unique" id="unique-link-rs000000-0000-4000-8000-000000000438" hidden="false" targetId="9a2e5f8c-7d31-4be9-a629-1c0b4dfe2631" type="rule" />
       </infoLinks>
       <categoryLinks>
         <categoryLink name="Commander" id="rs000000-0000-4000-8000-00000000043e" hidden="false" primary="true" targetId="rs000000-0000-4000-8000-0000000003ec" />
@@ -636,6 +663,9 @@ Boost 2: Fear Me More (Interact Single): All friendly units within 12" that are 
       <costs>
         <cost name="pts" typeId="rs000000-0000-4000-8000-0000000003e8" value="70" />
       </costs>
+      <constraints>
+        <constraint field="selections" scope="roster" value="1.0" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="true" id="unique-max-rs000000-0000-4000-8000-000000000438" type="max" />
+      </constraints>
     </selectionEntry>
     <selectionEntry name="Nikauron Kell" id="rs000000-0000-4000-8000-00000000043f" hidden="false" import="true" type="unit">
       <profiles>
@@ -699,6 +729,8 @@ Boost 2: Eruption of Tentacles (Interact Double): all enemy units within 6" rece
         <infoLink name="Redeploy" id="cb9b9345-b24e-5350-a908-d0bd070d1bb0" hidden="false" targetId="rs000000-0000-4000-8000-000000000626" type="rule" />
         <infoLink name="Short" id="ca122d82-87da-5315-bd7b-1152e6bbfc3b" hidden="false" targetId="rs000000-0000-4000-8000-000000000629" type="rule" />
         <infoLink name="Stun" id="82ea3b12-b702-5324-8e38-9f1edc959921" hidden="false" targetId="rs000000-0000-4000-8000-00000000062e" type="rule" />
+      
+        <infoLink name="Unique" id="unique-link-rs000000-0000-4000-8000-00000000043f" hidden="false" targetId="9a2e5f8c-7d31-4be9-a629-1c0b4dfe2631" type="rule" />
       </infoLinks>
       <categoryLinks>
         <categoryLink name="Commander" id="rs000000-0000-4000-8000-000000000445" hidden="false" primary="true" targetId="rs000000-0000-4000-8000-0000000003ec" />
@@ -706,6 +738,9 @@ Boost 2: Eruption of Tentacles (Interact Double): all enemy units within 6" rece
       <costs>
         <cost name="pts" typeId="rs000000-0000-4000-8000-0000000003e8" value="95" />
       </costs>
+      <constraints>
+        <constraint field="selections" scope="roster" value="1.0" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="true" id="unique-max-rs000000-0000-4000-8000-00000000043f" type="max" />
+      </constraints>
     </selectionEntry>
     <selectionEntry name="Posla Previse" id="rs000000-0000-4000-8000-000000000446" hidden="false" import="true" type="unit">
       <profiles>
@@ -771,6 +806,8 @@ Boost 2: Can use Strahk Unleashed ranged weapon; at the end of this activation t
         <infoLink name="Reaping (8+, 2)" id="d3cdbe7b-5908-5c74-b36e-5e7bf43cfcce" hidden="false" targetId="076344b9-4758-5ca2-8507-25f73a279ee7" type="rule" />
         <infoLink name="Short" id="e4e34671-4977-57c9-9747-4ae8d17fb856" hidden="false" targetId="rs000000-0000-4000-8000-000000000629" type="rule" />
         <infoLink name="Swift" id="755535d8-7f84-5d23-8ab6-cea3f8270968" hidden="false" targetId="rs000000-0000-4000-8000-00000000062f" type="rule" />
+      
+        <infoLink name="Unique" id="unique-link-rs000000-0000-4000-8000-000000000446" hidden="false" targetId="9a2e5f8c-7d31-4be9-a629-1c0b4dfe2631" type="rule" />
       </infoLinks>
       <categoryLinks>
         <categoryLink name="Commander" id="rs000000-0000-4000-8000-00000000044c" hidden="false" primary="true" targetId="rs000000-0000-4000-8000-0000000003ec" />
@@ -778,6 +815,9 @@ Boost 2: Can use Strahk Unleashed ranged weapon; at the end of this activation t
       <costs>
         <cost name="pts" typeId="rs000000-0000-4000-8000-0000000003e8" value="90" />
       </costs>
+      <constraints>
+        <constraint field="selections" scope="roster" value="1.0" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="true" id="unique-max-rs000000-0000-4000-8000-000000000446" type="max" />
+      </constraints>
     </selectionEntry>
     <selectionEntry name="Ija Mar" id="rs000000-0000-4000-8000-00000000044d" hidden="false" import="true" type="unit">
       <profiles>
@@ -841,6 +881,8 @@ Boost 2: Lantern of Regret (ranged) gains Nova (2) and Short</characteristic>
         <infoLink name="Short" id="887e8148-0cff-59ea-9b42-04ce69f3f3ea" hidden="false" targetId="rs000000-0000-4000-8000-000000000629" type="rule" />
         <infoLink name="Sniper" id="1f3db5a1-239b-5462-81d6-1ef62df52773" hidden="false" targetId="rs000000-0000-4000-8000-00000000062b" type="rule" />
         <infoLink name="Stun" id="2609593e-a557-5899-b8ae-fb00edeb70d7" hidden="false" targetId="rs000000-0000-4000-8000-00000000062e" type="rule" />
+      
+        <infoLink name="Unique" id="unique-link-rs000000-0000-4000-8000-00000000044d" hidden="false" targetId="9a2e5f8c-7d31-4be9-a629-1c0b4dfe2631" type="rule" />
       </infoLinks>
       <categoryLinks>
         <categoryLink name="Commander" id="rs000000-0000-4000-8000-000000000453" hidden="false" primary="true" targetId="rs000000-0000-4000-8000-0000000003ec" />
@@ -848,6 +890,9 @@ Boost 2: Lantern of Regret (ranged) gains Nova (2) and Short</characteristic>
       <costs>
         <cost name="pts" typeId="rs000000-0000-4000-8000-0000000003e8" value="80" />
       </costs>
+      <constraints>
+        <constraint field="selections" scope="roster" value="1.0" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="true" id="unique-max-rs000000-0000-4000-8000-00000000044d" type="max" />
+      </constraints>
     </selectionEntry>
     <selectionEntry name="Lord Gustavar" id="rs000000-0000-4000-8000-000000000454" hidden="false" import="true" type="unit">
       <profiles>
