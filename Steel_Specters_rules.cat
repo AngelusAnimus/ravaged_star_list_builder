@@ -1026,7 +1026,8 @@ Boost 2: Swift; Servo Fists gain Reaping (8+, 2)</characteristic>
       </profile>
       <profile name="Special Rules" id="rs000000-0000-4000-8000-000000002127" hidden="false" typeId="rs000000-0000-4000-8000-0000000003eb" typeName="Abilities">
         <characteristics>
-          <characteristic name="Description" typeId="rs000000-0000-4000-8000-0000000003fd">Shield Generator: (Aura) Improve Defense of all friendly units by 1 against ranged attacks within 12&quot;
+          <characteristic name="Description" typeId="rs000000-0000-4000-8000-0000000003fd">Fixed unit composition (5 models): 1 Telrathi Engineer, 2 Small Turrets, 1 Shield Generator, and 1 Large Turret
+Shield Generator: (Aura) Improve Defense of all friendly units by 1 against ranged attacks within 12&quot;
 Shield Generator: (Aura) Worsen ACC of all enemy units by 1 when targeting friendly units with ranged attacks within 12&quot;
 Telrathi Engineer: Heal (MAR Turrets, 2)</characteristic>
         </characteristics>
