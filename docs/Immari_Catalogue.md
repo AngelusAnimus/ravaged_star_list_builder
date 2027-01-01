@@ -24,7 +24,7 @@ The shared system includes the concrete Immari rule variants required for exact-
 - Shared rules and conditional Character/Stealth references are linked.
 - Unique units have clickable Unique rules and roster-wide maximum-one constraints.
 - Yurion Lazgore is available as a Commander without a separate Mercenaries force.
-- Weapon and loadout choices are being implemented incrementally as Builder selections. The IWD Oppressor's one-of-two weapon-array choice and the PL-16 Scout Mechs' one-of-two weapon-package choice have passed owner testing in New Recruit. The IWD Diplomat's corrected one-per-hand weapon selection (revision 10) has passed owner review in New Recruit. The IWD Pacifier's per-attack melee choice is represented as a gameplay-time rule in revision 11, not a roster-time selection.
+- Weapon and loadout choices are being implemented incrementally as Builder selections. The IWD Oppressor's one-of-two weapon-array choice and the PL-16 Scout Mechs' one-of-two weapon-package choice have passed owner testing in New Recruit. The IWD Diplomat's corrected one-per-hand weapon selection (revision 10) has passed owner review in New Recruit. The IWD Pacifier's per-attack melee choice is represented as a gameplay-time rule in revision 11, not a roster-time selection. The project owner confirmed the New Recruit implementation works.
 
 ## Interactive loadout pilot — IWD Oppressor (catalogue revision 7)
 
