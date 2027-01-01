@@ -24,7 +24,7 @@ The shared system includes the concrete Immari rule variants required for exact-
 - Shared rules and conditional Character/Stealth references are linked.
 - Unique units have clickable Unique rules and roster-wide maximum-one constraints.
 - Yurion Lazgore is available as a Commander without a separate Mercenaries force.
-- Weapon and loadout choices are being implemented incrementally as Builder selections. The IWD Oppressor's one-of-two weapon-array choice and the PL-16 Scout Mechs' one-of-two weapon-package choice have passed owner testing in New Recruit. The IWD Diplomat's corrected one-per-hand weapon selection is implemented in revision 10 and awaits a fresh New Recruit check. The Pacifier's conditional melee rules remain to be implemented.
+- Weapon and loadout choices are being implemented incrementally as Builder selections. The IWD Oppressor's one-of-two weapon-array choice and the PL-16 Scout Mechs' one-of-two weapon-package choice have passed owner testing in New Recruit. The IWD Diplomat's corrected one-per-hand weapon selection (revision 10) has passed owner review in New Recruit. The IWD Pacifier's per-attack melee choice is represented as a gameplay-time rule in revision 11, not a roster-time selection.
 
 ## Interactive loadout pilot — IWD Oppressor (catalogue revision 7)
 
@@ -52,7 +52,7 @@ Community clarification established that the Diplomat must take one weapon for e
 
 Each weapon profile and its specific rule links remain attached to its own selectable upgrade entry. The `Right Hand Weapon` group contains the Armor Piercing Cannon and Hellfire Cannon; the `Left Hand Weapon` group contains Diplomatic Immunity and the Focused Precision Laser. Each group has parent-scoped minimum and maximum constraints of one selection, so neither hand can be left empty or assigned both options. The static “Choose two weapons” sentence has been removed from the Special Rules profile because the two Builder groups now represent the legal configuration. The Boost profile remains descriptive; Boost 3's Close Volley / Point Blank effects are not yet modeled as interactive modifiers.
 
-Revision 8's broader choose-two-of-four implementation had passed the initial New Recruit behavior check, but community clarification showed that it did not reflect the faction's actual hand restrictions. Revision 10 corrects that model and awaits a fresh owner test in New Recruit.
+Revision 8's broader choose-two-of-four implementation had passed the initial New Recruit behavior check, but community clarification showed that it did not reflect the faction's actual hand restrictions. Revision 10 corrects that model, and the owner confirmed the corrected hand-selection setup looks good.
 
 
 ## Interactive loadout — IWD PL-16 Scout Mechs (catalogue revision 9)
@@ -65,3 +65,15 @@ The PL-16 Scout Mechs now have a required `Weapon Package` selection group with 
 Each package is a selectable upgrade entry containing both weapon profiles and all corresponding weapon-rule links. The group has parent-scoped minimum and maximum constraints of one selection. The static Weapon Options sentence has been removed from the Special Rules profile. The common unit profile, rules, and Boosts remain on the parent unit; Boost effects themselves are still descriptive rather than interactive modifiers.
 
 This implementation passed static XML, ID uniqueness, and shared-rule reference validation, and the project owner confirmed that the Scout's New Recruit test is successful.
+
+
+## Conditional melee choice — IWD Pacifier (catalogue revision 11)
+
+The Pacifier's source rule allows a tactical choice **before each Close Combat (CC) attack**:
+
+- Either all Melee weapons gain Reaping (7+, 2) for that attack.
+- Or all Melee weapons gain Crushing (7+, 5) and Piercing (7+, 5) for that attack.
+
+This is not represented as a New Recruit selection group. A roster-time choice would lock the Pacifier into one mode for the entire list, which would not match the rule's per-attack timing. Instead, the Special Rules profile retains the choice in explicit language. The three conditional InfoLinks (Reaping, Crushing, and Piercing) have been removed from the Pacifier's parent unit entry so the conditional effects are not presented as permanently active. The base weapon profiles, other unit rules, and Boost text are unchanged.
+
+The catalogue update passed static XML nesting, unique-ID, and regression checks. It awaits owner import and visual review in New Recruit.
