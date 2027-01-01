@@ -1145,7 +1145,7 @@
       "card_back": null,
       "unique": false,
       "unique_name": null,
-      "unit_size": "6-7",
+      "unit_size": 6,
       "base_size": 32,
       "cost": 75
     },
