@@ -108,6 +108,10 @@ def validate(root_dir: Path) -> Report:
             f"{gst_path}: duplicate IDs: {', '.join(sorted(gst_duplicates))}"
         )
     gst_ids = set(gst_ids_list)
+    gst_rule_ids = {
+        node.get("id") for node in gst_root.iter()
+        if local_name(node.tag) == "rule" and node.get("id")
+    }
     gst_id = gst_root.get("id")
     gst_revision = gst_root.get("revision")
     if not gst_id or not gst_revision:
@@ -158,14 +162,20 @@ def validate(root_dir: Path) -> Report:
             )
         cat_ids = set(ids_list)
 
-        # All catalogue entry links must resolve to an entry in this catalogue.
+        # Catalogue entry links must target an entry defined in this catalogue.
+        selection_entry_ids = {
+            node.get("id") for node in descendants_named(cat_root, "selectionEntry")
+            if node.get("id")
+        }
         entry_links = descendants_named(cat_root, "entryLink")
         for link in entry_links:
-            check_reference(report, source, link, "targetId", cat_ids, "entryLink")
+            target_type = link.get("type", "selectionEntry")
+            valid_targets = selection_entry_ids if target_type == "selectionEntry" else cat_ids
+            check_reference(report, source, link, "targetId", valid_targets, "entryLink")
 
-        # Shared rule and category links must resolve to the GST.
+        # InfoLinks must point to shared GST rules; categories must exist in the GST.
         for link in descendants_named(cat_root, "infoLink"):
-            check_reference(report, source, link, "targetId", gst_ids, "infoLink")
+            check_reference(report, source, link, "targetId", gst_rule_ids, "infoLink")
         for link in descendants_named(cat_root, "categoryLink"):
             check_reference(report, source, link, "targetId", gst_ids, "categoryLink")
 
@@ -193,6 +203,7 @@ def validate(root_dir: Path) -> Report:
             profile for profile in descendants_named(cat_root, "profile")
             if profile.get("typeName") == "Weapon"
         ]
+        selection_groups = descendants_named(cat_root, "selectionEntryGroup")
 
         for entry in unit_entries:
             entry_name = entry.get("name", "(unnamed unit)")
@@ -250,6 +261,38 @@ def validate(root_dir: Path) -> Report:
                         f"{source}: Unique unit '{entry_name}' lacks a roster-wide max-one constraint"
                     )
 
+        for group in selection_groups:
+            group_constraints = [
+                constraint
+                for section in children_named(group, "constraints")
+                for constraint in children_named(section, "constraint")
+                if constraint.get("field") == "selections"
+                and constraint.get("scope") == "parent"
+            ]
+            for constraint in group_constraints:
+                try:
+                    float(constraint.get("value", ""))
+                except ValueError:
+                    report.error(
+                        f"{source}: selection group '{group.get('name', \"(unnamed)\")}' "
+                        f"has a non-numeric selection constraint value"
+                    )
+            minimums = [
+                float(constraint.get("value")) for constraint in group_constraints
+                if constraint.get("type") == "min"
+                and constraint.get("value", "").replace(".", "", 1).isdigit()
+            ]
+            maximums = [
+                float(constraint.get("value")) for constraint in group_constraints
+                if constraint.get("type") == "max"
+                and constraint.get("value", "").replace(".", "", 1).isdigit()
+            ]
+            if minimums and maximums and max(minimums) > min(maximums):
+                report.error(
+                    f"{source}: selection group '{group.get('name', \"(unnamed)\")}' "
+                    f"has a minimum greater than its maximum"
+                )
+
         for profile in weapon_profiles:
             names = {
                 characteristic.get("name")
@@ -288,7 +331,8 @@ def validate(root_dir: Path) -> Report:
 
         report.info(
             f"{faction}: revision {revision}; {len(unit_entries)} unit entries; "
-            f"{len(weapon_profiles)} weapon profiles; {len(cat_ids)} unique IDs"
+            f"{len(weapon_profiles)} weapon profiles; {len(selection_groups)} selection groups; "
+            f"{len(cat_ids)} unique IDs"
         )
 
     return report
