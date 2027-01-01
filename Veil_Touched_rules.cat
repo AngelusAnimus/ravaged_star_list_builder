@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='UTF-8'?>
-<catalogue xmlns="http://www.battlescribe.net/schema/catalogueSchema" name="Veil-Touched" id="rs000000-0000-4000-8000-000000000002" battleScribeVersion="2.03" gameSystemId="rs000000-0000-4000-8000-000000000001" gameSystemRevision="10" revision="14" library="false">
+<catalogue xmlns="http://www.battlescribe.net/schema/catalogueSchema" name="Veil-Touched" id="rs000000-0000-4000-8000-000000000002" battleScribeVersion="2.03" gameSystemId="rs000000-0000-4000-8000-000000000001" gameSystemRevision="10" revision="15" library="false">
   <entryLinks>
     <entryLink name="Lord Davicus the Afflicted" id="rs000000-0000-4000-8000-000000000535" hidden="false" import="true" targetId="rs000000-0000-4000-8000-000000000404" type="selectionEntry" />
     <entryLink name="Lord Davicus the Corrupted" id="rs000000-0000-4000-8000-000000000536" hidden="false" import="true" targetId="rs000000-0000-4000-8000-00000000040b" type="selectionEntry" />
@@ -1215,9 +1215,7 @@ Boost 2: Deathrider Cannons gain Assault</characteristic>
         </profile>
         <profile name="Special Rules" id="rs000000-0000-4000-8000-000000000472" hidden="false" typeId="rs000000-0000-4000-8000-0000000003eb" typeName="Abilities">
           <characteristics>
-            <characteristic name="Description" typeId="rs000000-0000-4000-8000-0000000003fd">Bulky (2)
-Option - Harbinger (Banner): Unit gains Leadership 5+ and Fear (6")
-Option - Champion: Unit gains Swift</characteristic>
+            <characteristic name="Description" typeId="rs000000-0000-4000-8000-0000000003fd">Bulky (2)</characteristic>
           </characteristics>
         </profile>
         <profile name="Boosts" id="rs000000-0000-4000-8000-000000000473" hidden="false" typeId="rs000000-0000-4000-8000-0000000003eb" typeName="Abilities">
@@ -1230,13 +1228,11 @@ Boost 2: Shock Assault, Pistols gain Stun</characteristic>
       <infoLinks>
         <infoLink name="Assault" id="aa14472f-7ad0-5bb2-8cdc-cec79a2a06a6" hidden="false" targetId="rs000000-0000-4000-8000-000000000603" type="rule" />
         <infoLink name="Bulky (2)" id="a51fc49f-7ba7-5c0f-b53c-4a3dce70d745" hidden="false" targetId="a52fb7d9-8a34-52b5-9091-47ac3288392d" type="rule" />
-        <infoLink name="Fear (6&quot;)" id="07215739-01a0-5f35-ba3a-5b32bcad7f08" hidden="false" targetId="394b726f-8f8f-5eaf-bdd9-7338fc792e38" type="rule" />
         <infoLink name="Options" id="f4e218ff-26bb-5cb0-a869-b0e57ff41094" hidden="false" targetId="rs000000-0000-4000-8000-00000000061e" type="rule" />
         <infoLink name="Piercing (6+, 3)" id="4dbc8a38-9b6e-521b-9882-e128bd3525ee" hidden="false" targetId="02a5e852-d907-5b13-a15c-ead576a5ad39" type="rule" />
         <infoLink name="Reaping (6+, 2)" id="45dc48ad-a0e4-5f62-a1ef-7cbc34caa057" hidden="false" targetId="1bdcb85a-5bd5-5c75-b9ad-9547674d8ac4" type="rule" />
         <infoLink name="Shock Assault" id="bbd77b2d-0603-5523-8f16-84c8451da1e0" hidden="false" targetId="rs000000-0000-4000-8000-000000000628" type="rule" />
         <infoLink name="Stun" id="dcfa6476-7247-5be5-a7b6-713c88eab2c7" hidden="false" targetId="rs000000-0000-4000-8000-00000000062e" type="rule" />
-        <infoLink name="Swift" id="edf317d1-dcbd-5d67-9de1-5c697cef6e4b" hidden="false" targetId="rs000000-0000-4000-8000-00000000062f" type="rule" />
       </infoLinks>
       <categoryLinks>
         <categoryLink name="Core" id="rs000000-0000-4000-8000-000000000474" hidden="false" primary="true" targetId="rs000000-0000-4000-8000-0000000003ed" />
@@ -1244,6 +1240,41 @@ Boost 2: Shock Assault, Pistols gain Stun</characteristic>
       <costs>
         <cost name="pts" typeId="rs000000-0000-4000-8000-0000000003e8" value="75" />
       </costs>
+    <selectionEntryGroups>
+      <selectionEntryGroup name="Unit Leader" id="rs000000-0000-4000-8000-000000002581" hidden="false" collective="false" import="true">
+        <constraints>
+          <constraint field="selections" scope="parent" value="1.0" percentValue="false" shared="false" includeChildSelections="true" includeChildForces="false" id="rs000000-0000-4000-8000-000000002582" type="min" />
+          <constraint field="selections" scope="parent" value="1.0" percentValue="false" shared="false" includeChildSelections="true" includeChildForces="false" id="rs000000-0000-4000-8000-000000002583" type="max" />
+        </constraints>
+        <selectionEntries>
+            <selectionEntry name="Harbinger (Banner)" id="rs000000-0000-4000-8000-000000002584" hidden="false" collective="false" import="true" type="upgrade">
+              <profiles>
+                <profile name="Leader Option" id="rs000000-0000-4000-8000-000000002585" hidden="false" typeId="rs000000-0000-4000-8000-0000000003eb" typeName="Abilities">
+                  <characteristics>
+                    <characteristic name="Description" typeId="rs000000-0000-4000-8000-0000000003fd">Selected as the unit leader: the unit gains Leadership 5+ and Fear (6&quot;).</characteristic>
+                  </characteristics>
+                </profile>
+              </profiles>
+              <infoLinks>
+                <infoLink name="Fear (6&quot;)" id="rs000000-0000-4000-8000-000000002586" hidden="false" targetId="394b726f-8f8f-5eaf-bdd9-7338fc792e38" type="rule" />
+              </infoLinks>
+            </selectionEntry>
+            <selectionEntry name="Champion" id="rs000000-0000-4000-8000-000000002587" hidden="false" collective="false" import="true" type="upgrade">
+              <profiles>
+                <profile name="Leader Option" id="rs000000-0000-4000-8000-000000002588" hidden="false" typeId="rs000000-0000-4000-8000-0000000003eb" typeName="Abilities">
+                  <characteristics>
+                    <characteristic name="Description" typeId="rs000000-0000-4000-8000-0000000003fd">Selected as the unit leader: the unit gains Swift.</characteristic>
+                  </characteristics>
+                </profile>
+              </profiles>
+              <infoLinks>
+                <infoLink name="Swift" id="rs000000-0000-4000-8000-000000002589" hidden="false" targetId="rs000000-0000-4000-8000-00000000062f" type="rule" />
+              </infoLinks>
+            </selectionEntry>
+        </selectionEntries>
+      </selectionEntryGroup>
+    </selectionEntryGroups>
+    
     </selectionEntry>
     <selectionEntry name="Valkyrs" id="rs000000-0000-4000-8000-000000000475" hidden="false" import="true" type="unit">
       <profiles>
@@ -1280,9 +1311,7 @@ Boost 2: Shock Assault, Pistols gain Stun</characteristic>
         </profile>
         <profile name="Special Rules" id="rs000000-0000-4000-8000-000000000479" hidden="false" typeId="rs000000-0000-4000-8000-0000000003eb" typeName="Abilities">
           <characteristics>
-            <characteristic name="Description" typeId="rs000000-0000-4000-8000-0000000003fd">Bulky (2)
-Option - Harbinger (Banner): Unit gains Leadership 5+ and Fear (6")
-Option - Champion: Unit gains Swift</characteristic>
+            <characteristic name="Description" typeId="rs000000-0000-4000-8000-0000000003fd">Bulky (2)</characteristic>
           </characteristics>
         </profile>
         <profile name="Boosts" id="rs000000-0000-4000-8000-00000000047a" hidden="false" typeId="rs000000-0000-4000-8000-0000000003eb" typeName="Abilities">
@@ -1295,13 +1324,11 @@ Boost 2: Shock Assault, Pistols gain Stun</characteristic>
       <infoLinks>
         <infoLink name="Assault" id="4f6bdc3b-99d4-56a4-9270-b37cd5043fb8" hidden="false" targetId="rs000000-0000-4000-8000-000000000603" type="rule" />
         <infoLink name="Bulky (2)" id="c00fe6d8-bec8-5184-91c7-ecf04f98bc1b" hidden="false" targetId="a52fb7d9-8a34-52b5-9091-47ac3288392d" type="rule" />
-        <infoLink name="Fear (6&quot;)" id="ebb659bf-9878-5af7-9c17-d7ac3928c1f8" hidden="false" targetId="394b726f-8f8f-5eaf-bdd9-7338fc792e38" type="rule" />
         <infoLink name="Options" id="efe30358-2ab9-5aae-9119-5532a6073b1f" hidden="false" targetId="rs000000-0000-4000-8000-00000000061e" type="rule" />
         <infoLink name="Piercing (6+, 3)" id="c33ba65a-dcd7-57db-b5a2-efb00be58223" hidden="false" targetId="02a5e852-d907-5b13-a15c-ead576a5ad39" type="rule" />
         <infoLink name="Reaping (6+, 2)" id="7a96e29d-66c5-5ee7-86d9-c04cb6eb1e6f" hidden="false" targetId="1bdcb85a-5bd5-5c75-b9ad-9547674d8ac4" type="rule" />
         <infoLink name="Shock Assault" id="ea7511e8-fb65-5788-893c-9d333e3aa112" hidden="false" targetId="rs000000-0000-4000-8000-000000000628" type="rule" />
         <infoLink name="Stun" id="0279fd31-6ca5-56c2-b8d9-bf3f51225258" hidden="false" targetId="rs000000-0000-4000-8000-00000000062e" type="rule" />
-        <infoLink name="Swift" id="9397dffe-5ed9-5ed7-9513-da7ea52bcee3" hidden="false" targetId="rs000000-0000-4000-8000-00000000062f" type="rule" />
       </infoLinks>
       <categoryLinks>
         <categoryLink name="Core" id="rs000000-0000-4000-8000-00000000047b" hidden="false" primary="true" targetId="rs000000-0000-4000-8000-0000000003ed" />
@@ -1309,6 +1336,41 @@ Boost 2: Shock Assault, Pistols gain Stun</characteristic>
       <costs>
         <cost name="pts" typeId="rs000000-0000-4000-8000-0000000003e8" value="90" />
       </costs>
+    <selectionEntryGroups>
+      <selectionEntryGroup name="Unit Leader" id="rs000000-0000-4000-8000-00000000258a" hidden="false" collective="false" import="true">
+        <constraints>
+          <constraint field="selections" scope="parent" value="1.0" percentValue="false" shared="false" includeChildSelections="true" includeChildForces="false" id="rs000000-0000-4000-8000-00000000258b" type="min" />
+          <constraint field="selections" scope="parent" value="1.0" percentValue="false" shared="false" includeChildSelections="true" includeChildForces="false" id="rs000000-0000-4000-8000-00000000258c" type="max" />
+        </constraints>
+        <selectionEntries>
+            <selectionEntry name="Harbinger (Banner)" id="rs000000-0000-4000-8000-00000000258d" hidden="false" collective="false" import="true" type="upgrade">
+              <profiles>
+                <profile name="Leader Option" id="rs000000-0000-4000-8000-00000000258e" hidden="false" typeId="rs000000-0000-4000-8000-0000000003eb" typeName="Abilities">
+                  <characteristics>
+                    <characteristic name="Description" typeId="rs000000-0000-4000-8000-0000000003fd">Selected as the unit leader: the unit gains Leadership 5+ and Fear (6&quot;).</characteristic>
+                  </characteristics>
+                </profile>
+              </profiles>
+              <infoLinks>
+                <infoLink name="Fear (6&quot;)" id="rs000000-0000-4000-8000-00000000258f" hidden="false" targetId="394b726f-8f8f-5eaf-bdd9-7338fc792e38" type="rule" />
+              </infoLinks>
+            </selectionEntry>
+            <selectionEntry name="Champion" id="rs000000-0000-4000-8000-000000002590" hidden="false" collective="false" import="true" type="upgrade">
+              <profiles>
+                <profile name="Leader Option" id="rs000000-0000-4000-8000-000000002591" hidden="false" typeId="rs000000-0000-4000-8000-0000000003eb" typeName="Abilities">
+                  <characteristics>
+                    <characteristic name="Description" typeId="rs000000-0000-4000-8000-0000000003fd">Selected as the unit leader: the unit gains Swift.</characteristic>
+                  </characteristics>
+                </profile>
+              </profiles>
+              <infoLinks>
+                <infoLink name="Swift" id="rs000000-0000-4000-8000-000000002592" hidden="false" targetId="rs000000-0000-4000-8000-00000000062f" type="rule" />
+              </infoLinks>
+            </selectionEntry>
+        </selectionEntries>
+      </selectionEntryGroup>
+    </selectionEntryGroups>
+    
     </selectionEntry>
     <selectionEntry name="Enforcers" id="rs000000-0000-4000-8000-00000000047c" hidden="false" import="true" type="unit">
       <profiles>
