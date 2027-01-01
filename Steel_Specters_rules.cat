@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<catalogue xmlns="http://www.battlescribe.net/schema/catalogueSchema" name="Steel Specters" id="rs000000-0000-4000-8000-000000000005" battleScribeVersion="2.03" gameSystemId="rs000000-0000-4000-8000-000000000001" gameSystemRevision="10" revision="2" library="false">
+<catalogue xmlns="http://www.battlescribe.net/schema/catalogueSchema" name="Steel Specters" id="rs000000-0000-4000-8000-000000000005" battleScribeVersion="2.03" gameSystemId="rs000000-0000-4000-8000-000000000001" gameSystemRevision="10" revision="3" library="false">
   <entryLinks>
     <entryLink name="Telrathi Militia Lieutenant" id="rs000000-0000-4000-8000-00000000201a" hidden="false" import="true" targetId="rs000000-0000-4000-8000-000000002000" type="selectionEntry" />
     <entryLink name="Spectral Land Skimmer Marshal" id="rs000000-0000-4000-8000-00000000201b" hidden="false" import="true" targetId="rs000000-0000-4000-8000-000000002001" type="selectionEntry" />
@@ -27,6 +27,7 @@
     <entryLink name="Bladeburn Raidship" id="rs000000-0000-4000-8000-000000002031" hidden="false" import="true" targetId="rs000000-0000-4000-8000-000000002017" type="selectionEntry" />
     <entryLink name="&quot;Cipher&quot; Class Scud-Fighter" id="rs000000-0000-4000-8000-000000002032" hidden="false" import="true" targetId="rs000000-0000-4000-8000-000000002018" type="selectionEntry" />
     <entryLink name="Dragonfly" id="rs000000-0000-4000-8000-000000002033" hidden="false" import="true" targetId="rs000000-0000-4000-8000-000000002019" type="selectionEntry" />
+      <entryLink name="Yurion Lazgore" id="rs000000-0000-4000-8000-000000002620" hidden="false" import="true" targetId="rs000000-0000-4000-8000-000000002600" type="selectionEntry" />
   </entryLinks>
   <sharedSelectionEntries>
     <selectionEntry name="Telrathi Militia Lieutenant" id="rs000000-0000-4000-8000-000000002000" hidden="false" import="true" type="unit">
