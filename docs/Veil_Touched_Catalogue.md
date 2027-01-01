@@ -113,3 +113,8 @@ Both `Enforcers (6)` and `Enforcers (7)` now use a profile-level modifier on the
 The Harbinger option continues to provide Fear (6") and its AP 0 `Gun Butts` profile. The Kingslayer option continues to provide the AP 1 `Gun Butts` profile with Reaping (8+, 2). Both unit sizes retain their required, mutually exclusive Unit Leader selection groups. No shared GST change is required.
 
 Revision 19 passed static checks for XML structure, unique IDs, modifier placement, exact Harbinger child-selection references, and preservation of leader-specific weapon profiles and rule links. It awaits owner testing in New Recruit.
+
+
+## Roster-time choices versus runtime effects
+
+The Builder selection groups in this catalogue represent choices fixed when a roster is constructed, such as alternative weapons and unit leaders. Boosts are determined during play through the activation draw bag, so their effects remain in the descriptive Boosts profiles. Choices made before an individual attack, including the IWD Pacifier's mode, remain gameplay-time instructions and are not locked in when building a roster.
