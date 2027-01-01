@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='UTF-8'?>
-<catalogue xmlns="http://www.battlescribe.net/schema/catalogueSchema" name="Veil-Touched" id="rs000000-0000-4000-8000-000000000002" battleScribeVersion="2.03" gameSystemId="rs000000-0000-4000-8000-000000000001" gameSystemRevision="10" revision="15" library="false">
+<catalogue xmlns="http://www.battlescribe.net/schema/catalogueSchema" name="Veil-Touched" id="rs000000-0000-4000-8000-000000000002" battleScribeVersion="2.03" gameSystemId="rs000000-0000-4000-8000-000000000001" gameSystemRevision="10" revision="16" library="false">
   <entryLinks>
     <entryLink name="Lord Davicus the Afflicted" id="rs000000-0000-4000-8000-000000000535" hidden="false" import="true" targetId="rs000000-0000-4000-8000-000000000404" type="selectionEntry" />
     <entryLink name="Lord Davicus the Corrupted" id="rs000000-0000-4000-8000-000000000536" hidden="false" import="true" targetId="rs000000-0000-4000-8000-00000000040b" type="selectionEntry" />
@@ -16,10 +16,10 @@
     <entryLink name="Vice Lord" id="rs000000-0000-4000-8000-000000000541" hidden="false" import="true" targetId="rs000000-0000-4000-8000-00000000045a" type="selectionEntry" />
     <entryLink name="Vice Lord with Jet Pack" id="rs000000-0000-4000-8000-000000000542" hidden="false" import="true" targetId="rs000000-0000-4000-8000-000000000460" type="selectionEntry" />
     <entryLink name="Delia Graves" id="rs000000-0000-4000-8000-000000000543" hidden="false" import="true" targetId="rs000000-0000-4000-8000-000000000467" type="selectionEntry" />
-    <entryLink name="Valkyrs" id="rs000000-0000-4000-8000-000000000544" hidden="false" import="true" targetId="rs000000-0000-4000-8000-00000000046e" type="selectionEntry" />
-    <entryLink name="Valkyrs" id="rs000000-0000-4000-8000-000000000545" hidden="false" import="true" targetId="rs000000-0000-4000-8000-000000000475" type="selectionEntry" />
-    <entryLink name="Enforcers" id="rs000000-0000-4000-8000-000000000546" hidden="false" import="true" targetId="rs000000-0000-4000-8000-00000000047c" type="selectionEntry" />
-    <entryLink name="Enforcers" id="rs000000-0000-4000-8000-000000000547" hidden="false" import="true" targetId="rs000000-0000-4000-8000-000000000483" type="selectionEntry" />
+    <entryLink name="Valkyrs (6)" id="rs000000-0000-4000-8000-000000000544" hidden="false" import="true" targetId="rs000000-0000-4000-8000-00000000046e" type="selectionEntry" />
+    <entryLink name="Valkyrs (7)" id="rs000000-0000-4000-8000-000000000545" hidden="false" import="true" targetId="rs000000-0000-4000-8000-000000000475" type="selectionEntry" />
+    <entryLink name="Enforcers (6–7)" id="rs000000-0000-4000-8000-000000000546" hidden="false" import="true" targetId="rs000000-0000-4000-8000-00000000047c" type="selectionEntry" />
+    <entryLink name="Enforcers (7)" id="rs000000-0000-4000-8000-000000000547" hidden="false" import="true" targetId="rs000000-0000-4000-8000-000000000483" type="selectionEntry" />
     <entryLink name="Dominiran Sentries" id="rs000000-0000-4000-8000-000000000548" hidden="false" import="true" targetId="rs000000-0000-4000-8000-00000000048a" type="selectionEntry" />
     <entryLink name="Dominiran Fanatics" id="rs000000-0000-4000-8000-000000000549" hidden="false" import="true" targetId="rs000000-0000-4000-8000-000000000490" type="selectionEntry" />
     <entryLink name="Asalian Executioners" id="rs000000-0000-4000-8000-00000000054a" hidden="false" import="true" targetId="rs000000-0000-4000-8000-000000000496" type="selectionEntry" />
@@ -1180,9 +1180,9 @@ Boost 2: Deathrider Cannons gain Assault</characteristic>
         <cost name="pts" typeId="rs000000-0000-4000-8000-0000000003e8" value="90" />
       </costs>
     </selectionEntry>
-    <selectionEntry name="Valkyrs" id="rs000000-0000-4000-8000-00000000046e" hidden="false" import="true" type="unit">
+    <selectionEntry name="Valkyrs (6)" id="rs000000-0000-4000-8000-00000000046e" hidden="false" import="true" type="unit">
       <profiles>
-        <profile name="Valkyrs" id="rs000000-0000-4000-8000-00000000046f" hidden="false" typeId="rs000000-0000-4000-8000-0000000003e9" typeName="Unit">
+        <profile name="Valkyrs (6)" id="rs000000-0000-4000-8000-00000000046f" hidden="false" typeId="rs000000-0000-4000-8000-0000000003e9" typeName="Unit">
           <characteristics>
             <characteristic name="MOV" typeId="rs000000-0000-4000-8000-0000000003f0">6</characteristic>
             <characteristic name="W" typeId="rs000000-0000-4000-8000-0000000003f1">2</characteristic>
@@ -1276,9 +1276,9 @@ Boost 2: Shock Assault, Pistols gain Stun</characteristic>
     </selectionEntryGroups>
     
     </selectionEntry>
-    <selectionEntry name="Valkyrs" id="rs000000-0000-4000-8000-000000000475" hidden="false" import="true" type="unit">
+    <selectionEntry name="Valkyrs (7)" id="rs000000-0000-4000-8000-000000000475" hidden="false" import="true" type="unit">
       <profiles>
-        <profile name="Valkyrs" id="rs000000-0000-4000-8000-000000000476" hidden="false" typeId="rs000000-0000-4000-8000-0000000003e9" typeName="Unit">
+        <profile name="Valkyrs (7)" id="rs000000-0000-4000-8000-000000000476" hidden="false" typeId="rs000000-0000-4000-8000-0000000003e9" typeName="Unit">
           <characteristics>
             <characteristic name="MOV" typeId="rs000000-0000-4000-8000-0000000003f0">6</characteristic>
             <characteristic name="W" typeId="rs000000-0000-4000-8000-0000000003f1">2</characteristic>
@@ -1372,9 +1372,9 @@ Boost 2: Shock Assault, Pistols gain Stun</characteristic>
     </selectionEntryGroups>
     
     </selectionEntry>
-    <selectionEntry name="Enforcers" id="rs000000-0000-4000-8000-00000000047c" hidden="false" import="true" type="unit">
+    <selectionEntry name="Enforcers (6–7)" id="rs000000-0000-4000-8000-00000000047c" hidden="false" import="true" type="unit">
       <profiles>
-        <profile name="Enforcers" id="rs000000-0000-4000-8000-00000000047d" hidden="false" typeId="rs000000-0000-4000-8000-0000000003e9" typeName="Unit">
+        <profile name="Enforcers (6–7)" id="rs000000-0000-4000-8000-00000000047d" hidden="false" typeId="rs000000-0000-4000-8000-0000000003e9" typeName="Unit">
           <characteristics>
             <characteristic name="MOV" typeId="rs000000-0000-4000-8000-0000000003f0">6</characteristic>
             <characteristic name="W" typeId="rs000000-0000-4000-8000-0000000003f1">2</characteristic>
@@ -1436,9 +1436,9 @@ Boost 2: Disintegrators gain Sniper</characteristic>
         <cost name="pts" typeId="rs000000-0000-4000-8000-0000000003e8" value="75" />
       </costs>
     </selectionEntry>
-    <selectionEntry name="Enforcers" id="rs000000-0000-4000-8000-000000000483" hidden="false" import="true" type="unit">
+    <selectionEntry name="Enforcers (7)" id="rs000000-0000-4000-8000-000000000483" hidden="false" import="true" type="unit">
       <profiles>
-        <profile name="Enforcers" id="rs000000-0000-4000-8000-000000000484" hidden="false" typeId="rs000000-0000-4000-8000-0000000003e9" typeName="Unit">
+        <profile name="Enforcers (7)" id="rs000000-0000-4000-8000-000000000484" hidden="false" typeId="rs000000-0000-4000-8000-0000000003e9" typeName="Unit">
           <characteristics>
             <characteristic name="MOV" typeId="rs000000-0000-4000-8000-0000000003f0">6</characteristic>
             <characteristic name="W" typeId="rs000000-0000-4000-8000-0000000003f1">2</characteristic>
