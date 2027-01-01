@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='UTF-8'?>
-<catalogue xmlns="http://www.battlescribe.net/schema/catalogueSchema" name="Immari" id="rs000000-0000-4000-8000-000000000004" battleScribeVersion="2.03" gameSystemId="rs000000-0000-4000-8000-000000000001" gameSystemRevision="8" revision="2" library="false">
+<catalogue xmlns="http://www.battlescribe.net/schema/catalogueSchema" name="Immari" id="rs000000-0000-4000-8000-000000000004" battleScribeVersion="2.03" gameSystemId="rs000000-0000-4000-8000-000000000001" gameSystemRevision="9" revision="3" library="false">
   <entryLinks>
     <entryLink name="General Alaghast Tarkonn" id="rs000000-0000-4000-8000-000000001301" hidden="false" import="true" targetId="rs000000-0000-4000-8000-000000001300" type="selectionEntry" />
     <entryLink name="Colonel Beauburron Trax" id="rs000000-0000-4000-8000-000000001316" hidden="false" import="true" targetId="rs000000-0000-4000-8000-000000001315" type="selectionEntry" />
@@ -93,9 +93,9 @@ Boost 2: Swift, Heavy Impact (2)</characteristic>
         <infoLink name="Target Coordination (12&quot;)" id="rs000000-0000-4000-8000-000000001312" hidden="false" targetId="72c9188b-04b2-5068-be7c-f893a9c99eb3" type="rule" />
         <infoLink name="Unique" id="rs000000-0000-4000-8000-000000001313" hidden="false" targetId="9a2e5f8c-7d31-4be9-a629-1c0b4dfe2631" type="rule" />
       
-        <infoLink name="Stealth" id="bdc01f5f-2049-5615-a1b7-5362702daf8bd" hidden="false" targetId="rs000000-0000-4000-8000-00000000062d" type="rule" />
-        <infoLink name="Stealth (6&quot;)" id="70db01e3-6c50-5fd0-a6dd-16f9bc48fe5e5" hidden="false" targetId="70e0bb7d-4738-515e-a7ec-25085ae703e33" type="rule" />
-        <infoLink name="Stealth (3&quot;)" id="20f3e4d9-ac89-5c5a-a484-9d751f9ff4dbf" hidden="false" targetId="rs000000-0000-4000-8000-00000000110b" type="rule" /></infoLinks>
+        <infoLink name="Stealth" id="bdc01f5f-2049-5615-a1b7-5362702daf8b" hidden="false" targetId="rs000000-0000-4000-8000-00000000062d" type="rule" />
+        <infoLink name="Stealth (6&quot;)" id="c118ed14-f9bf-5c5d-ac76-3e7ac48439e6" hidden="false" targetId="6ca2d4d0-a370-567e-a896-b35b8763cef3" type="rule" />
+        <infoLink name="Stealth (3&quot;)" id="20f3e4d9-ac89-5c5a-a484-9d751f9ff4db" hidden="false" targetId="rs000000-0000-4000-8000-00000000110b" type="rule" /></infoLinks>
       <categoryLinks>
         <categoryLink name="Commander" id="rs000000-0000-4000-8000-000000001314" hidden="false" primary="true" targetId="rs000000-0000-4000-8000-0000000003ec" />
       </categoryLinks>
@@ -166,9 +166,9 @@ Boost 2: Forge Hammer gains Reaping (8+, 2)</characteristic>
         <infoLink name="Swift" id="rs000000-0000-4000-8000-000000001324" hidden="false" targetId="rs000000-0000-4000-8000-00000000062f" type="rule" />
         <infoLink name="Unique" id="rs000000-0000-4000-8000-000000001325" hidden="false" targetId="9a2e5f8c-7d31-4be9-a629-1c0b4dfe2631" type="rule" />
       
-        <infoLink name="Stealth" id="68cf32cd-770f-5c3e-a9cf-df65586260cab" hidden="false" targetId="rs000000-0000-4000-8000-00000000062d" type="rule" />
-        <infoLink name="Stealth (6&quot;)" id="69579d35-2e75-586d-a6cb-8ea0d7eadd9ef" hidden="false" targetId="70e0bb7d-4738-515e-a7ec-25085ae703e33" type="rule" />
-        <infoLink name="Stealth (3&quot;)" id="e07f790f-bb12-5333-af26-a44a7e21b0c0d" hidden="false" targetId="rs000000-0000-4000-8000-00000000110b" type="rule" /></infoLinks>
+        <infoLink name="Stealth" id="68cf32cd-770f-5c3e-a9cf-df65586260ca" hidden="false" targetId="rs000000-0000-4000-8000-00000000062d" type="rule" />
+        <infoLink name="Stealth (6&quot;)" id="65a0b91a-1032-5a11-a3fa-044d26adcdf9" hidden="false" targetId="6ca2d4d0-a370-567e-a896-b35b8763cef3" type="rule" />
+        <infoLink name="Stealth (3&quot;)" id="e07f790f-bb12-5333-af26-a44a7e21b0c0" hidden="false" targetId="rs000000-0000-4000-8000-00000000110b" type="rule" /></infoLinks>
       <categoryLinks>
         <categoryLink name="Commander" id="rs000000-0000-4000-8000-000000001326" hidden="false" primary="true" targetId="rs000000-0000-4000-8000-0000000003ec" />
       </categoryLinks>
@@ -252,9 +252,9 @@ Boost 2: Gentle Persuader (Concentrated Shot) gains Sniper and Precision</charac
         <infoLink name="Sniper" id="rs000000-0000-4000-8000-000000001339" hidden="false" targetId="rs000000-0000-4000-8000-00000000062b" type="rule" />
         <infoLink name="Unique" id="rs000000-0000-4000-8000-00000000133a" hidden="false" targetId="9a2e5f8c-7d31-4be9-a629-1c0b4dfe2631" type="rule" />
       
-        <infoLink name="Stealth" id="32295766-92b9-50d5-acb7-3294e708f563c" hidden="false" targetId="rs000000-0000-4000-8000-00000000062d" type="rule" />
-        <infoLink name="Stealth (6&quot;)" id="47aa7c7e-d4c7-53f5-a6e5-ab736f1f4bb90" hidden="false" targetId="70e0bb7d-4738-515e-a7ec-25085ae703e33" type="rule" />
-        <infoLink name="Stealth (3&quot;)" id="c9105756-ee61-587f-a468-34b8e1bb6b30c" hidden="false" targetId="rs000000-0000-4000-8000-00000000110b" type="rule" /></infoLinks>
+        <infoLink name="Stealth" id="32295766-92b9-50d5-acb7-3294e708f563" hidden="false" targetId="rs000000-0000-4000-8000-00000000062d" type="rule" />
+        <infoLink name="Stealth (6&quot;)" id="b4e0e27f-bd07-5254-abc2-6dc57c7e3d2b" hidden="false" targetId="6ca2d4d0-a370-567e-a896-b35b8763cef3" type="rule" />
+        <infoLink name="Stealth (3&quot;)" id="c9105756-ee61-587f-a468-34b8e1bb6b30" hidden="false" targetId="rs000000-0000-4000-8000-00000000110b" type="rule" /></infoLinks>
       <categoryLinks>
         <categoryLink name="Commander" id="rs000000-0000-4000-8000-00000000133b" hidden="false" primary="true" targetId="rs000000-0000-4000-8000-0000000003ec" />
       </categoryLinks>
@@ -332,9 +332,9 @@ Boost 2: Forge Sword gains Reaping (8+, 3) and Stun</characteristic>
         <infoLink name="Swift" id="rs000000-0000-4000-8000-00000000134f" hidden="false" targetId="rs000000-0000-4000-8000-00000000062f" type="rule" />
         <infoLink name="Unique" id="rs000000-0000-4000-8000-000000001350" hidden="false" targetId="9a2e5f8c-7d31-4be9-a629-1c0b4dfe2631" type="rule" />
       
-        <infoLink name="Stealth" id="da0e5e1d-b3f8-5a07-ae1b-e94c56f118723" hidden="false" targetId="rs000000-0000-4000-8000-00000000062d" type="rule" />
-        <infoLink name="Stealth (6&quot;)" id="e66874c5-9977-5e2b-aeba-43f3d81e12f17" hidden="false" targetId="70e0bb7d-4738-515e-a7ec-25085ae703e33" type="rule" />
-        <infoLink name="Stealth (3&quot;)" id="7038f21f-8bf4-5095-aeb9-ef0976d2afbf5" hidden="false" targetId="rs000000-0000-4000-8000-00000000110b" type="rule" /></infoLinks>
+        <infoLink name="Stealth" id="da0e5e1d-b3f8-5a07-ae1b-e94c56f11872" hidden="false" targetId="rs000000-0000-4000-8000-00000000062d" type="rule" />
+        <infoLink name="Stealth (6&quot;)" id="1f89814a-d100-56e0-aa90-1d8e2d07c145" hidden="false" targetId="6ca2d4d0-a370-567e-a896-b35b8763cef3" type="rule" />
+        <infoLink name="Stealth (3&quot;)" id="7038f21f-8bf4-5095-aeb9-ef0976d2afbf" hidden="false" targetId="rs000000-0000-4000-8000-00000000110b" type="rule" /></infoLinks>
       <categoryLinks>
         <categoryLink name="Commander" id="rs000000-0000-4000-8000-000000001351" hidden="false" primary="true" targetId="rs000000-0000-4000-8000-0000000003ec" />
       </categoryLinks>
@@ -411,9 +411,9 @@ Bulky (2)</characteristic>
         <infoLink name="Reaping (8+, 2)" id="rs000000-0000-4000-8000-000000001361" hidden="false" targetId="076344b9-4758-5ca2-8507-25f73a279ee7" type="rule" />
         <infoLink name="Stun" id="rs000000-0000-4000-8000-000000001362" hidden="false" targetId="rs000000-0000-4000-8000-00000000062e" type="rule" />
       
-        <infoLink name="Stealth" id="ff031756-b4e8-5cd2-ad35-d327e3f7556f0" hidden="false" targetId="rs000000-0000-4000-8000-00000000062d" type="rule" />
-        <infoLink name="Stealth (6&quot;)" id="39d8d0ee-41d3-5582-a53a-c5d6686467484" hidden="false" targetId="70e0bb7d-4738-515e-a7ec-25085ae703e33" type="rule" />
-        <infoLink name="Stealth (3&quot;)" id="b6f4e0c6-3107-5220-a09f-c883e05909a78" hidden="false" targetId="rs000000-0000-4000-8000-00000000110b" type="rule" /></infoLinks>
+        <infoLink name="Stealth" id="ff031756-b4e8-5cd2-ad35-d327e3f7556f" hidden="false" targetId="rs000000-0000-4000-8000-00000000062d" type="rule" />
+        <infoLink name="Stealth (6&quot;)" id="2a78050f-b9e6-5ffa-afbb-ecaa725c85fa" hidden="false" targetId="6ca2d4d0-a370-567e-a896-b35b8763cef3" type="rule" />
+        <infoLink name="Stealth (3&quot;)" id="b6f4e0c6-3107-5220-a09f-c883e05909a7" hidden="false" targetId="rs000000-0000-4000-8000-00000000110b" type="rule" /></infoLinks>
       <categoryLinks>
         <categoryLink name="Commander" id="rs000000-0000-4000-8000-000000001363" hidden="false" primary="true" targetId="rs000000-0000-4000-8000-0000000003ec" />
       </categoryLinks>
@@ -475,9 +475,9 @@ Boost 2: Can use Remote Pilot on a Scout Mech even if that unit has been chosen 
         <infoLink name="Heal (Armored, 5)" id="rs000000-0000-4000-8000-00000000136e" hidden="false" targetId="rs000000-0000-4000-8000-000000001a02" type="rule" />
         <infoLink name="Piercing (8+, 3)" id="rs000000-0000-4000-8000-00000000136f" hidden="false" targetId="bba2b453-b611-5417-a26c-f7b975bde9f8" type="rule" />
       
-        <infoLink name="Stealth" id="41ad8321-d3a0-5778-aef8-bdc499220f5cb" hidden="false" targetId="rs000000-0000-4000-8000-00000000062d" type="rule" />
-        <infoLink name="Stealth (6&quot;)" id="f5eeb029-21b7-5e0f-a155-f8c81242cfb8f" hidden="false" targetId="70e0bb7d-4738-515e-a7ec-25085ae703e33" type="rule" />
-        <infoLink name="Stealth (3&quot;)" id="d23bb00b-8fba-5bad-a57f-3abe37ea0f12d" hidden="false" targetId="rs000000-0000-4000-8000-00000000110b" type="rule" /></infoLinks>
+        <infoLink name="Stealth" id="41ad8321-d3a0-5778-aef8-bdc499220f5c" hidden="false" targetId="rs000000-0000-4000-8000-00000000062d" type="rule" />
+        <infoLink name="Stealth (6&quot;)" id="8897df5e-b0ee-5c43-af9f-5a396f6a813b" hidden="false" targetId="6ca2d4d0-a370-567e-a896-b35b8763cef3" type="rule" />
+        <infoLink name="Stealth (3&quot;)" id="d23bb00b-8fba-5bad-a57f-3abe37ea0f12" hidden="false" targetId="rs000000-0000-4000-8000-00000000110b" type="rule" /></infoLinks>
       <categoryLinks>
         <categoryLink name="Commander" id="rs000000-0000-4000-8000-000000001370" hidden="false" primary="true" targetId="rs000000-0000-4000-8000-0000000003ec" />
       </categoryLinks>
@@ -542,9 +542,9 @@ Boost 2: Target Lock (36"), Target Coordination (36")</characteristic>
         <infoLink name="Target Coordination (36&quot;)" id="rs000000-0000-4000-8000-00000000137d" hidden="false" targetId="rs000000-0000-4000-8000-000000001a0e" type="rule" />
         <infoLink name="Target Lock (36&quot;)" id="rs000000-0000-4000-8000-00000000137e" hidden="false" targetId="rs000000-0000-4000-8000-000000001a0f" type="rule" />
       
-        <infoLink name="Stealth" id="07fcc6bf-fcb6-5214-a3ab-80e872220b0d1" hidden="false" targetId="rs000000-0000-4000-8000-00000000062d" type="rule" />
-        <infoLink name="Stealth (6&quot;)" id="8e269ac3-950f-5a98-aa8d-f8a7b7e75a659" hidden="false" targetId="70e0bb7d-4738-515e-a7ec-25085ae703e33" type="rule" />
-        <infoLink name="Stealth (3&quot;)" id="3c826cb9-1b49-53ae-a85b-650b15813dbfb" hidden="false" targetId="rs000000-0000-4000-8000-00000000110b" type="rule" /></infoLinks>
+        <infoLink name="Stealth" id="07fcc6bf-fcb6-5214-a3ab-80e872220b0d" hidden="false" targetId="rs000000-0000-4000-8000-00000000062d" type="rule" />
+        <infoLink name="Stealth (6&quot;)" id="736854f4-bd4b-5329-aa05-a7d0cc711d32" hidden="false" targetId="6ca2d4d0-a370-567e-a896-b35b8763cef3" type="rule" />
+        <infoLink name="Stealth (3&quot;)" id="3c826cb9-1b49-53ae-a85b-650b15813dbf" hidden="false" targetId="rs000000-0000-4000-8000-00000000110b" type="rule" /></infoLinks>
       <categoryLinks>
         <categoryLink name="Commander" id="rs000000-0000-4000-8000-00000000137f" hidden="false" primary="true" targetId="rs000000-0000-4000-8000-0000000003ec" />
       </categoryLinks>
@@ -597,9 +597,9 @@ Boost 2: Swift</characteristic>
         <infoLink name="Piercing (8+, 4)" id="rs000000-0000-4000-8000-000000001389" hidden="false" targetId="384f3c90-9dde-5958-9449-d116267fc667" type="rule" />
         <infoLink name="Swift" id="rs000000-0000-4000-8000-00000000138a" hidden="false" targetId="rs000000-0000-4000-8000-00000000062f" type="rule" />
       
-        <infoLink name="Stealth" id="a36491e7-1710-5ef0-ae96-7e59fe15eef45" hidden="false" targetId="rs000000-0000-4000-8000-00000000062d" type="rule" />
-        <infoLink name="Stealth (6&quot;)" id="12e33c5b-024a-5877-ab5a-2d523526dc5bd" hidden="false" targetId="70e0bb7d-4738-515e-a7ec-25085ae703e33" type="rule" />
-        <infoLink name="Stealth (3&quot;)" id="54586691-2a39-545c-a731-efa99255d6017" hidden="false" targetId="rs000000-0000-4000-8000-00000000110b" type="rule" /></infoLinks>
+        <infoLink name="Stealth" id="a36491e7-1710-5ef0-ae96-7e59fe15eef4" hidden="false" targetId="rs000000-0000-4000-8000-00000000062d" type="rule" />
+        <infoLink name="Stealth (6&quot;)" id="920faf6c-eba7-5c65-abc2-38154e2c0486" hidden="false" targetId="6ca2d4d0-a370-567e-a896-b35b8763cef3" type="rule" />
+        <infoLink name="Stealth (3&quot;)" id="54586691-2a39-545c-a731-efa99255d601" hidden="false" targetId="rs000000-0000-4000-8000-00000000110b" type="rule" /></infoLinks>
       <categoryLinks>
         <categoryLink name="Commander" id="rs000000-0000-4000-8000-00000000138b" hidden="false" primary="true" targetId="rs000000-0000-4000-8000-0000000003ec" />
       </categoryLinks>
@@ -655,9 +655,9 @@ Boost 2: Inspiring (24"), Fear (12"), Unyielding Banner gains Crushing (8+, 4)</
         <infoLink name="Rallying (24&quot;)" id="rs000000-0000-4000-8000-000000001398" hidden="false" targetId="rs000000-0000-4000-8000-000000001a0c" type="rule" />
         <infoLink name="Stun" id="rs000000-0000-4000-8000-000000001399" hidden="false" targetId="rs000000-0000-4000-8000-00000000062e" type="rule" />
       
-        <infoLink name="Stealth" id="9527576c-9d76-56b4-a60e-3594448ccba26" hidden="false" targetId="rs000000-0000-4000-8000-00000000062d" type="rule" />
-        <infoLink name="Stealth (6&quot;)" id="643a1fc0-c233-5e93-a125-1c908b1ea773e" hidden="false" targetId="70e0bb7d-4738-515e-a7ec-25085ae703e33" type="rule" />
-        <infoLink name="Stealth (3&quot;)" id="8b613f3c-344c-5918-addd-68f6412fcf996" hidden="false" targetId="rs000000-0000-4000-8000-00000000110b" type="rule" /></infoLinks>
+        <infoLink name="Stealth" id="9527576c-9d76-56b4-a60e-3594448ccba2" hidden="false" targetId="rs000000-0000-4000-8000-00000000062d" type="rule" />
+        <infoLink name="Stealth (6&quot;)" id="3235804d-a9f0-5225-a8b8-1ad551deb143" hidden="false" targetId="6ca2d4d0-a370-567e-a896-b35b8763cef3" type="rule" />
+        <infoLink name="Stealth (3&quot;)" id="8b613f3c-344c-5918-addd-68f6412fcf99" hidden="false" targetId="rs000000-0000-4000-8000-00000000110b" type="rule" /></infoLinks>
       <categoryLinks>
         <categoryLink name="Commander" id="rs000000-0000-4000-8000-00000000139a" hidden="false" primary="true" targetId="rs000000-0000-4000-8000-0000000003ec" />
       </categoryLinks>
