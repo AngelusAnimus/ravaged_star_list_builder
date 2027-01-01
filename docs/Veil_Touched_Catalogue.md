@@ -2,7 +2,7 @@
 
 ## Canonical New Recruit files
 
-- Catalogue: `Veil_Touched_rules.cat` — revision 14.
+- Catalogue: `Veil_Touched_rules.cat` — revision 15.
 - Shared game system: `Ravaged_Star.gst` — revision 10.
 - Source data: `data/Veil_Touched.json`.
 
@@ -57,3 +57,16 @@ The Asalian Devourer keeps `Maw and Claws` as a permanently equipped common weap
 The common `Maw and Claws` profile (RNG M, ATT 3, ACC 3, AP 2, DMG 3; Reaping (7+, 2)) remains on the parent unit because it is included in both configurations. The Lash Tendrils option has the shared Anti-Armor (7+) and Piercing (7+, 3) links, plus Short and Assault on its ranged profile. The Plasma Cannon option has Stun, Anti-Armor (7+), Piercing (7+, 3), Ignores Cover, and Blast. The static “Choose one” configuration sentence was removed from the Special Rules profile.
 
 The Boosts profile remains descriptive and unchanged. This update passed static catalogue integrity checks, and owner testing confirmed the configuration choices and common Maw and Claws profile display correctly.
+
+## Unit leader options — Valkyrs (catalogue revision 15)
+
+Both Valkyrs unit-size entries (6 models and 7 models) have a required `Unit Leader` selection group. The shared `Options` rule explains that the unit leader must be chosen before deployment and determines which passive bonus the unit receives. The Builder therefore requires exactly one choice:
+
+- `Harbinger (Banner)`: the unit gains Fear (6") and uses Leadership 5+.
+- `Champion`: the unit gains Swift.
+
+The conditional Fear (6") and Swift rule links have been moved from the parent unit to their respective selectable leader options. The shared `Options` rule remains on the parent. The static “Option - ...” lines were removed from the Special Rules profile.
+
+New Recruit's catalogue selection structure cannot dynamically modify the parent unit's LD characteristic based on the selected option. The Valkyrs Unit profile therefore retains its source/base LD value of 6; the Harbinger option's selected `Leader Option` profile explicitly records that Leadership becomes 5+. The selected option should be checked on the roster and Pretty Cards so this limitation remains clear to players.
+
+The implementation passed static XML structure, unique-ID, rule-target, and selection-constraint checks. It awaits owner testing in New Recruit.
