@@ -62,3 +62,8 @@ Each unit marked Unique in the currently published Gorkog and Veil-Touched catal
 - A roster-scoped maximum of one selection in the New Recruit catalogue.
 
 The source-data audit also found four Unique Immari units and Yurion Lazgore in Mercenaries. These will receive the same InfoLink and roster limit when those catalogues are built. No Steel Specters units are marked Unique in the current JSON.
+
+
+## Character / Stealth rule-link update — shared system revision 8
+
+Character-bearing units now link to the generic Stealth rule and its conditional Stealth (6") and Stealth (3") variants. The existing Gorkog Stealth (12") and Stealth (3") definitions also have their range values correctly substituted in both sentences.
