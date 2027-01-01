@@ -56,4 +56,4 @@ The Asalian Devourer keeps `Maw and Claws` as a permanently equipped common weap
 
 The common `Maw and Claws` profile (RNG M, ATT 3, ACC 3, AP 2, DMG 3; Reaping (7+, 2)) remains on the parent unit because it is included in both configurations. The Lash Tendrils option has the shared Anti-Armor (7+) and Piercing (7+, 3) links, plus Short and Assault on its ranged profile. The Plasma Cannon option has Stun, Anti-Armor (7+), Piercing (7+, 3), Ignores Cover, and Blast. The static “Choose one” configuration sentence was removed from the Special Rules profile.
 
-The Boosts profile remains descriptive and unchanged. This update passed static catalogue integrity checks and awaits owner testing in New Recruit.
+The Boosts profile remains descriptive and unchanged. This update passed static catalogue integrity checks, and owner testing confirmed the configuration choices and common Maw and Claws profile display correctly.
