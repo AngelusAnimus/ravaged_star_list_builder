@@ -13,7 +13,7 @@ The faction catalogues all reference shared system revision 10:
 | Faction | Catalogue file | Catalogue revision |
 |---|---|---:|
 | Gorkog | `Gorkog_rules.cat` | 9 |
-| Veil-Touched | `Veil_Touched_rules.cat` | 15 |
+| Veil-Touched | `Veil_Touched_rules.cat` | 16 |
 | Immari | `Immari_rules.cat` | 10 |
 | Steel Specters | `Steel_Specters_rules.cat` | 3 |
 
@@ -32,7 +32,7 @@ Yurion Lazgore is included in each faction catalogue as a Unique Commander merce
 
 All four faction catalogues and the cross-faction Yurion Lazgore integration have been imported and tested by the project owner.
 
-Interactive loadout implementation has begun in Immari. The IWD Oppressor's Anti-Infantry Array / Anti-Vehicle Array choice (catalogue revision 7) has passed owner testing in New Recruit, including roster behavior and Pretty Cards. The IWD Diplomat's corrected one-weapon-per-hand selection (revision 10) has passed owner review, replacing the earlier, overly permissive choose-two-of-four model. The PL-16 Scout Mechs' one-of-two weapon-package selection (revision 9) has passed owner testing. The IWD Pacifier's choice-before-each-CC-attack rule is represented descriptively in catalogue revision 11 rather than as a fixed roster selection. The project owner confirmed it works in New Recruit. The first Veil-Touched interactive loadout, VTAT Carnage's required one-of-two main weapon selection (revision 12), has passed owner testing in New Recruit, including Builder selection and Pretty Cards. Oathborne's independent melee and ranged weapon selections (revision 13) have passed owner testing in New Recruit. The Asalian Devourer's one-of-two weapon configuration (revision 14) has passed owner testing in New Recruit. Valkyrs' mutually exclusive Unit Leader selection (revision 15) is now implemented for both the 6-model and 7-model entries and awaits owner testing.
+Interactive loadout implementation has begun in Immari. The IWD Oppressor's Anti-Infantry Array / Anti-Vehicle Array choice (catalogue revision 7) has passed owner testing in New Recruit, including roster behavior and Pretty Cards. The IWD Diplomat's corrected one-weapon-per-hand selection (revision 10) has passed owner review, replacing the earlier, overly permissive choose-two-of-four model. The PL-16 Scout Mechs' one-of-two weapon-package selection (revision 9) has passed owner testing. The IWD Pacifier's choice-before-each-CC-attack rule is represented descriptively in catalogue revision 11 rather than as a fixed roster selection. The project owner confirmed it works in New Recruit. The first Veil-Touched interactive loadout, VTAT Carnage's required one-of-two main weapon selection (revision 12), has passed owner testing in New Recruit, including Builder selection and Pretty Cards. Oathborne's independent melee and ranged weapon selections (revision 13) have passed owner testing in New Recruit. The Asalian Devourer's one-of-two weapon configuration (revision 14) has passed owner testing in New Recruit. Valkyrs' mutually exclusive Unit Leader selection (revision 15) is implemented for both unit sizes. Revision 16 labels the duplicate-size entries clearly as Valkyrs (6), Valkyrs (7), Enforcers (6–7), and Enforcers (7); the lower-cost Enforcers entry retains the source's 6–7 model range.
 
 ## Maintenance conventions
 
