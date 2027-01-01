@@ -115,6 +115,10 @@ The Harbinger option continues to provide Fear (6") and its AP 0 `Gun Butts` pro
 Revision 19 passed static checks for XML structure, unique IDs, modifier placement, exact Harbinger child-selection references, and preservation of leader-specific weapon profiles and rule links. It awaits owner testing in New Recruit.
 
 
+## Presentation notes
+
+`Dominiran Sentries` and `Dominiran Fanatics` have empty `special_rules` objects in the detailed JSON. They intentionally omit a unit-level Special Rules profile rather than showing an empty placeholder; their weapon-specific rules remain on their weapon profiles.
+
 ## Roster-time choices versus runtime effects
 
 The Builder selection groups in this catalogue represent choices fixed when a roster is constructed, such as alternative weapons and unit leaders. Boosts are determined during play through the activation draw bag, so their effects remain in the descriptive Boosts profiles. Choices made before an individual attack, including the IWD Pacifier's mode, remain gameplay-time instructions and are not locked in when building a roster.
