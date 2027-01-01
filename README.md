@@ -36,6 +36,8 @@ Roster-time selections are implemented where the unit must be configured when bu
 
 The Gorkog and Steel Specters weapon-selection audit found no additional confirmed roster-time weapon choices requiring interactive Builder groups. Spectral Soldiers choose ammunition when activated. MAR Turrets have a fixed five-model composition (1 Telrathi Engineer, 2 Small Turrets, 1 Shield Generator, and 1 Large Turret), now stated in the Steel Specters catalogue.
 
+The reusable XML validator and GitHub Actions workflow are in place. The initial automated run completed successfully against all four catalogues, checking revisions, IDs, cross-file references, unit and weapon profile fields, Boosts/Special Rules presentation, Unique limits, top-level unit links, and selection-group constraint ranges.
+
 ## Roster-time choices versus runtime effects
 
 The army builder represents the configuration a player must settle when constructing a roster. It does not simulate the tabletop game.
