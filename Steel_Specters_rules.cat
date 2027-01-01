@@ -1814,5 +1814,80 @@ Boost 2: Redeploy</characteristic>
         <cost name="pts" typeId="rs000000-0000-4000-8000-0000000003e8" value="120" />
       </costs>
     </selectionEntry>
+  
+    <selectionEntry name="Yurion Lazgore" id="rs000000-0000-4000-8000-000000002600" hidden="false" import="true" type="unit">
+      <profiles>
+        <profile name="Yurion Lazgore" id="rs000000-0000-4000-8000-000000002601" hidden="false" typeId="rs000000-0000-4000-8000-0000000003e9" typeName="Unit">
+          <characteristics>
+            <characteristic name="MOV" typeId="rs000000-0000-4000-8000-0000000003f0">6</characteristic>
+            <characteristic name="W" typeId="rs000000-0000-4000-8000-0000000003f1">8</characteristic>
+            <characteristic name="DEF" typeId="rs000000-0000-4000-8000-0000000003f2">5</characteristic>
+            <characteristic name="LD" typeId="rs000000-0000-4000-8000-0000000003f3">4</characteristic>
+            <characteristic name="Models" typeId="rs000000-0000-4000-8000-0000000003f4">1</characteristic>
+            <characteristic name="Base Size" typeId="rs000000-0000-4000-8000-0000000003f5">40</characteristic>
+            <characteristic name="Unique" typeId="rs000000-0000-4000-8000-0000000003f6">Yes</characteristic>
+          </characteristics>
+        </profile>
+        <profile name="Experimental Sentry Arms" id="rs000000-0000-4000-8000-000000002602" hidden="false" typeId="rs000000-0000-4000-8000-0000000003ea" typeName="Weapon">
+          <characteristics>
+            <characteristic name="RNG" typeId="rs000000-0000-4000-8000-0000000003f7">4</characteristic>
+            <characteristic name="ATT" typeId="rs000000-0000-4000-8000-0000000003f8">4</characteristic>
+            <characteristic name="ACC" typeId="rs000000-0000-4000-8000-0000000003f9">4</characteristic>
+            <characteristic name="AP" typeId="rs000000-0000-4000-8000-0000000003fa">2</characteristic>
+            <characteristic name="DMG" typeId="rs000000-0000-4000-8000-0000000003fb">2</characteristic>
+            <characteristic name="Special Rules" typeId="rs000000-0000-4000-8000-0000000003fc">Assault</characteristic>
+          </characteristics>
+        </profile>
+        <profile name="Prototype Selisteel Battle Axe" id="rs000000-0000-4000-8000-000000002603" hidden="false" typeId="rs000000-0000-4000-8000-0000000003ea" typeName="Weapon">
+          <characteristics>
+            <characteristic name="RNG" typeId="rs000000-0000-4000-8000-0000000003f7">M</characteristic>
+            <characteristic name="ATT" typeId="rs000000-0000-4000-8000-0000000003f8">4</characteristic>
+            <characteristic name="ACC" typeId="rs000000-0000-4000-8000-0000000003f9">3</characteristic>
+            <characteristic name="AP" typeId="rs000000-0000-4000-8000-0000000003fa">2</characteristic>
+            <characteristic name="DMG" typeId="rs000000-0000-4000-8000-0000000003fb">3</characteristic>
+            <characteristic name="Special Rules" typeId="rs000000-0000-4000-8000-0000000003fc">Stun; Reaping (8+, 2); Piercing (8+, 4)</characteristic>
+          </characteristics>
+        </profile>
+        <profile name="Special Rules" id="rs000000-0000-4000-8000-000000002604" hidden="false" typeId="rs000000-0000-4000-8000-0000000003eb" typeName="Abilities">
+          <characteristics>
+            <characteristic name="Description" typeId="rs000000-0000-4000-8000-0000000003fd">Unique
+Bulky (2)
+Heal (Armored, 5)
+Character
+Can be included in any faction; takes up a Commander slot</characteristic>
+          </characteristics>
+        </profile>
+        <profile name="Boosts" id="rs000000-0000-4000-8000-000000002605" hidden="false" typeId="rs000000-0000-4000-8000-0000000003eb" typeName="Abilities">
+          <characteristics>
+            <characteristic name="Description" typeId="rs000000-0000-4000-8000-0000000003fd">Boost 1: (Aura) All Large Armored and Huge Armored units within 12" gain Swift and Fear (6")
+Boost 2: (Aura) All Large Armored and Huge Armored units within 12" improve the Accuracy and AP of all weapons by 1</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <infoLinks>
+        <infoLink name="Assault" id="rs000000-0000-4000-8000-000000002606" hidden="false" targetId="rs000000-0000-4000-8000-000000000603" type="rule" />
+        <infoLink name="Bulky (2)" id="rs000000-0000-4000-8000-000000002607" hidden="false" targetId="a52fb7d9-8a34-52b5-9091-47ac3288392d" type="rule" />
+        <infoLink name="Character" id="rs000000-0000-4000-8000-000000002608" hidden="false" targetId="rs000000-0000-4000-8000-000000000609" type="rule" />
+        <infoLink name="Fear (6&quot;)" id="rs000000-0000-4000-8000-000000002609" hidden="false" targetId="394b726f-8f8f-5eaf-bdd9-7338fc792e38" type="rule" />
+        <infoLink name="Heal (Armored, 5)" id="rs000000-0000-4000-8000-00000000260a" hidden="false" targetId="rs000000-0000-4000-8000-000000001a02" type="rule" />
+        <infoLink name="Piercing (8+, 4)" id="rs000000-0000-4000-8000-00000000260b" hidden="false" targetId="384f3c90-9dde-5958-9449-d116267fc667" type="rule" />
+        <infoLink name="Reaping (8+, 2)" id="rs000000-0000-4000-8000-00000000260c" hidden="false" targetId="076344b9-4758-5ca2-8507-25f73a279ee7" type="rule" />
+        <infoLink name="Stealth" id="rs000000-0000-4000-8000-00000000260d" hidden="false" targetId="rs000000-0000-4000-8000-00000000062d" type="rule" />
+        <infoLink name="Stealth (3&quot;)" id="rs000000-0000-4000-8000-00000000260e" hidden="false" targetId="rs000000-0000-4000-8000-00000000110b" type="rule" />
+        <infoLink name="Stealth (6&quot;)" id="rs000000-0000-4000-8000-00000000260f" hidden="false" targetId="6ca2d4d0-a370-567e-a896-b35b8763cef3" type="rule" />
+        <infoLink name="Stun" id="rs000000-0000-4000-8000-000000002610" hidden="false" targetId="rs000000-0000-4000-8000-00000000062e" type="rule" />
+        <infoLink name="Swift" id="rs000000-0000-4000-8000-000000002611" hidden="false" targetId="rs000000-0000-4000-8000-00000000062f" type="rule" />
+        <infoLink name="Unique" id="rs000000-0000-4000-8000-000000002612" hidden="false" targetId="9a2e5f8c-7d31-4be9-a629-1c0b4dfe2631" type="rule" />
+      </infoLinks>
+      <categoryLinks>
+        <categoryLink name="Commander" id="rs000000-0000-4000-8000-000000002613" hidden="false" primary="true" targetId="rs000000-0000-4000-8000-0000000003ec" />
+      </categoryLinks>
+      <costs>
+        <cost name="pts" typeId="rs000000-0000-4000-8000-0000000003e8" value="95" />
+      </costs>
+      <constraints>
+        <constraint field="selections" scope="roster" value="1.0" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="true" id="unique-max-rs000000-0000-4000-8000-000000002600" type="max" />
+      </constraints>
+    </selectionEntry>
   </sharedSelectionEntries>
 </catalogue>
