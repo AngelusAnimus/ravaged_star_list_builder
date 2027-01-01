@@ -36,4 +36,9 @@ Where names or values differ, the catalogue follows the detailed JSON source. Th
 - Unique units have clickable Unique rules and roster-wide maximum-one constraints.
 - Character units include the conditional Stealth links.
 - Yurion Lazgore is available as a Commander without a separate Mercenaries force.
-- Weapon and loadout choices are currently descriptive text, not enforced Builder selections.
+- The weapon-selection review found no confirmed roster-time weapon choices that require interactive Builder groups. Effects selected through runtime Boosts or other in-game timing remain descriptive rather than becoming roster selections.
+
+
+## Runtime effects and Boosts
+
+Boosts are determined during play through the activation draw bag. Their effects remain descriptive in the Boosts profile; they are not modeled as permanent weapon rules or roster-time selections. The same principle applies to choices made during activation or an individual attack.
