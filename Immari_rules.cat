@@ -1492,10 +1492,10 @@ Boost 3: All Ranged Weapons gain Close Volley, but lose Point Blank (if they hav
         <cost name="pts" typeId="rs000000-0000-4000-8000-0000000003e8" value="100" />
       </costs>
       <selectionEntryGroups>
-        <selectionEntryGroup name="Weapon Selection" id="rs000000-0000-4000-8000-00000000253a" hidden="false" collective="false" import="true">
+        <selectionEntryGroup name="Weapon Selection" id="rs000000-0000-4000-8000-00000000254b" hidden="false" collective="false" import="true">
           <constraints>
-            <constraint field="selections" scope="parent" value="2.0" percentValue="false" shared="false" includeChildSelections="true" includeChildForces="false" id="rs000000-0000-4000-8000-00000000253b" type="min" />
-            <constraint field="selections" scope="parent" value="2.0" percentValue="false" shared="false" includeChildSelections="true" includeChildForces="false" id="rs000000-0000-4000-8000-00000000253c" type="max" />
+            <constraint field="selections" scope="parent" value="2.0" percentValue="false" shared="false" includeChildSelections="true" includeChildForces="false" id="rs000000-0000-4000-8000-00000000254c" type="min" />
+            <constraint field="selections" scope="parent" value="2.0" percentValue="false" shared="false" includeChildSelections="true" includeChildForces="false" id="rs000000-0000-4000-8000-00000000254d" type="max" />
           </constraints>
           <selectionEntries>
             <selectionEntry name="Diplomatic Immunity" id="rs000000-0000-4000-8000-00000000253d" hidden="false" collective="false" import="true" type="upgrade">
