@@ -59,3 +59,8 @@ The core-rulebook Character special rule references Stealth (6") and Stealth (3"
 
 
 Character/Stealth link fix is now paired with shared system revision 9. The rulebook Character entry has a concrete Stealth (6") definition, and Character units link to Stealth, Stealth (6"), and Stealth (3").
+
+
+## Shared system revision 10 alignment
+
+The shared system now includes the Steel Specters concrete rule variants (Heal target/value variants, Piercing (9+, 1), Reaping (9+, 3), and Stealth (18")). This catalogue's gameSystemRevision has been advanced to 10; no faction unit data was otherwise changed in this alignment commit.
