@@ -2,7 +2,7 @@
 
 ## Canonical New Recruit files
 
-- Catalogue: `Veil_Touched_rules.cat` — revision 18.
+- Catalogue: `Veil_Touched_rules.cat` — revision 19.
 - Shared game system: `Ravaged_Star.gst` — revision 10.
 - Source data: `data/Veil_Touched.json`.
 
@@ -93,7 +93,7 @@ Both `Enforcers (6)` and `Enforcers (7)` now have a required `Unit Leader` selec
 
 The parent unit retains the shared `Options` rule, but no longer shows Fear (6") or Reaping (8+, 2) as permanently active. Gun Butts are nested under the selected leader option so the weapon profile reflects the Champion's AP and special rule change. The shared Disintegrators profile is unchanged.
 
-As with Valkyrs, the Enforcers Unit profile retains LD 6 because the catalogue selection mechanism cannot dynamically change that parent characteristic. The Harbinger option's selected Leader Option profile records the effective Leadership 5+.
+At revision 17, the Enforcers Unit profile still displayed LD 6 for both leaders; revision 19 replaces that limitation with a conditional profile modifier, described below.
 
 The lower-cost Enforcers source entry has been corrected from a 6–7 model range to exactly 6 models, following the project owner's explicit unit-size decision. The separate 7-model entry remains unchanged at 90 points.
 
@@ -104,3 +104,12 @@ Revision 17 passed static XML structure, unique-ID, rule-target, profile-placeme
 Both `Valkyrs (6)` and `Valkyrs (7)` now use a profile-level modifier on the Unit profile's LD characteristic. The modifier checks whether that entry's `Harbinger (Banner)` child selection is present; if so, LD is set to `5+`. With `Champion` selected, the modifier is inactive and the base LD `6` remains.
 
 This moves the Leadership difference from description-only text into the actual Unit profile characteristic. The Harbinger option still carries Fear (6") as its conditional rule link. No shared GST changes are required.
+
+
+## Conditional Enforcers Leadership modifier (catalogue revision 19)
+
+Both `Enforcers (6)` and `Enforcers (7)` now use a profile-level modifier on the Unit profile's LD characteristic, matching the implementation used for Valkyrs in revision 18. Each modifier checks for that entry's own `Harbinger (Banner)` child selection and sets LD to `5+`. When `Kingslayer (Champion)` is selected, the modifier is inactive and the base LD `6` remains.
+
+The Harbinger option continues to provide Fear (6") and its AP 0 `Gun Butts` profile. The Kingslayer option continues to provide the AP 1 `Gun Butts` profile with Reaping (8+, 2). Both unit sizes retain their required, mutually exclusive Unit Leader selection groups. No shared GST change is required.
+
+Revision 19 passed static checks for XML structure, unique IDs, modifier placement, exact Harbinger child-selection references, and preservation of leader-specific weapon profiles and rule links. It awaits owner testing in New Recruit.
