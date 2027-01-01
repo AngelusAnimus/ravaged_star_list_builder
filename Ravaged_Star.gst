@@ -1,6 +1,6 @@
 <?xml version='1.0' encoding='UTF-8'?>
-<gameSystem xmlns="http://www.battlescribe.net/schema/gameSystemSchema" name="Ravaged Star" id="rs000000-0000-4000-8000-000000000001" battleScribeVersion="2.03" revision="2">
-  <readme>Ravaged Star homebrew game system. Revision 2 adds the complete Universal Special Rules glossary as shared rules. Faction catalogues should link each unit to the universal rules it uses with infoLinks of type="rule". In New Recruit, use the PDF/print export rule options to include linked rule descriptions. Unit-specific abilities and boosts remain in faction catalogues.</readme>
+<gameSystem xmlns="http://www.battlescribe.net/schema/gameSystemSchema" name="Ravaged Star" id="rs000000-0000-4000-8000-000000000001" battleScribeVersion="2.03" revision="3">
+  <readme>Ravaged Star homebrew game system. Revision 3 retains the canonical Universal Special Rules and adds exact-name shared-rule entries for concrete parameterized variants found in faction profiles. Faction catalogues should link each displayed keyword variant to its exact-name shared rule using infoLinks of type="rule". The card-data spelling "Poisoned (X+)" is supported as an alias of the core-rulebook Poison rule. Unit-specific abilities and boosts remain in faction catalogues.</readme>
   <publications>
     <publication name="Ravaged Star community data (Veil-Touched v0.9.2)" id="rs000000-0000-4000-8000-0000000003fe" publisherUrl="https://ravagedstar.com" />
     <publication name="Ravaged Star Core Rulebook" id="rs000000-0000-4000-8000-0000000005f0" publisherUrl="https://ravagedstar.com" />
@@ -282,6 +282,281 @@ If a model with this rule is destroyed, before removing the Transport, disembark
     </rule>
     <rule name="Auras" id="rs000000-0000-4000-8000-000000000635" hidden="false">
       <description>Some special rules have (Aura) in their description. A unit is affected by an Aura while one or more models are in range of the unit’s leader with the Aura. A unit is never affected by its own Aura. A unit with an Aura that is shaken has that Aura disabled while they are shaken.</description>
+    </rule>
+    <rule name="Anti-Armor (7+)" id="8c77c404-306a-58df-9a25-5038cd39e0ac" hidden="false">
+      <description>All Accuracy tests of 7+ that succeed cannot have their AP values worsened by the Armored special rule.</description>
+    </rule>
+    <rule name="Anti-Armor (8+)" id="be3d5976-9859-580f-a9fc-96f6130c7e30" hidden="false">
+      <description>All Accuracy tests of 8+ that succeed cannot have their AP values worsened by the Armored special rule.</description>
+    </rule>
+    <rule name="Anti-Armor (9+)" id="2ddd1bc5-4a49-5219-b139-61f2018547b6" hidden="false">
+      <description>All Accuracy tests of 9+ that succeed cannot have their AP values worsened by the Armored special rule.</description>
+    </rule>
+    <rule name="Armored (1)" id="6a0c5499-e76b-5485-8ab6-315ce634844f" hidden="false">
+      <description>Worsen the AP of any weapons that target this unit by 1, to a minimum of 0.</description>
+    </rule>
+    <rule name="Armored (2)" id="15ae9a3b-f4c6-51bb-ac9e-d070fea26015" hidden="false">
+      <description>Worsen the AP of any weapons that target this unit by 2, to a minimum of 0.</description>
+    </rule>
+    <rule name="Armored (3)" id="01f3e7da-d623-51f5-a3e2-5930d1013b16" hidden="false">
+      <description>Worsen the AP of any weapons that target this unit by 3, to a minimum of 0.</description>
+    </rule>
+    <rule name="Battle Synergy (12&quot;)" id="5f36a9eb-3882-5b4f-84f5-5ae884849a0c" hidden="false">
+      <description>(Aura) Friendly units within 12” improve the Accuracy of their melee weapons by 1.</description>
+    </rule>
+    <rule name="Bulky (2)" id="a52fb7d9-8a34-52b5-9091-47ac3288392d" hidden="false">
+      <description>Counts as 2 models for the purposes of transports.</description>
+    </rule>
+    <rule name="Bulky (3)" id="302ca9fd-6f15-52ee-b08c-74c3e823da16" hidden="false">
+      <description>Counts as 3 models for the purposes of transports.</description>
+    </rule>
+    <rule name="Crushing (7+, 3)" id="ba5706b6-638e-56b7-85e3-9095969f2f76" hidden="false">
+      <description>All Accuracy tests of 7+ that succeed increase their Damage stat to 3.
+
+This will often end up with some of the attacks having a different damage stat than some of the other attacks. When this happens, the attacker can choose the order in which the attacks are resolved but must group all the same types of damage together.
+
+Example: After rolling the attacks, the attackers get 3 hits at Damage 2 and 2 hits at Damage 4. The attacker can choose to have the defender roll the Defense test on either the 2 Damage 4 hits first or the 3 Damage 2 hits first.</description>
+    </rule>
+    <rule name="Crushing (8+, 4)" id="0c02a9c1-1982-5ef3-a596-893a82e4c9e9" hidden="false">
+      <description>All Accuracy tests of 8+ that succeed increase their Damage stat to 4.
+
+This will often end up with some of the attacks having a different damage stat than some of the other attacks. When this happens, the attacker can choose the order in which the attacks are resolved but must group all the same types of damage together.
+
+Example: After rolling the attacks, the attackers get 3 hits at Damage 2 and 2 hits at Damage 4. The attacker can choose to have the defender roll the Defense test on either the 2 Damage 4 hits first or the 3 Damage 2 hits first.</description>
+    </rule>
+    <rule name="Crushing (8+, 5)" id="2b3c333d-7af0-5043-987b-625536ec46dc" hidden="false">
+      <description>All Accuracy tests of 8+ that succeed increase their Damage stat to 5.
+
+This will often end up with some of the attacks having a different damage stat than some of the other attacks. When this happens, the attacker can choose the order in which the attacks are resolved but must group all the same types of damage together.
+
+Example: After rolling the attacks, the attackers get 3 hits at Damage 2 and 2 hits at Damage 4. The attacker can choose to have the defender roll the Defense test on either the 2 Damage 4 hits first or the 3 Damage 2 hits first.</description>
+    </rule>
+    <rule name="Explodes (3&quot;)" id="9d8b8eb8-29f4-5c35-a0be-1d8e58193259" hidden="false">
+      <description>When a model from this unit is destroyed, before removing the model roll a number of d10s equal to the Wounds of that model.
+
+For every 9+, all other units within 3” that are visible to the exploding model (and any embarked units if this unit has the Transport special rule) suffer an automatic hit at Damage 1 and AP 1 that has the Ignores Cover special rule.
+
+If the exploding model has the Large special rule, increase the AP to 2.
+
+If the exploding model has the Huge special rule, increase the Damage to 2 and the AP to 2.</description>
+    </rule>
+    <rule name="Explodes (6&quot;)" id="2f9c26b0-c2b8-52e0-aaee-cb02faaaa36e" hidden="false">
+      <description>When a model from this unit is destroyed, before removing the model roll a number of d10s equal to the Wounds of that model.
+
+For every 9+, all other units within 6” that are visible to the exploding model (and any embarked units if this unit has the Transport special rule) suffer an automatic hit at Damage 1 and AP 1 that has the Ignores Cover special rule.
+
+If the exploding model has the Large special rule, increase the AP to 2.
+
+If the exploding model has the Huge special rule, increase the Damage to 2 and the AP to 2.</description>
+    </rule>
+    <rule name="Fear (12&quot;)" id="c66796dc-ac0a-5ead-92a1-ff26ea7230d4" hidden="false">
+      <description>(Aura) Enemy units within 12” worsen their Leadership by 2.</description>
+    </rule>
+    <rule name="Fear (6&quot;)" id="394b726f-8f8f-5eaf-bdd9-7338fc792e38" hidden="false">
+      <description>(Aura) Enemy units within 6” worsen their Leadership by 2.</description>
+    </rule>
+    <rule name="Heavy Impact (1)" id="22df972d-8c07-5574-9f0a-5970660b86a5" hidden="false">
+      <description>This model counts as having the Impact (1) special rule, but each hit counts as having Damage 2 and AP 2.</description>
+    </rule>
+    <rule name="Heavy Impact (2)" id="40ac09f1-af7a-5dbb-97aa-9339125eb3ca" hidden="false">
+      <description>This model counts as having the Impact (2) special rule, but each hit counts as having Damage 2 and AP 2.</description>
+    </rule>
+    <rule name="Heavy Impact (3)" id="45e2a1f0-b525-5e73-a8fa-4bf328abf7ba" hidden="false">
+      <description>This model counts as having the Impact (3) special rule, but each hit counts as having Damage 2 and AP 2.</description>
+    </rule>
+    <rule name="Heavy Impact (5)" id="35a902d7-1576-5004-be41-23c454a62b2a" hidden="false">
+      <description>This model counts as having the Impact (5) special rule, but each hit counts as having Damage 2 and AP 2.</description>
+    </rule>
+    <rule name="Impact (1)" id="ae5c0efc-05a4-5ff5-a2ff-e934f79c271b" hidden="false">
+      <description>After completing a Charge or a Bulldoze action this model deals 1 automatic hits with a Damage of 1 and AP of 0 to one of the following:
+
+• One enemy unit engaged with this unit.
+
+• One enemy unit that was displaced or bulldozed by this unit.
+
+In either case the player controlling the unit with this special rule is the one who decides which unit is hit (if there are two or more units to choose from).
+
+Designer's Note: This can cause the target unit to become shaken before any Close Combat attacks are made. This is intended and should trigger rules such as Shock Assault.</description>
+    </rule>
+    <rule name="Impact (2)" id="8508ce2d-23fc-576e-97ca-a0eec144c788" hidden="false">
+      <description>After completing a Charge or a Bulldoze action this model deals 2 automatic hits with a Damage of 1 and AP of 0 to one of the following:
+
+• One enemy unit engaged with this unit.
+
+• One enemy unit that was displaced or bulldozed by this unit.
+
+In either case the player controlling the unit with this special rule is the one who decides which unit is hit (if there are two or more units to choose from).
+
+Designer's Note: This can cause the target unit to become shaken before any Close Combat attacks are made. This is intended and should trigger rules such as Shock Assault.</description>
+    </rule>
+    <rule name="Impact (3)" id="a897bb80-19b5-5dda-a537-04acf4b0adf2" hidden="false">
+      <description>After completing a Charge or a Bulldoze action this model deals 3 automatic hits with a Damage of 1 and AP of 0 to one of the following:
+
+• One enemy unit engaged with this unit.
+
+• One enemy unit that was displaced or bulldozed by this unit.
+
+In either case the player controlling the unit with this special rule is the one who decides which unit is hit (if there are two or more units to choose from).
+
+Designer's Note: This can cause the target unit to become shaken before any Close Combat attacks are made. This is intended and should trigger rules such as Shock Assault.</description>
+    </rule>
+    <rule name="Impact (4)" id="79c7ac67-4068-5bfb-992b-57afde28395e" hidden="false">
+      <description>After completing a Charge or a Bulldoze action this model deals 4 automatic hits with a Damage of 1 and AP of 0 to one of the following:
+
+• One enemy unit engaged with this unit.
+
+• One enemy unit that was displaced or bulldozed by this unit.
+
+In either case the player controlling the unit with this special rule is the one who decides which unit is hit (if there are two or more units to choose from).
+
+Designer's Note: This can cause the target unit to become shaken before any Close Combat attacks are made. This is intended and should trigger rules such as Shock Assault.</description>
+    </rule>
+    <rule name="Impact (5)" id="185cbb54-2435-5230-b2f2-96d2246eba05" hidden="false">
+      <description>After completing a Charge or a Bulldoze action this model deals 5 automatic hits with a Damage of 1 and AP of 0 to one of the following:
+
+• One enemy unit engaged with this unit.
+
+• One enemy unit that was displaced or bulldozed by this unit.
+
+In either case the player controlling the unit with this special rule is the one who decides which unit is hit (if there are two or more units to choose from).
+
+Designer's Note: This can cause the target unit to become shaken before any Close Combat attacks are made. This is intended and should trigger rules such as Shock Assault.</description>
+    </rule>
+    <rule name="Impact (6)" id="2bc7af15-a9cb-55a4-95df-f79e4743d215" hidden="false">
+      <description>After completing a Charge or a Bulldoze action this model deals 6 automatic hits with a Damage of 1 and AP of 0 to one of the following:
+
+• One enemy unit engaged with this unit.
+
+• One enemy unit that was displaced or bulldozed by this unit.
+
+In either case the player controlling the unit with this special rule is the one who decides which unit is hit (if there are two or more units to choose from).
+
+Designer's Note: This can cause the target unit to become shaken before any Close Combat attacks are made. This is intended and should trigger rules such as Shock Assault.</description>
+    </rule>
+    <rule name="Inspiring (12&quot;)" id="687ae43c-d592-573a-8bb3-d04405bbe8e3" hidden="false">
+      <description>(Aura) Friendly units within 12” ignore any negative modifiers to their Leadership.</description>
+    </rule>
+    <rule name="Inspiring (6&quot;)" id="f21e0c0e-8133-5120-bf7b-457362e88e2c" hidden="false">
+      <description>(Aura) Friendly units within 6” ignore any negative modifiers to their Leadership.</description>
+    </rule>
+    <rule name="Multi-fire (2)" id="309d542a-c1c0-505b-8674-9e79cd8fab1a" hidden="false">
+      <description>When using the Shoot action this unit may choose 2 weapons per model to fire instead of just one. If the weapons have different profiles, resolve each weapon separately.</description>
+    </rule>
+    <rule name="Nova (2)" id="fadf2482-5a84-5123-a35d-53eb83bc7597" hidden="false">
+      <description>When firing this weapon, it can be fired at up to 2 enemy units within range. Resolve each attack separately.
+
+Designer's Note: These attacks are not “split” between targets, but instead are each a new attack against each target, using the full number of attacks, and all modifiers for each attack.</description>
+    </rule>
+    <rule name="Nova (4)" id="37f7e452-95f5-5cc1-85bf-d46437b9eac5" hidden="false">
+      <description>When firing this weapon, it can be fired at up to 4 enemy units within range. Resolve each attack separately.
+
+Designer's Note: These attacks are not “split” between targets, but instead are each a new attack against each target, using the full number of attacks, and all modifiers for each attack.</description>
+    </rule>
+    <rule name="Parry (1)" id="dcffadf8-8ca8-506a-b3f5-ab35e257d3fc" hidden="false">
+      <description>Worsen the Accuracy of melee weapons by 1 that target this unit.</description>
+    </rule>
+    <rule name="Piercing (6+, 3)" id="02a5e852-d907-5b13-a15c-ead576a5ad39" hidden="false">
+      <description>All Accuracy tests of 6+ that succeed increase this weapon's AP to 3 for that hit.</description>
+    </rule>
+    <rule name="Piercing (7+, 2)" id="1988013a-98cb-5274-99a9-e01c78bedbe1" hidden="false">
+      <description>All Accuracy tests of 7+ that succeed increase this weapon's AP to 2 for that hit.</description>
+    </rule>
+    <rule name="Piercing (7+, 3)" id="27178269-830a-5af8-9e53-4ca8246823e2" hidden="false">
+      <description>All Accuracy tests of 7+ that succeed increase this weapon's AP to 3 for that hit.</description>
+    </rule>
+    <rule name="Piercing (7+, 4)" id="aff4a149-0dc6-55f4-9cab-92e3549fcc47" hidden="false">
+      <description>All Accuracy tests of 7+ that succeed increase this weapon's AP to 4 for that hit.</description>
+    </rule>
+    <rule name="Piercing (8+, 2)" id="d518e0f5-318d-5c46-92b0-264ce9d0da83" hidden="false">
+      <description>All Accuracy tests of 8+ that succeed increase this weapon's AP to 2 for that hit.</description>
+    </rule>
+    <rule name="Piercing (8+, 3)" id="bba2b453-b611-5417-a26c-f7b975bde9f8" hidden="false">
+      <description>All Accuracy tests of 8+ that succeed increase this weapon's AP to 3 for that hit.</description>
+    </rule>
+    <rule name="Piercing (8+, 4)" id="384f3c90-9dde-5958-9449-d116267fc667" hidden="false">
+      <description>All Accuracy tests of 8+ that succeed increase this weapon's AP to 4 for that hit.</description>
+    </rule>
+    <rule name="Piercing (9+, 2)" id="f1877754-0259-56d6-b156-7c288f1e3dcb" hidden="false">
+      <description>All Accuracy tests of 9+ that succeed increase this weapon's AP to 2 for that hit.</description>
+    </rule>
+    <rule name="Piercing (9+, 3)" id="3a0cc7ef-fb13-55ef-bcef-d0de29030510" hidden="false">
+      <description>All Accuracy tests of 9+ that succeed increase this weapon's AP to 3 for that hit.</description>
+    </rule>
+    <rule name="Point Blank (1)" id="bf31031d-7517-5377-b511-0269834dcea7" hidden="false">
+      <description>When firing this weapon within its Short Range, increase its Attacks stat by 1.</description>
+    </rule>
+    <rule name="Point Blank (2)" id="0c2d1965-ede2-5bf1-98e8-f82163171637" hidden="false">
+      <description>When firing this weapon within its Short Range, increase its Attacks stat by 2.</description>
+    </rule>
+    <rule name="Point Blank (5)" id="0e24ec46-6ee6-5912-aadf-a0e8215bbb09" hidden="false">
+      <description>When firing this weapon within its Short Range, increase its Attacks stat by 5.</description>
+    </rule>
+    <rule name="Poison (8+)" id="6d322d42-70b6-55c2-86a1-9cd10e205b68" hidden="false">
+      <description>All Accuracy tests of 8+ that succeed cause the target to automatically fail Defense tests against those hits unless the target has the Armored special rule.</description>
+    </rule>
+    <rule name="Poison (9+)" id="05e4f8f5-a0f8-5209-89a7-38ee5d3cf3c8" hidden="false">
+      <description>All Accuracy tests of 9+ that succeed cause the target to automatically fail Defense tests against those hits unless the target has the Armored special rule.</description>
+    </rule>
+    <rule name="Poisoned (7+)" id="86485be5-5106-54e2-972c-e2b806dbd86a" hidden="false">
+      <description>All Accuracy tests of 7+ that succeed cause the target to automatically fail Defense tests against those hits unless the target has the Armored special rule.</description>
+    </rule>
+    <rule name="Poisoned (8+)" id="8fd948ce-0531-5ab9-8337-d74fab9eb5f0" hidden="false">
+      <description>All Accuracy tests of 8+ that succeed cause the target to automatically fail Defense tests against those hits unless the target has the Armored special rule.</description>
+    </rule>
+    <rule name="Reaping (6+, 2)" id="1bdcb85a-5bd5-5c75-b9ad-9547674d8ac4" hidden="false">
+      <description>All Accuracy tests of 6+ that succeed cause 2 hits instead of 1. These additional hits are added to the hit pool at the same value as the dice that triggered them (so a 9+ adds an extra “9” to the pool).</description>
+    </rule>
+    <rule name="Reaping (6+, 3)" id="116b29c3-53ad-59a6-8b76-487444459027" hidden="false">
+      <description>All Accuracy tests of 6+ that succeed cause 3 hits instead of 1. These additional hits are added to the hit pool at the same value as the dice that triggered them (so a 9+ adds an extra “9” to the pool).</description>
+    </rule>
+    <rule name="Reaping (7+, 2)" id="dde1b76c-8029-5170-bb8a-2a805b743d9d" hidden="false">
+      <description>All Accuracy tests of 7+ that succeed cause 2 hits instead of 1. These additional hits are added to the hit pool at the same value as the dice that triggered them (so a 9+ adds an extra “9” to the pool).</description>
+    </rule>
+    <rule name="Reaping (8+, 2)" id="076344b9-4758-5ca2-8507-25f73a279ee7" hidden="false">
+      <description>All Accuracy tests of 8+ that succeed cause 2 hits instead of 1. These additional hits are added to the hit pool at the same value as the dice that triggered them (so a 9+ adds an extra “9” to the pool).</description>
+    </rule>
+    <rule name="Reaping (8+, 3)" id="c3618e03-e278-57c7-aecd-f2fb71223a22" hidden="false">
+      <description>All Accuracy tests of 8+ that succeed cause 3 hits instead of 1. These additional hits are added to the hit pool at the same value as the dice that triggered them (so a 9+ adds an extra “9” to the pool).</description>
+    </rule>
+    <rule name="Reaping (9+, 2)" id="31a90882-8a70-5749-9a03-f604e327e1f7" hidden="false">
+      <description>All Accuracy tests of 9+ that succeed cause 2 hits instead of 1. These additional hits are added to the hit pool at the same value as the dice that triggered them (so a 9+ adds an extra “9” to the pool).</description>
+    </rule>
+    <rule name="Target Coordination (12&quot;)" id="72c9188b-04b2-5068-be7c-f893a9c99eb3" hidden="false">
+      <description>(Aura) Friendly units within 12” improve the Accuracy of their ranged weapons by 1.</description>
+    </rule>
+    <rule name="Transport (14)" id="fe097432-689d-5e68-a01e-67ee08e61062" hidden="false">
+      <description>This unit can transport up to 14 models that do not have the Large or Huge special rules. A unit cannot be split between being transported and not being transported. A unit being transported is said to be embarked.
+
+Embarked units do not count as being on the table, and no activation token is placed in the pool for them.
+
+Friendly units can begin the game embarked in friendly transports.
+
+A friendly unit can embark (as an Interact (Single) action) on a Transport if a unit leader is within 2” of this unit, and there is sufficient Transport capacity.
+
+A Transport can disembark any number of transported units (as an Interact (Single) action) by placing the unit leader within 2” and the rest in coherency.
+
+Any models that cannot be placed when disembarking are destroyed.
+
+Once a unit has disembarked, if it has not yet acted this game round, place an activation token in the activation pool matching the disembarked unit's type.
+
+If a model with this rule is destroyed, before removing the Transport, disembark (as an Interact (Free) Action) all units inside. All units that disembark from a destroyed model must immediately take a Leadership test, worsening their Leadership by 2 (this stacks with Fear). On a failure, this unit becomes shaken.</description>
+    </rule>
+    <rule name="Transport (18)" id="c6b3bf7a-de62-5307-9b97-7366ed4b53a6" hidden="false">
+      <description>This unit can transport up to 18 models that do not have the Large or Huge special rules. A unit cannot be split between being transported and not being transported. A unit being transported is said to be embarked.
+
+Embarked units do not count as being on the table, and no activation token is placed in the pool for them.
+
+Friendly units can begin the game embarked in friendly transports.
+
+A friendly unit can embark (as an Interact (Single) action) on a Transport if a unit leader is within 2” of this unit, and there is sufficient Transport capacity.
+
+A Transport can disembark any number of transported units (as an Interact (Single) action) by placing the unit leader within 2” and the rest in coherency.
+
+Any models that cannot be placed when disembarking are destroyed.
+
+Once a unit has disembarked, if it has not yet acted this game round, place an activation token in the activation pool matching the disembarked unit's type.
+
+If a model with this rule is destroyed, before removing the Transport, disembark (as an Interact (Free) Action) all units inside. All units that disembark from a destroyed model must immediately take a Leadership test, worsening their Leadership by 2 (this stacks with Fear). On a failure, this unit becomes shaken.</description>
     </rule>
   </sharedRules>
 </gameSystem>
