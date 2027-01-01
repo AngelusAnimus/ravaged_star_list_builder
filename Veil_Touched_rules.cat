@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='UTF-8'?>
-<catalogue xmlns="http://www.battlescribe.net/schema/catalogueSchema" name="Veil-Touched" id="rs000000-0000-4000-8000-000000000002" battleScribeVersion="2.03" gameSystemId="rs000000-0000-4000-8000-000000000001" gameSystemRevision="10" revision="11" library="false">
+<catalogue xmlns="http://www.battlescribe.net/schema/catalogueSchema" name="Veil-Touched" id="rs000000-0000-4000-8000-000000000002" battleScribeVersion="2.03" gameSystemId="rs000000-0000-4000-8000-000000000001" gameSystemRevision="10" revision="12" library="false">
   <entryLinks>
     <entryLink name="Lord Davicus the Afflicted" id="rs000000-0000-4000-8000-000000000535" hidden="false" import="true" targetId="rs000000-0000-4000-8000-000000000404" type="selectionEntry" />
     <entryLink name="Lord Davicus the Corrupted" id="rs000000-0000-4000-8000-000000000536" hidden="false" import="true" targetId="rs000000-0000-4000-8000-00000000040b" type="selectionEntry" />
@@ -2780,26 +2780,8 @@ Boost 2: Skyfall Battery gains Nova (2)</characteristic>
             <characteristic name="Unique" typeId="rs000000-0000-4000-8000-0000000003f6">No</characteristic>
           </characteristics>
         </profile>
-        <profile name="VTAT Missile Launcher" id="rs000000-0000-4000-8000-000000000517" hidden="false" typeId="rs000000-0000-4000-8000-0000000003ea" typeName="Weapon">
-          <characteristics>
-            <characteristic name="RNG" typeId="rs000000-0000-4000-8000-0000000003f7">8</characteristic>
-            <characteristic name="ATT" typeId="rs000000-0000-4000-8000-0000000003f8">1</characteristic>
-            <characteristic name="ACC" typeId="rs000000-0000-4000-8000-0000000003f9">4</characteristic>
-            <characteristic name="AP" typeId="rs000000-0000-4000-8000-0000000003fa">0</characteristic>
-            <characteristic name="DMG" typeId="rs000000-0000-4000-8000-0000000003fb">1</characteristic>
-            <characteristic name="Special Rules" typeId="rs000000-0000-4000-8000-0000000003fc">Blast; Stun; Close Volley</characteristic>
-          </characteristics>
-        </profile>
-        <profile name="Twin Mounted Disintegrators" id="rs000000-0000-4000-8000-000000000518" hidden="false" typeId="rs000000-0000-4000-8000-0000000003ea" typeName="Weapon">
-          <characteristics>
-            <characteristic name="RNG" typeId="rs000000-0000-4000-8000-0000000003f7">8</characteristic>
-            <characteristic name="ATT" typeId="rs000000-0000-4000-8000-0000000003f8">4</characteristic>
-            <characteristic name="ACC" typeId="rs000000-0000-4000-8000-0000000003f9">5</characteristic>
-            <characteristic name="AP" typeId="rs000000-0000-4000-8000-0000000003fa">1</characteristic>
-            <characteristic name="DMG" typeId="rs000000-0000-4000-8000-0000000003fb">1</characteristic>
-            <characteristic name="Special Rules" typeId="rs000000-0000-4000-8000-0000000003fc">Point Blank (2); Reaping (8+, 2); Close Volley</characteristic>
-          </characteristics>
-        </profile>
+        
+        
         <profile name="Stubber Cannons" id="rs000000-0000-4000-8000-000000000519" hidden="false" typeId="rs000000-0000-4000-8000-0000000003ea" typeName="Weapon">
           <characteristics>
             <characteristic name="RNG" typeId="rs000000-0000-4000-8000-0000000003f7">8</characteristic>
@@ -2817,7 +2799,7 @@ Heavy Impact (3)
 Armored (3)
 Explodes (3")
 Transport (18)
-Choose one: VTAT Missile Launcher or Twin Mounted Disintegrators</characteristic>
+</characteristic>
           </characteristics>
         </profile>
         <profile name="Boosts" id="rs000000-0000-4000-8000-00000000051b" hidden="false" typeId="rs000000-0000-4000-8000-0000000003eb" typeName="Abilities">
@@ -2829,7 +2811,7 @@ Boost 2: Can disembark units as a free action</characteristic>
       </profiles>
       <infoLinks>
         <infoLink name="Armored (3)" id="d86b328e-6acc-5379-9ce1-be4a39a5ae81" hidden="false" targetId="01f3e7da-d623-51f5-a3e2-5930d1013b16" type="rule" />
-        <infoLink name="Blast" id="df46c4d3-30e3-5b9d-aa88-b564854a5369" hidden="false" targetId="rs000000-0000-4000-8000-000000000605" type="rule" />
+        
         <infoLink name="Close Volley" id="5c89908e-8032-5c15-ae46-3fd48a92cee1" hidden="false" targetId="rs000000-0000-4000-8000-00000000060b" type="rule" />
         <infoLink name="Crushing Impact" id="834389f2-e1b1-51ca-b2f7-48964a7dc55d" hidden="false" targetId="rs000000-0000-4000-8000-00000000060e" type="rule" />
         <infoLink name="Explodes (3&quot;)" id="6f8d2b77-b9df-5bd6-b275-33342a5185ca" hidden="false" targetId="9d8b8eb8-29f4-5c35-a0be-1d8e58193259" type="rule" />
@@ -2837,9 +2819,9 @@ Boost 2: Can disembark units as a free action</characteristic>
         <infoLink name="Huge" id="2889c873-6d8d-5e43-8f9c-d477c5e4e668" hidden="false" targetId="rs000000-0000-4000-8000-000000000615" type="rule" />
         <infoLink name="Impact (3)" id="2bee6fc7-9035-5212-a967-0ff2eecad275" hidden="false" targetId="a897bb80-19b5-5dda-a537-04acf4b0adf2" type="rule" />
         <infoLink name="Piercing (8+, 2)" id="8d0be127-0657-5155-8f67-56ea7dd95991" hidden="false" targetId="d518e0f5-318d-5c46-92b0-264ce9d0da83" type="rule" />
-        <infoLink name="Point Blank (2)" id="0247f5b3-1d0e-5445-9a7b-6eb4b1b201b8" hidden="false" targetId="0c2d1965-ede2-5bf1-98e8-f82163171637" type="rule" />
-        <infoLink name="Reaping (8+, 2)" id="56f26a96-8fd5-5492-90bb-f52d4f2f9971" hidden="false" targetId="076344b9-4758-5ca2-8507-25f73a279ee7" type="rule" />
-        <infoLink name="Stun" id="343038a3-43cf-5b4d-bd2b-abe64b131cf8" hidden="false" targetId="rs000000-0000-4000-8000-00000000062e" type="rule" />
+        
+        
+        
         <infoLink name="Swift" id="75cd0193-89e1-5a66-bdc1-a69c16ebb1d6" hidden="false" targetId="rs000000-0000-4000-8000-00000000062f" type="rule" />
         <infoLink name="Transport (18)" id="87bc5ee3-aa4d-5b9d-a868-51d51a645fdc" hidden="false" targetId="c6b3bf7a-de62-5307-9b97-7366ed4b53a6" type="rule" />
       </infoLinks>
@@ -2849,6 +2831,52 @@ Boost 2: Can disembark units as a free action</characteristic>
       <costs>
         <cost name="pts" typeId="rs000000-0000-4000-8000-0000000003e8" value="125" />
       </costs>
+      <selectionEntryGroups>
+        <selectionEntryGroup name="Main Weapon" id="rs000000-0000-4000-8000-000000002554" hidden="false" collective="false" import="true">
+          <constraints>
+            <constraint field="selections" scope="parent" value="1.0" percentValue="false" shared="false" includeChildSelections="true" includeChildForces="false" id="rs000000-0000-4000-8000-000000002555" type="min" />
+            <constraint field="selections" scope="parent" value="1.0" percentValue="false" shared="false" includeChildSelections="true" includeChildForces="false" id="rs000000-0000-4000-8000-000000002556" type="max" />
+          </constraints>
+          <selectionEntries>
+            <selectionEntry name="VTAT Missile Launcher" id="rs000000-0000-4000-8000-000000002557" hidden="false" collective="false" import="true" type="upgrade">
+              <profiles>
+                <profile name="VTAT Missile Launcher" id="rs000000-0000-4000-8000-000000000517" hidden="false" typeId="rs000000-0000-4000-8000-0000000003ea" typeName="Weapon">
+          <characteristics>
+            <characteristic name="RNG" typeId="rs000000-0000-4000-8000-0000000003f7">8</characteristic>
+            <characteristic name="ATT" typeId="rs000000-0000-4000-8000-0000000003f8">1</characteristic>
+            <characteristic name="ACC" typeId="rs000000-0000-4000-8000-0000000003f9">4</characteristic>
+            <characteristic name="AP" typeId="rs000000-0000-4000-8000-0000000003fa">0</characteristic>
+            <characteristic name="DMG" typeId="rs000000-0000-4000-8000-0000000003fb">1</characteristic>
+            <characteristic name="Special Rules" typeId="rs000000-0000-4000-8000-0000000003fc">Blast; Stun; Close Volley</characteristic>
+          </characteristics>
+        </profile>
+              </profiles>
+              <infoLinks>
+                <infoLink name="Blast" id="df46c4d3-30e3-5b9d-aa88-b564854a5369" hidden="false" targetId="rs000000-0000-4000-8000-000000000605" type="rule" />
+                <infoLink name="Stun" id="343038a3-43cf-5b4d-bd2b-abe64b131cf8" hidden="false" targetId="rs000000-0000-4000-8000-00000000062e" type="rule" />
+              </infoLinks>
+            </selectionEntry>
+            <selectionEntry name="Twin Mounted Disintegrators" id="rs000000-0000-4000-8000-000000002558" hidden="false" collective="false" import="true" type="upgrade">
+              <profiles>
+                <profile name="Twin Mounted Disintegrators" id="rs000000-0000-4000-8000-000000000518" hidden="false" typeId="rs000000-0000-4000-8000-0000000003ea" typeName="Weapon">
+          <characteristics>
+            <characteristic name="RNG" typeId="rs000000-0000-4000-8000-0000000003f7">8</characteristic>
+            <characteristic name="ATT" typeId="rs000000-0000-4000-8000-0000000003f8">4</characteristic>
+            <characteristic name="ACC" typeId="rs000000-0000-4000-8000-0000000003f9">5</characteristic>
+            <characteristic name="AP" typeId="rs000000-0000-4000-8000-0000000003fa">1</characteristic>
+            <characteristic name="DMG" typeId="rs000000-0000-4000-8000-0000000003fb">1</characteristic>
+            <characteristic name="Special Rules" typeId="rs000000-0000-4000-8000-0000000003fc">Point Blank (2); Reaping (8+, 2); Close Volley</characteristic>
+          </characteristics>
+        </profile>
+              </profiles>
+              <infoLinks>
+                <infoLink name="Point Blank (2)" id="0247f5b3-1d0e-5445-9a7b-6eb4b1b201b8" hidden="false" targetId="0c2d1965-ede2-5bf1-98e8-f82163171637" type="rule" />
+                <infoLink name="Reaping (8+, 2)" id="56f26a96-8fd5-5492-90bb-f52d4f2f9971" hidden="false" targetId="076344b9-4758-5ca2-8507-25f73a279ee7" type="rule" />
+              </infoLinks>
+            </selectionEntry>
+          </selectionEntries>
+        </selectionEntryGroup>
+      </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="VTAT Blockade Breaker" id="rs000000-0000-4000-8000-00000000051d" hidden="false" import="true" type="unit">
       <profiles>
