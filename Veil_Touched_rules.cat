@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='UTF-8'?>
-<catalogue xmlns="http://www.battlescribe.net/schema/catalogueSchema" name="Veil-Touched" id="rs000000-0000-4000-8000-000000000002" battleScribeVersion="2.03" gameSystemId="rs000000-0000-4000-8000-000000000001" gameSystemRevision="10" revision="10" library="false">
+<catalogue xmlns="http://www.battlescribe.net/schema/catalogueSchema" name="Veil-Touched" id="rs000000-0000-4000-8000-000000000002" battleScribeVersion="2.03" gameSystemId="rs000000-0000-4000-8000-000000000001" gameSystemRevision="10" revision="11" library="false">
   <entryLinks>
     <entryLink name="Lord Davicus the Afflicted" id="rs000000-0000-4000-8000-000000000535" hidden="false" import="true" targetId="rs000000-0000-4000-8000-000000000404" type="selectionEntry" />
     <entryLink name="Lord Davicus the Corrupted" id="rs000000-0000-4000-8000-000000000536" hidden="false" import="true" targetId="rs000000-0000-4000-8000-00000000040b" type="selectionEntry" />
@@ -44,6 +44,7 @@
     <entryLink name="VTAT Blockade Breaker" id="rs000000-0000-4000-8000-00000000055d" hidden="false" import="true" targetId="rs000000-0000-4000-8000-00000000051d" type="selectionEntry" />
     <entryLink name="Abominations" id="rs000000-0000-4000-8000-00000000055e" hidden="false" import="true" targetId="rs000000-0000-4000-8000-000000000524" type="selectionEntry" />
     <entryLink name="Asalian Devourer" id="rs000000-0000-4000-8000-00000000055f" hidden="false" import="true" targetId="rs000000-0000-4000-8000-00000000052c" type="selectionEntry" />
+      <entryLink name="Yurion Lazgore" id="rs000000-0000-4000-8000-000000002420" hidden="false" import="true" targetId="rs000000-0000-4000-8000-000000002400" type="selectionEntry" />
   </entryLinks>
   <sharedSelectionEntries>
     <selectionEntry name="Lord Davicus the Afflicted" id="rs000000-0000-4000-8000-000000000404" hidden="false" import="true" type="unit">
