@@ -2,7 +2,7 @@
 
 ## Canonical New Recruit files
 
-- Catalogue: `Veil_Touched_rules.cat` — revision 15.
+- Catalogue: `Veil_Touched_rules.cat` — revision 16.
 - Shared game system: `Ravaged_Star.gst` — revision 10.
 - Source data: `data/Veil_Touched.json`.
 
@@ -60,7 +60,7 @@ The Boosts profile remains descriptive and unchanged. This update passed static 
 
 ## Unit leader options — Valkyrs (catalogue revision 15)
 
-Both Valkyrs unit-size entries (6 models and 7 models) have a required `Unit Leader` selection group. The shared `Options` rule explains that the unit leader must be chosen before deployment and determines which passive bonus the unit receives. The Builder therefore requires exactly one choice:
+Both Valkyrs unit-size entries now have distinct Builder-facing names: `Valkyrs (6)` and `Valkyrs (7)`. Each has a required `Unit Leader` selection group. The shared `Options` rule explains that the unit leader must be chosen before deployment and determines which passive bonus the unit receives. The Builder therefore requires exactly one choice:
 
 - `Harbinger (Banner)`: the unit gains Fear (6") and uses Leadership 5+.
 - `Champion`: the unit gains Swift.
@@ -70,3 +70,16 @@ The conditional Fear (6") and Swift rule links have been moved from the parent u
 New Recruit's catalogue selection structure cannot dynamically modify the parent unit's LD characteristic based on the selected option. The Valkyrs Unit profile therefore retains its source/base LD value of 6; the Harbinger option's selected `Leader Option` profile explicitly records that Leadership becomes 5+. The selected option should be checked on the roster and Pretty Cards so this limitation remains clear to players.
 
 The implementation passed static XML structure, unique-ID, rule-target, and selection-constraint checks. It awaits owner testing in New Recruit.
+
+## Unit-size display labels (catalogue revision 16)
+
+The duplicate-size Valkyrs and Enforcers entries now have distinct names in their top-level catalogue links, selection entries, and Unit profiles:
+
+| Unit entry | Builder-facing name | Source Models value | Points |
+|---|---|---:|---:|
+| Valkyrs, 6 models | `Valkyrs (6)` | 6 | 75 |
+| Valkyrs, 7 models | `Valkyrs (7)` | 7 | 90 |
+| Enforcers, lower-cost entry | `Enforcers (6–7)` | 6–7 | 75 |
+| Enforcers, 7-model entry | `Enforcers (7)` | 7 | 90 |
+
+The lower-cost Enforcers entry is labelled `(6–7)`, not `(6)`, because the source data and catalogue Unit profile both specify a model range of 6–7. This label keeps the displayed distinction aligned with the recorded model count rather than implying a fixed six-model unit.
