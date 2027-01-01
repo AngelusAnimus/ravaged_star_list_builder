@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='UTF-8'?>
-<gameSystem xmlns="http://www.battlescribe.net/schema/gameSystemSchema" name="Ravaged Star" id="rs000000-0000-4000-8000-000000000001" battleScribeVersion="2.03" revision="9">
+<gameSystem xmlns="http://www.battlescribe.net/schema/gameSystemSchema" name="Ravaged Star" id="rs000000-0000-4000-8000-000000000001" battleScribeVersion="2.03" revision="10">
   <readme>Ravaged Star homebrew game system. Revision 5 retains the canonical Universal Special Rules and includes the concrete Gorkog rule variants required for exact-name New Recruit links. and adds exact-name shared-rule entries for concrete parameterized variants found in faction profiles. Faction catalogues should link each displayed keyword variant to its exact-name shared rule using infoLinks of type="rule". The card-data spelling "Poisoned (X+)" is supported as an alias of the core-rulebook Poison rule. Unit-specific abilities and boosts remain in faction catalogues.</readme>
   <publications>
     <publication name="Ravaged Star community data (Veil-Touched v0.9.2)" id="rs000000-0000-4000-8000-0000000003fe" publisherUrl="https://ravagedstar.com" />
@@ -774,6 +774,83 @@ If both players have units with Scout, then roll-off. Starting with the winner o
       <description>This unit cannot be targeted by ranged weapons or attacks more than 6” away.
 
 Enemy units that target this unit within 6” worsen the Accuracy of all ranged weapons by 2.</description>
+    </rule>
+      <rule name="Heal (MAR Turrets, 2)" id="rs000000-0000-4000-8000-000000001a10" hidden="false">
+      <description>This unit may perform an Interact (Single) action to heal a friendly unit with the matching MAR Turrets within 3” by choosing one of the following:
+
+• Restore up to 2 lost wounds to one model from that unit.
+
+• Return up to 2 wounds worth of models to the unit (this cannot bring the unit above its starting size).
+
+For example, if a unit has a Wounds of 2 and you were returning 4 wounds worth of models, you would return 2 models.
+
+If the unit had a Wounds of 3 and you were returning 4 wounds worth of models, you would only return 1 model (the extra wound would be lost).</description>
+    </rule>
+    <rule name="Heal (Self, 2)" id="rs000000-0000-4000-8000-000000001a11" hidden="false">
+      <description>This unit may perform an Interact (Single) action to heal a friendly unit with the matching Self within 3” by choosing one of the following:
+
+• Restore up to 2 lost wounds to one model from that unit.
+
+• Return up to 2 wounds worth of models to the unit (this cannot bring the unit above its starting size).
+
+For example, if a unit has a Wounds of 2 and you were returning 4 wounds worth of models, you would return 2 models.
+
+If the unit had a Wounds of 3 and you were returning 4 wounds worth of models, you would only return 1 model (the extra wound would be lost).</description>
+    </rule>
+    <rule name="Heal (Self, 5)" id="rs000000-0000-4000-8000-000000001a12" hidden="false">
+      <description>This unit may perform an Interact (Single) action to heal a friendly unit with the matching Self within 3” by choosing one of the following:
+
+• Restore up to 5 lost wounds to one model from that unit.
+
+• Return up to 5 wounds worth of models to the unit (this cannot bring the unit above its starting size).
+
+For example, if a unit has a Wounds of 2 and you were returning 4 wounds worth of models, you would return 2 models.
+
+If the unit had a Wounds of 3 and you were returning 4 wounds worth of models, you would only return 1 model (the extra wound would be lost).</description>
+    </rule>
+    <rule name="Heal (Support, 5)" id="rs000000-0000-4000-8000-000000001a13" hidden="false">
+      <description>This unit may perform an Interact (Single) action to heal a friendly unit with the matching Support within 3” by choosing one of the following:
+
+• Restore up to 5 lost wounds to one model from that unit.
+
+• Return up to 5 wounds worth of models to the unit (this cannot bring the unit above its starting size).
+
+For example, if a unit has a Wounds of 2 and you were returning 4 wounds worth of models, you would return 2 models.
+
+If the unit had a Wounds of 3 and you were returning 4 wounds worth of models, you would only return 1 model (the extra wound would be lost).</description>
+    </rule>
+    <rule name="Heal (Telrathi Drones, 2)" id="rs000000-0000-4000-8000-000000001a14" hidden="false">
+      <description>This unit may perform an Interact (Single) action to heal a friendly unit with the matching Telrathi Drones within 3” by choosing one of the following:
+
+• Restore up to 2 lost wounds to one model from that unit.
+
+• Return up to 2 wounds worth of models to the unit (this cannot bring the unit above its starting size).
+
+For example, if a unit has a Wounds of 2 and you were returning 4 wounds worth of models, you would return 2 models.
+
+If the unit had a Wounds of 3 and you were returning 4 wounds worth of models, you would only return 1 model (the extra wound would be lost).</description>
+    </rule>
+    <rule name="Heal (Telrathi Steel Core or Elite, 5)" id="rs000000-0000-4000-8000-000000001a15" hidden="false">
+      <description>This unit may perform an Interact (Single) action to heal a friendly unit with the matching Telrathi Steel Core or Elite within 3” by choosing one of the following:
+
+• Restore up to 5 lost wounds to one model from that unit.
+
+• Return up to 5 wounds worth of models to the unit (this cannot bring the unit above its starting size).
+
+For example, if a unit has a Wounds of 2 and you were returning 4 wounds worth of models, you would return 2 models.
+
+If the unit had a Wounds of 3 and you were returning 4 wounds worth of models, you would only return 1 model (the extra wound would be lost).</description>
+    </rule>
+    <rule name="Piercing (9+, 1)" id="rs000000-0000-4000-8000-000000001a16" hidden="false">
+      <description>All Accuracy tests of 9+ that succeed increase this weapon&apos;s AP to 1 for that hit.</description>
+    </rule>
+    <rule name="Reaping (9+, 3)" id="rs000000-0000-4000-8000-000000001a17" hidden="false">
+      <description>All Accuracy tests of 9+ that succeed cause 3 hits instead of 1. These additional hits are added to the hit pool at the same value as the dice that triggered them (so a 9+ adds an extra “9” to the pool).</description>
+    </rule>
+    <rule name="Stealth (18&quot;)" id="rs000000-0000-4000-8000-000000001a18" hidden="false">
+      <description>This unit cannot be targeted by ranged weapons or attacks more than 18&quot;” away.
+
+Enemy units that target this unit within 18&quot;” worsen the Accuracy of all ranged weapons by 2.</description>
     </rule>
   </sharedRules>
 </gameSystem>
