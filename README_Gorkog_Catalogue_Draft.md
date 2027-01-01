@@ -32,7 +32,7 @@ The Builder workbook calls three Ankarrian entries `Grudge-Belcher`, `Plasma-Ret
 
 - Boosts are preserved as text profiles; the source JSON does not model interactive boost selection, leader option selection, or weapon/loadout choice controls.
 - The workbook's stat columns are blank, so the detailed JSON supplies movement, wounds, defense, leadership, weapon, and ability data.
-- This catalogue is not merged into `main`. Test it in New Recruit with `Ravaged_Star_v4.gst` before consolidating the final shared system revision and re-linking the other faction catalogues.
+- This catalogue is now maintained directly on `main`. The canonical shared system is `Ravaged_Star.gst` revision 5. Test the Gorkog catalogue against that system in New Recruit. `Ravaged_Star_v4.gst` is retained as a historical checkpoint.
 
 ## Validation snapshot
 
@@ -41,3 +41,12 @@ The Builder workbook calls three Ankarrian entries `Grudge-Belcher`, `Plasma-Ret
 - 269 unit-to-shared-rule InfoLinks.
 - 14 new concrete shared-rule variants added to system revision 4.
 - All InfoLink targets resolve to rule IDs in the accompanying system file.
+
+
+## Main-branch corrections
+
+- Corrected Gorkog category target IDs so Commander, Core, Elite, and Support resolve to the GST category entries.
+- Corrected unit and weapon characteristic type IDs to the exact profile characteristic IDs in the GST.
+- Added concrete exact-name shared rules and InfoLinks for Crushing (8+, 2), Crushing (8+, 3), and Reaping (7+, 3).
+- Updated the catalogue to GST revision 5. The Veil-Touched catalogue's system revision was also advanced to 5 to remain paired with the canonical shared system.
+- The `Unique` label remains a unit uniqueness flag/characteristic for now. It is not an entry in the core Universal Special Rules glossary; no definition has been invented.
