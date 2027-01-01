@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='UTF-8'?>
-<gameSystem xmlns="http://www.battlescribe.net/schema/gameSystemSchema" name="Ravaged Star" id="rs000000-0000-4000-8000-000000000001" battleScribeVersion="2.03" revision="5">
+<gameSystem xmlns="http://www.battlescribe.net/schema/gameSystemSchema" name="Ravaged Star" id="rs000000-0000-4000-8000-000000000001" battleScribeVersion="2.03" revision="6">
   <readme>Ravaged Star homebrew game system. Revision 5 retains the canonical Universal Special Rules and includes the concrete Gorkog rule variants required for exact-name New Recruit links. and adds exact-name shared-rule entries for concrete parameterized variants found in faction profiles. Faction catalogues should link each displayed keyword variant to its exact-name shared rule using infoLinks of type="rule". The card-data spelling "Poisoned (X+)" is supported as an alias of the core-rulebook Poison rule. Unit-specific abilities and boosts remain in faction catalogues.</readme>
   <publications>
     <publication name="Ravaged Star community data (Veil-Touched v0.9.2)" id="rs000000-0000-4000-8000-0000000003fe" publisherUrl="https://ravagedstar.com" />
@@ -684,6 +684,9 @@ Example: After rolling the attacks, the attackers get 3 hits at Damage 2 and 2 h
     </rule>
     <rule name="Reaping (7+, 3)" id="b21a6ed7-2f17-4a1d-9c6e-8d0df1d80003" hidden="false">
       <description>All Accuracy tests of 7+ that succeed cause 3 hits instead of 1. These additional hits are added to the hit pool at the same value as the dice that triggered them (so a 9+ adds an extra “9” to the pool).</description>
+    </rule>
+      <rule name="Unique" id="9a2e5f8c-7d31-4be9-a629-1c0b4dfe2631" hidden="false">
+      <description>A unit with this keyword can only be included once in your army roster. You cannot include more than one copy of the same Unique unit in an army.</description>
     </rule>
   </sharedRules>
 </gameSystem>
