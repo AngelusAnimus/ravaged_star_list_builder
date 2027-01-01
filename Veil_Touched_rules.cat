@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='UTF-8'?>
-<catalogue xmlns="http://www.battlescribe.net/schema/catalogueSchema" name="Veil-Touched" id="rs000000-0000-4000-8000-000000000002" battleScribeVersion="2.03" gameSystemId="rs000000-0000-4000-8000-000000000001" gameSystemRevision="10" revision="12" library="false">
+<catalogue xmlns="http://www.battlescribe.net/schema/catalogueSchema" name="Veil-Touched" id="rs000000-0000-4000-8000-000000000002" battleScribeVersion="2.03" gameSystemId="rs000000-0000-4000-8000-000000000001" gameSystemRevision="10" revision="13" library="false">
   <entryLinks>
     <entryLink name="Lord Davicus the Afflicted" id="rs000000-0000-4000-8000-000000000535" hidden="false" import="true" targetId="rs000000-0000-4000-8000-000000000404" type="selectionEntry" />
     <entryLink name="Lord Davicus the Corrupted" id="rs000000-0000-4000-8000-000000000536" hidden="false" import="true" targetId="rs000000-0000-4000-8000-00000000040b" type="selectionEntry" />
@@ -2514,55 +2514,17 @@ Boost 2: Cannot move, and Twin Ravager Cannons gain Nova (2)</characteristic>
             <characteristic name="Unique" typeId="rs000000-0000-4000-8000-0000000003f6">No</characteristic>
           </characteristics>
         </profile>
-        <profile name="Ironcoil Whips" id="rs000000-0000-4000-8000-0000000004fe" hidden="false" typeId="rs000000-0000-4000-8000-0000000003ea" typeName="Weapon">
-          <characteristics>
-            <characteristic name="RNG" typeId="rs000000-0000-4000-8000-0000000003f7">M</characteristic>
-            <characteristic name="ATT" typeId="rs000000-0000-4000-8000-0000000003f8">4</characteristic>
-            <characteristic name="ACC" typeId="rs000000-0000-4000-8000-0000000003f9">4</characteristic>
-            <characteristic name="AP" typeId="rs000000-0000-4000-8000-0000000003fa">0</characteristic>
-            <characteristic name="DMG" typeId="rs000000-0000-4000-8000-0000000003fb">1</characteristic>
-            <characteristic name="Special Rules" typeId="rs000000-0000-4000-8000-0000000003fc">Reaping (8+, 3); Poisoned (8+); Stun</characteristic>
-          </characteristics>
-        </profile>
-        <profile name="Dread Cleaver" id="rs000000-0000-4000-8000-0000000004ff" hidden="false" typeId="rs000000-0000-4000-8000-0000000003ea" typeName="Weapon">
-          <characteristics>
-            <characteristic name="RNG" typeId="rs000000-0000-4000-8000-0000000003f7">M</characteristic>
-            <characteristic name="ATT" typeId="rs000000-0000-4000-8000-0000000003f8">3</characteristic>
-            <characteristic name="ACC" typeId="rs000000-0000-4000-8000-0000000003f9">4</characteristic>
-            <characteristic name="AP" typeId="rs000000-0000-4000-8000-0000000003fa">0</characteristic>
-            <characteristic name="DMG" typeId="rs000000-0000-4000-8000-0000000003fb">3</characteristic>
-            <characteristic name="Special Rules" typeId="rs000000-0000-4000-8000-0000000003fc">Anti-Armor (8+); Piercing (8+, 3)</characteristic>
-          </characteristics>
-        </profile>
-        <profile name="Siegebreaker" id="rs000000-0000-4000-8000-000000000500" hidden="false" typeId="rs000000-0000-4000-8000-0000000003ea" typeName="Weapon">
-          <characteristics>
-            <characteristic name="RNG" typeId="rs000000-0000-4000-8000-0000000003f7">8</characteristic>
-            <characteristic name="ATT" typeId="rs000000-0000-4000-8000-0000000003f8">3</characteristic>
-            <characteristic name="ACC" typeId="rs000000-0000-4000-8000-0000000003f9">4</characteristic>
-            <characteristic name="AP" typeId="rs000000-0000-4000-8000-0000000003fa">0</characteristic>
-            <characteristic name="DMG" typeId="rs000000-0000-4000-8000-0000000003fb">3</characteristic>
-            <characteristic name="Special Rules" typeId="rs000000-0000-4000-8000-0000000003fc">Anti-Armor (8+); Piercing (8+, 3)</characteristic>
-          </characteristics>
-        </profile>
-        <profile name="Cyclonic Gatling Gun" id="rs000000-0000-4000-8000-000000000501" hidden="false" typeId="rs000000-0000-4000-8000-0000000003ea" typeName="Weapon">
-          <characteristics>
-            <characteristic name="RNG" typeId="rs000000-0000-4000-8000-0000000003f7">8</characteristic>
-            <characteristic name="ATT" typeId="rs000000-0000-4000-8000-0000000003f8">5</characteristic>
-            <characteristic name="ACC" typeId="rs000000-0000-4000-8000-0000000003f9">4</characteristic>
-            <characteristic name="AP" typeId="rs000000-0000-4000-8000-0000000003fa">2</characteristic>
-            <characteristic name="DMG" typeId="rs000000-0000-4000-8000-0000000003fb">1</characteristic>
-            <characteristic name="Special Rules" typeId="rs000000-0000-4000-8000-0000000003fc">Reaping (8+, 2); Point Blank (5)</characteristic>
-          </characteristics>
-        </profile>
+        
+        
+        
+        
         <profile name="Special Rules" id="rs000000-0000-4000-8000-000000000502" hidden="false" typeId="rs000000-0000-4000-8000-0000000003eb" typeName="Abilities">
           <characteristics>
             <characteristic name="Description" typeId="rs000000-0000-4000-8000-0000000003fd">Large
 Heavy Impact (2)
 Armored (2)
 Degrades
-Explodes (3")
-Choose one melee weapon: Ironcoil Whips or Dread Cleaver
-Choose one ranged weapon: Siegebreaker or Cyclonic Gatling Gun</characteristic>
+Explodes (3")</characteristic>
           </characteristics>
         </profile>
         <profile name="Boosts" id="rs000000-0000-4000-8000-000000000503" hidden="false" typeId="rs000000-0000-4000-8000-0000000003eb" typeName="Abilities">
@@ -2574,7 +2536,6 @@ Boost 3: Siegebreaker gains Sniper and Precision</characteristic>
         </profile>
       </profiles>
       <infoLinks>
-        <infoLink name="Anti-Armor (8+)" id="59e9251c-7c89-58e7-862f-be2b93566ea6" hidden="false" targetId="be3d5976-9859-580f-a9fc-96f6130c7e30" type="rule" />
         <infoLink name="Armored (2)" id="b4f6d41e-d770-5f72-bd18-29927c067e7a" hidden="false" targetId="15ae9a3b-f4c6-51bb-ac9e-d070fea26015" type="rule" />
         <infoLink name="Bloodthirsty" id="225518aa-e4b8-5e64-aef1-10843368361d" hidden="false" targetId="rs000000-0000-4000-8000-000000000606" type="rule" />
         <infoLink name="Degrades" id="e624d24f-53bb-5cc9-8fcc-b7be01893a31" hidden="false" targetId="rs000000-0000-4000-8000-00000000060f" type="rule" />
@@ -2583,14 +2544,8 @@ Boost 3: Siegebreaker gains Sniper and Precision</characteristic>
         <infoLink name="Impact (2)" id="782bf36d-abfa-5df5-bd40-6dc653cff63f" hidden="false" targetId="8508ce2d-23fc-576e-97ca-a0eec144c788" type="rule" />
         <infoLink name="Large" id="4cb512b3-f46d-5550-8fd3-87a891c656c6" hidden="false" targetId="rs000000-0000-4000-8000-000000000619" type="rule" />
         <infoLink name="Nova (2)" id="6ce0954f-69f8-5bbd-8f06-81546dea6bdb" hidden="false" targetId="fadf2482-5a84-5123-a35d-53eb83bc7597" type="rule" />
-        <infoLink name="Piercing (8+, 3)" id="ee37ef9a-2046-5b20-994a-fe8abdf81b7a" hidden="false" targetId="bba2b453-b611-5417-a26c-f7b975bde9f8" type="rule" />
-        <infoLink name="Point Blank (5)" id="0e48dbd0-0458-552e-a1db-93d76f9cef5c" hidden="false" targetId="0e24ec46-6ee6-5912-aadf-a0e8215bbb09" type="rule" />
-        <infoLink name="Poisoned (8+)" id="f5159b2d-d9c3-5193-9428-3eac7c714b78" hidden="false" targetId="8fd948ce-0531-5ab9-8337-d74fab9eb5f0" type="rule" />
         <infoLink name="Precision" id="204b032a-a2cb-5f5b-8fe9-6910e25bf346" hidden="false" targetId="rs000000-0000-4000-8000-000000000623" type="rule" />
-        <infoLink name="Reaping (8+, 2)" id="a1f2c010-b073-5684-867d-c8f0f89fea85" hidden="false" targetId="076344b9-4758-5ca2-8507-25f73a279ee7" type="rule" />
-        <infoLink name="Reaping (8+, 3)" id="bbc7c83a-b3fc-50b4-997b-26704029f1e1" hidden="false" targetId="c3618e03-e278-57c7-aecd-f2fb71223a22" type="rule" />
         <infoLink name="Sniper" id="37be3470-f5af-53bb-934f-d07a8dc9b9b0" hidden="false" targetId="rs000000-0000-4000-8000-00000000062b" type="rule" />
-        <infoLink name="Stun" id="4457dde5-3078-589f-b7ca-7c9937c0e5cd" hidden="false" targetId="rs000000-0000-4000-8000-00000000062e" type="rule" />
         <infoLink name="Swift" id="5c5e27c6-c084-5f72-bf03-51e40fcd097d" hidden="false" targetId="rs000000-0000-4000-8000-00000000062f" type="rule" />
       </infoLinks>
       <categoryLinks>
@@ -2599,6 +2554,98 @@ Boost 3: Siegebreaker gains Sniper and Precision</characteristic>
       <costs>
         <cost name="pts" typeId="rs000000-0000-4000-8000-0000000003e8" value="135" />
       </costs>
+    <selectionEntryGroups>
+      <selectionEntryGroup name="Melee Weapon" id="rs000000-0000-4000-8000-000000002559" hidden="false" collective="false" import="true">
+        <constraints>
+          <constraint field="selections" scope="parent" value="1.0" percentValue="false" shared="false" includeChildSelections="true" includeChildForces="false" id="rs000000-0000-4000-8000-00000000255a" type="min" />
+          <constraint field="selections" scope="parent" value="1.0" percentValue="false" shared="false" includeChildSelections="true" includeChildForces="false" id="rs000000-0000-4000-8000-00000000255b" type="max" />
+        </constraints>
+        <selectionEntries>
+            <selectionEntry name="Ironcoil Whips" id="rs000000-0000-4000-8000-00000000255c" hidden="false" collective="false" import="true" type="upgrade">
+              <profiles>
+                <profile name="Ironcoil Whips" id="rs000000-0000-4000-8000-00000000255d" hidden="false" typeId="rs000000-0000-4000-8000-0000000003ea" typeName="Weapon">
+                          <characteristics>
+                            <characteristic name="RNG" typeId="rs000000-0000-4000-8000-0000000003f7">M</characteristic>
+                            <characteristic name="ATT" typeId="rs000000-0000-4000-8000-0000000003f8">4</characteristic>
+                            <characteristic name="ACC" typeId="rs000000-0000-4000-8000-0000000003f9">4</characteristic>
+                            <characteristic name="AP" typeId="rs000000-0000-4000-8000-0000000003fa">0</characteristic>
+                            <characteristic name="DMG" typeId="rs000000-0000-4000-8000-0000000003fb">1</characteristic>
+                            <characteristic name="Special Rules" typeId="rs000000-0000-4000-8000-0000000003fc">Reaping (8+, 3); Poisoned (8+); Stun</characteristic>
+                          </characteristics>
+                        </profile>
+              </profiles>
+              <infoLinks>
+                <infoLink name="Reaping (8+, 3)" id="rs000000-0000-4000-8000-000000002567" hidden="false" targetId="c3618e03-e278-57c7-aecd-f2fb71223a22" type="rule" />
+                <infoLink name="Poisoned (8+)" id="rs000000-0000-4000-8000-000000002568" hidden="false" targetId="8fd948ce-0531-5ab9-8337-d74fab9eb5f0" type="rule" />
+                <infoLink name="Stun" id="rs000000-0000-4000-8000-000000002569" hidden="false" targetId="rs000000-0000-4000-8000-00000000062e" type="rule" />
+              </infoLinks>
+            </selectionEntry>
+            <selectionEntry name="Dread Cleaver" id="rs000000-0000-4000-8000-00000000255e" hidden="false" collective="false" import="true" type="upgrade">
+              <profiles>
+                <profile name="Dread Cleaver" id="rs000000-0000-4000-8000-00000000255f" hidden="false" typeId="rs000000-0000-4000-8000-0000000003ea" typeName="Weapon">
+                          <characteristics>
+                            <characteristic name="RNG" typeId="rs000000-0000-4000-8000-0000000003f7">M</characteristic>
+                            <characteristic name="ATT" typeId="rs000000-0000-4000-8000-0000000003f8">3</characteristic>
+                            <characteristic name="ACC" typeId="rs000000-0000-4000-8000-0000000003f9">4</characteristic>
+                            <characteristic name="AP" typeId="rs000000-0000-4000-8000-0000000003fa">0</characteristic>
+                            <characteristic name="DMG" typeId="rs000000-0000-4000-8000-0000000003fb">3</characteristic>
+                            <characteristic name="Special Rules" typeId="rs000000-0000-4000-8000-0000000003fc">Anti-Armor (8+); Piercing (8+, 3)</characteristic>
+                          </characteristics>
+                        </profile>
+              </profiles>
+              <infoLinks>
+                <infoLink name="Anti-Armor (8+)" id="rs000000-0000-4000-8000-00000000256a" hidden="false" targetId="be3d5976-9859-580f-a9fc-96f6130c7e30" type="rule" />
+                <infoLink name="Piercing (8+, 3)" id="rs000000-0000-4000-8000-00000000256b" hidden="false" targetId="bba2b453-b611-5417-a26c-f7b975bde9f8" type="rule" />
+              </infoLinks>
+            </selectionEntry>
+        </selectionEntries>
+      </selectionEntryGroup>
+      <selectionEntryGroup name="Ranged Weapon" id="rs000000-0000-4000-8000-000000002560" hidden="false" collective="false" import="true">
+        <constraints>
+          <constraint field="selections" scope="parent" value="1.0" percentValue="false" shared="false" includeChildSelections="true" includeChildForces="false" id="rs000000-0000-4000-8000-000000002561" type="min" />
+          <constraint field="selections" scope="parent" value="1.0" percentValue="false" shared="false" includeChildSelections="true" includeChildForces="false" id="rs000000-0000-4000-8000-000000002562" type="max" />
+        </constraints>
+        <selectionEntries>
+            <selectionEntry name="Siegebreaker" id="rs000000-0000-4000-8000-000000002563" hidden="false" collective="false" import="true" type="upgrade">
+              <profiles>
+                <profile name="Siegebreaker" id="rs000000-0000-4000-8000-000000002564" hidden="false" typeId="rs000000-0000-4000-8000-0000000003ea" typeName="Weapon">
+                          <characteristics>
+                            <characteristic name="RNG" typeId="rs000000-0000-4000-8000-0000000003f7">8</characteristic>
+                            <characteristic name="ATT" typeId="rs000000-0000-4000-8000-0000000003f8">3</characteristic>
+                            <characteristic name="ACC" typeId="rs000000-0000-4000-8000-0000000003f9">4</characteristic>
+                            <characteristic name="AP" typeId="rs000000-0000-4000-8000-0000000003fa">0</characteristic>
+                            <characteristic name="DMG" typeId="rs000000-0000-4000-8000-0000000003fb">3</characteristic>
+                            <characteristic name="Special Rules" typeId="rs000000-0000-4000-8000-0000000003fc">Anti-Armor (8+); Piercing (8+, 3)</characteristic>
+                          </characteristics>
+                        </profile>
+              </profiles>
+              <infoLinks>
+                <infoLink name="Anti-Armor (8+)" id="rs000000-0000-4000-8000-00000000256c" hidden="false" targetId="be3d5976-9859-580f-a9fc-96f6130c7e30" type="rule" />
+                <infoLink name="Piercing (8+, 3)" id="rs000000-0000-4000-8000-00000000256d" hidden="false" targetId="bba2b453-b611-5417-a26c-f7b975bde9f8" type="rule" />
+              </infoLinks>
+            </selectionEntry>
+            <selectionEntry name="Cyclonic Gatling Gun" id="rs000000-0000-4000-8000-000000002565" hidden="false" collective="false" import="true" type="upgrade">
+              <profiles>
+                <profile name="Cyclonic Gatling Gun" id="rs000000-0000-4000-8000-000000002566" hidden="false" typeId="rs000000-0000-4000-8000-0000000003ea" typeName="Weapon">
+                          <characteristics>
+                            <characteristic name="RNG" typeId="rs000000-0000-4000-8000-0000000003f7">8</characteristic>
+                            <characteristic name="ATT" typeId="rs000000-0000-4000-8000-0000000003f8">5</characteristic>
+                            <characteristic name="ACC" typeId="rs000000-0000-4000-8000-0000000003f9">4</characteristic>
+                            <characteristic name="AP" typeId="rs000000-0000-4000-8000-0000000003fa">2</characteristic>
+                            <characteristic name="DMG" typeId="rs000000-0000-4000-8000-0000000003fb">1</characteristic>
+                            <characteristic name="Special Rules" typeId="rs000000-0000-4000-8000-0000000003fc">Reaping (8+, 2); Point Blank (5)</characteristic>
+                          </characteristics>
+                        </profile>
+              </profiles>
+              <infoLinks>
+                <infoLink name="Reaping (8+, 2)" id="rs000000-0000-4000-8000-00000000256e" hidden="false" targetId="076344b9-4758-5ca2-8507-25f73a279ee7" type="rule" />
+                <infoLink name="Point Blank (5)" id="rs000000-0000-4000-8000-00000000256f" hidden="false" targetId="0e24ec46-6ee6-5912-aadf-a0e8215bbb09" type="rule" />
+              </infoLinks>
+            </selectionEntry>
+        </selectionEntries>
+      </selectionEntryGroup>
+    </selectionEntryGroups>
+    
     </selectionEntry>
     <selectionEntry name="Apocalypse (Twin Judgement Cannon)" id="rs000000-0000-4000-8000-000000000505" hidden="false" import="true" type="unit">
       <profiles>
