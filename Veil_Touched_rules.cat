@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='UTF-8'?>
-<catalogue xmlns="http://www.battlescribe.net/schema/catalogueSchema" name="Veil-Touched" id="rs000000-0000-4000-8000-000000000002" battleScribeVersion="2.03" gameSystemId="rs000000-0000-4000-8000-000000000001" gameSystemRevision="10" revision="13" library="false">
+<catalogue xmlns="http://www.battlescribe.net/schema/catalogueSchema" name="Veil-Touched" id="rs000000-0000-4000-8000-000000000002" battleScribeVersion="2.03" gameSystemId="rs000000-0000-4000-8000-000000000001" gameSystemRevision="10" revision="14" library="false">
   <entryLinks>
     <entryLink name="Lord Davicus the Afflicted" id="rs000000-0000-4000-8000-000000000535" hidden="false" import="true" targetId="rs000000-0000-4000-8000-000000000404" type="selectionEntry" />
     <entryLink name="Lord Davicus the Corrupted" id="rs000000-0000-4000-8000-000000000536" hidden="false" import="true" targetId="rs000000-0000-4000-8000-00000000040b" type="selectionEntry" />
@@ -3096,43 +3096,15 @@ Boost 2: All ranged weapons gain Short and Nova (2)</characteristic>
             <characteristic name="Special Rules" typeId="rs000000-0000-4000-8000-0000000003fc">Reaping (7+, 2)</characteristic>
           </characteristics>
         </profile>
-        <profile name="Lash Tendrils (Melee)" id="rs000000-0000-4000-8000-00000000052f" hidden="false" typeId="rs000000-0000-4000-8000-0000000003ea" typeName="Weapon">
-          <characteristics>
-            <characteristic name="RNG" typeId="rs000000-0000-4000-8000-0000000003f7">M</characteristic>
-            <characteristic name="ATT" typeId="rs000000-0000-4000-8000-0000000003f8">3</characteristic>
-            <characteristic name="ACC" typeId="rs000000-0000-4000-8000-0000000003f9">4</characteristic>
-            <characteristic name="AP" typeId="rs000000-0000-4000-8000-0000000003fa">0</characteristic>
-            <characteristic name="DMG" typeId="rs000000-0000-4000-8000-0000000003fb">3</characteristic>
-            <characteristic name="Special Rules" typeId="rs000000-0000-4000-8000-0000000003fc">Anti-Armor (7+); Piercing (7+, 3)</characteristic>
-          </characteristics>
-        </profile>
-        <profile name="Lash Tendrils (Ranged)" id="rs000000-0000-4000-8000-000000000530" hidden="false" typeId="rs000000-0000-4000-8000-0000000003ea" typeName="Weapon">
-          <characteristics>
-            <characteristic name="RNG" typeId="rs000000-0000-4000-8000-0000000003f7">8</characteristic>
-            <characteristic name="ATT" typeId="rs000000-0000-4000-8000-0000000003f8">3</characteristic>
-            <characteristic name="ACC" typeId="rs000000-0000-4000-8000-0000000003f9">4</characteristic>
-            <characteristic name="AP" typeId="rs000000-0000-4000-8000-0000000003fa">2</characteristic>
-            <characteristic name="DMG" typeId="rs000000-0000-4000-8000-0000000003fb">3</characteristic>
-            <characteristic name="Special Rules" typeId="rs000000-0000-4000-8000-0000000003fc">Anti-Armor (7+); Piercing (7+, 3); Short; Assault</characteristic>
-          </characteristics>
-        </profile>
-        <profile name="Plasma Cannon" id="rs000000-0000-4000-8000-000000000531" hidden="false" typeId="rs000000-0000-4000-8000-0000000003ea" typeName="Weapon">
-          <characteristics>
-            <characteristic name="RNG" typeId="rs000000-0000-4000-8000-0000000003f7">8</characteristic>
-            <characteristic name="ATT" typeId="rs000000-0000-4000-8000-0000000003f8">2</characteristic>
-            <characteristic name="ACC" typeId="rs000000-0000-4000-8000-0000000003f9">4</characteristic>
-            <characteristic name="AP" typeId="rs000000-0000-4000-8000-0000000003fa">0</characteristic>
-            <characteristic name="DMG" typeId="rs000000-0000-4000-8000-0000000003fb">3</characteristic>
-            <characteristic name="Special Rules" typeId="rs000000-0000-4000-8000-0000000003fc">Stun; Anti-Armor (7+); Piercing (7+, 3); Ignores Cover; Blast</characteristic>
-          </characteristics>
-        </profile>
+        
+        
+        
         <profile name="Special Rules" id="rs000000-0000-4000-8000-000000000532" hidden="false" typeId="rs000000-0000-4000-8000-0000000003eb" typeName="Abilities">
           <characteristics>
             <characteristic name="Description" typeId="rs000000-0000-4000-8000-0000000003fd">Fear (12")
 Huge
 Heavy Impact (3)
-Armored (3)
-Choose one: Devourer Lash Tendrils and Maws and Claws OR Devourer Plasma Cannon and Maws and Claws</characteristic>
+Armored (3)</characteristic>
           </characteristics>
         </profile>
         <profile name="Boosts" id="rs000000-0000-4000-8000-000000000533" hidden="false" typeId="rs000000-0000-4000-8000-0000000003eb" typeName="Abilities">
@@ -3143,20 +3115,13 @@ Boost 2: Heavy Impact (3) is replaced with Crushing Impact</characteristic>
         </profile>
       </profiles>
       <infoLinks>
-        <infoLink name="Anti-Armor (7+)" id="d9b7cdff-220f-5d25-a1d0-8837782d7b40" hidden="false" targetId="8c77c404-306a-58df-9a25-5038cd39e0ac" type="rule" />
         <infoLink name="Armored (3)" id="d242e13e-1498-5941-9b1b-1bb2e4143937" hidden="false" targetId="01f3e7da-d623-51f5-a3e2-5930d1013b16" type="rule" />
-        <infoLink name="Assault" id="6450d5cc-dda8-5432-a99a-fcb8de6e1534" hidden="false" targetId="rs000000-0000-4000-8000-000000000603" type="rule" />
-        <infoLink name="Blast" id="c15f7871-618c-5b37-8063-aa4b9de598a5" hidden="false" targetId="rs000000-0000-4000-8000-000000000605" type="rule" />
         <infoLink name="Crushing Impact" id="890a9b41-0976-5625-9c37-0c0519902b86" hidden="false" targetId="rs000000-0000-4000-8000-00000000060e" type="rule" />
         <infoLink name="Fear (12&quot;)" id="47318e1f-2c71-5323-a03c-b64e5cc68eb7" hidden="false" targetId="c66796dc-ac0a-5ead-92a1-ff26ea7230d4" type="rule" />
         <infoLink name="Heavy Impact (3)" id="d4cd17a0-0487-5531-ae95-65e7bc62cfec" hidden="false" targetId="45e2a1f0-b525-5e73-a8fa-4bf328abf7ba" type="rule" />
         <infoLink name="Huge" id="d14dbd3e-3844-5966-8b1e-d18659bb1b50" hidden="false" targetId="rs000000-0000-4000-8000-000000000615" type="rule" />
-        <infoLink name="Ignores Cover" id="169c59bb-743f-5a21-8391-db29cacbb774" hidden="false" targetId="rs000000-0000-4000-8000-000000000616" type="rule" />
         <infoLink name="Impact (3)" id="dbe0af6e-54f0-5885-9ad1-2295e873835f" hidden="false" targetId="a897bb80-19b5-5dda-a537-04acf4b0adf2" type="rule" />
-        <infoLink name="Piercing (7+, 3)" id="285a07d6-2d2a-51b2-85d1-b881f1b1e369" hidden="false" targetId="27178269-830a-5af8-9e53-4ca8246823e2" type="rule" />
         <infoLink name="Reaping (7+, 2)" id="dcd7cc98-f0c1-501d-b2bc-8fdf7f7c5148" hidden="false" targetId="dde1b76c-8029-5170-bb8a-2a805b743d9d" type="rule" />
-        <infoLink name="Short" id="f5368763-e152-590d-87b7-9534edd0afb4" hidden="false" targetId="rs000000-0000-4000-8000-000000000629" type="rule" />
-        <infoLink name="Stun" id="0733fcca-c1de-53a3-b871-7a06e4524f22" hidden="false" targetId="rs000000-0000-4000-8000-00000000062e" type="rule" />
         <infoLink name="Swift" id="f0690b5a-a8b3-5b97-9bee-48812c95bb4c" hidden="false" targetId="rs000000-0000-4000-8000-00000000062f" type="rule" />
       </infoLinks>
       <categoryLinks>
@@ -3165,6 +3130,68 @@ Boost 2: Heavy Impact (3) is replaced with Crushing Impact</characteristic>
       <costs>
         <cost name="pts" typeId="rs000000-0000-4000-8000-0000000003e8" value="145" />
       </costs>
+    <selectionEntryGroups>
+      <selectionEntryGroup name="Weapon Configuration" id="rs000000-0000-4000-8000-000000002570" hidden="false" collective="false" import="true">
+        <constraints>
+          <constraint field="selections" scope="parent" value="1.0" percentValue="false" shared="false" includeChildSelections="true" includeChildForces="false" id="rs000000-0000-4000-8000-000000002571" type="min" />
+          <constraint field="selections" scope="parent" value="1.0" percentValue="false" shared="false" includeChildSelections="true" includeChildForces="false" id="rs000000-0000-4000-8000-000000002572" type="max" />
+        </constraints>
+        <selectionEntries>
+            <selectionEntry name="Lash Tendrils" id="rs000000-0000-4000-8000-000000002573" hidden="false" collective="false" import="true" type="upgrade">
+              <profiles>
+                <profile name="Lash Tendrils (Melee)" id="rs000000-0000-4000-8000-000000002575" hidden="false" typeId="rs000000-0000-4000-8000-0000000003ea" typeName="Weapon">
+                          <characteristics>
+                            <characteristic name="RNG" typeId="rs000000-0000-4000-8000-0000000003f7">M</characteristic>
+                            <characteristic name="ATT" typeId="rs000000-0000-4000-8000-0000000003f8">3</characteristic>
+                            <characteristic name="ACC" typeId="rs000000-0000-4000-8000-0000000003f9">4</characteristic>
+                            <characteristic name="AP" typeId="rs000000-0000-4000-8000-0000000003fa">0</characteristic>
+                            <characteristic name="DMG" typeId="rs000000-0000-4000-8000-0000000003fb">3</characteristic>
+                            <characteristic name="Special Rules" typeId="rs000000-0000-4000-8000-0000000003fc">Anti-Armor (7+); Piercing (7+, 3)</characteristic>
+                          </characteristics>
+                        </profile>
+                <profile name="Lash Tendrils (Ranged)" id="rs000000-0000-4000-8000-000000002576" hidden="false" typeId="rs000000-0000-4000-8000-0000000003ea" typeName="Weapon">
+                          <characteristics>
+                            <characteristic name="RNG" typeId="rs000000-0000-4000-8000-0000000003f7">8</characteristic>
+                            <characteristic name="ATT" typeId="rs000000-0000-4000-8000-0000000003f8">3</characteristic>
+                            <characteristic name="ACC" typeId="rs000000-0000-4000-8000-0000000003f9">4</characteristic>
+                            <characteristic name="AP" typeId="rs000000-0000-4000-8000-0000000003fa">2</characteristic>
+                            <characteristic name="DMG" typeId="rs000000-0000-4000-8000-0000000003fb">3</characteristic>
+                            <characteristic name="Special Rules" typeId="rs000000-0000-4000-8000-0000000003fc">Anti-Armor (7+); Piercing (7+, 3); Short; Assault</characteristic>
+                          </characteristics>
+                        </profile>
+              </profiles>
+              <infoLinks>
+                <infoLink name="Anti-Armor (7+)" id="rs000000-0000-4000-8000-000000002578" hidden="false" targetId="8c77c404-306a-58df-9a25-5038cd39e0ac" type="rule" />
+                <infoLink name="Piercing (7+, 3)" id="rs000000-0000-4000-8000-000000002579" hidden="false" targetId="27178269-830a-5af8-9e53-4ca8246823e2" type="rule" />
+                <infoLink name="Short" id="rs000000-0000-4000-8000-00000000257a" hidden="false" targetId="rs000000-0000-4000-8000-000000000629" type="rule" />
+                <infoLink name="Assault" id="rs000000-0000-4000-8000-00000000257b" hidden="false" targetId="rs000000-0000-4000-8000-000000000603" type="rule" />
+              </infoLinks>
+            </selectionEntry>
+            <selectionEntry name="Plasma Cannon" id="rs000000-0000-4000-8000-000000002574" hidden="false" collective="false" import="true" type="upgrade">
+              <profiles>
+                <profile name="Plasma Cannon" id="rs000000-0000-4000-8000-000000002577" hidden="false" typeId="rs000000-0000-4000-8000-0000000003ea" typeName="Weapon">
+                          <characteristics>
+                            <characteristic name="RNG" typeId="rs000000-0000-4000-8000-0000000003f7">8</characteristic>
+                            <characteristic name="ATT" typeId="rs000000-0000-4000-8000-0000000003f8">2</characteristic>
+                            <characteristic name="ACC" typeId="rs000000-0000-4000-8000-0000000003f9">4</characteristic>
+                            <characteristic name="AP" typeId="rs000000-0000-4000-8000-0000000003fa">0</characteristic>
+                            <characteristic name="DMG" typeId="rs000000-0000-4000-8000-0000000003fb">3</characteristic>
+                            <characteristic name="Special Rules" typeId="rs000000-0000-4000-8000-0000000003fc">Stun; Anti-Armor (7+); Piercing (7+, 3); Ignores Cover; Blast</characteristic>
+                          </characteristics>
+                        </profile>
+              </profiles>
+              <infoLinks>
+                <infoLink name="Stun" id="rs000000-0000-4000-8000-00000000257c" hidden="false" targetId="rs000000-0000-4000-8000-00000000062e" type="rule" />
+                <infoLink name="Anti-Armor (7+)" id="rs000000-0000-4000-8000-00000000257d" hidden="false" targetId="8c77c404-306a-58df-9a25-5038cd39e0ac" type="rule" />
+                <infoLink name="Piercing (7+, 3)" id="rs000000-0000-4000-8000-00000000257e" hidden="false" targetId="27178269-830a-5af8-9e53-4ca8246823e2" type="rule" />
+                <infoLink name="Ignores Cover" id="rs000000-0000-4000-8000-00000000257f" hidden="false" targetId="rs000000-0000-4000-8000-000000000616" type="rule" />
+                <infoLink name="Blast" id="rs000000-0000-4000-8000-000000002580" hidden="false" targetId="rs000000-0000-4000-8000-000000000605" type="rule" />
+              </infoLinks>
+            </selectionEntry>
+        </selectionEntries>
+      </selectionEntryGroup>
+    </selectionEntryGroups>
+    
     </selectionEntry>
   
     <selectionEntry name="Yurion Lazgore" id="rs000000-0000-4000-8000-000000002400" hidden="false" import="true" type="unit">
