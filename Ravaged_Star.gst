@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='UTF-8'?>
-<gameSystem xmlns="http://www.battlescribe.net/schema/gameSystemSchema" name="Ravaged Star" id="rs000000-0000-4000-8000-000000000001" battleScribeVersion="2.03" revision="8">
+<gameSystem xmlns="http://www.battlescribe.net/schema/gameSystemSchema" name="Ravaged Star" id="rs000000-0000-4000-8000-000000000001" battleScribeVersion="2.03" revision="9">
   <readme>Ravaged Star homebrew game system. Revision 5 retains the canonical Universal Special Rules and includes the concrete Gorkog rule variants required for exact-name New Recruit links. and adds exact-name shared-rule entries for concrete parameterized variants found in faction profiles. Faction catalogues should link each displayed keyword variant to its exact-name shared rule using infoLinks of type="rule". The card-data spelling "Poisoned (X+)" is supported as an alias of the core-rulebook Poison rule. Unit-specific abilities and boosts remain in faction catalogues.</readme>
   <publications>
     <publication name="Ravaged Star community data (Veil-Touched v0.9.2)" id="rs000000-0000-4000-8000-0000000003fe" publisherUrl="https://ravagedstar.com" />
@@ -770,7 +770,7 @@ If both players have units with Scout, then roll-off. Starting with the winner o
     <rule name="Target Lock (36&quot;)" id="rs000000-0000-4000-8000-000000001a0f" hidden="false">
       <description>(Aura) All friendly units' ranged weapons gain the Ignores Cover special rule when targeting units that are affected by this aura, as long as the unit leader from this unit can see the target units.</description>
     </rule>
-      <rule name="Stealth (6&quot;)" id="70e0bb7d-4738-515e-a7ec-25085ae703e33" hidden="false">
+      <rule name="Stealth (6&quot;)" id="6ca2d4d0-a370-567e-a896-b35b8763cef3" hidden="false">
       <description>This unit cannot be targeted by ranged weapons or attacks more than 6” away.
 
 Enemy units that target this unit within 6” worsen the Accuracy of all ranged weapons by 2.</description>
