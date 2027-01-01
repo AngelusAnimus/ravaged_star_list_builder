@@ -51,3 +51,8 @@ All weapon profiles are included for testing and reference; these choices are no
 - 224 unit-to-shared-rule links.
 - 4 roster maximum-one constraints.
 - No unresolved rule targets, malformed category targets, duplicate catalogue IDs, or unbalanced XML tags.
+
+
+## Character / Stealth rule-link update — shared system revision 8
+
+The core-rulebook Character special rule references Stealth (6") and Stealth (3"), depending on whether the unit already has Stealth. The shared system now has the exact Stealth (6") definition; the existing Stealth (3") and Stealth (12") definitions have their range values correctly substituted in both sentences. All units with the Character rule receive catalogue InfoLinks for the generic Stealth reference and its Stealth (6") and Stealth (3") forms. This is intended to make the conditional references available in the unit Rules section as well as the Character rule description.
