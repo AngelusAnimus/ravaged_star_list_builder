@@ -32,7 +32,7 @@ Yurion Lazgore is included in each faction catalogue as a Unique Commander merce
 
 All four faction catalogues and the cross-faction Yurion Lazgore integration have been imported and tested by the project owner.
 
-Interactive loadout implementation has begun in Immari. The IWD Oppressor's Anti-Infantry Array / Anti-Vehicle Array choice (catalogue revision 7) has passed owner testing in New Recruit, including roster behavior and Pretty Cards. The IWD Diplomat's corrected one-weapon-per-hand selection (revision 10) is implemented and awaits a fresh owner test; it replaces the earlier, overly permissive choose-two-of-four model. The PL-16 Scout Mechs' one-of-two weapon-package selection (revision 9) has passed owner testing. The Pacifier's conditional melee weapon rules and other source-described choices remain to be implemented.
+Interactive loadout implementation has begun in Immari. The IWD Oppressor's Anti-Infantry Array / Anti-Vehicle Array choice (catalogue revision 7) has passed owner testing in New Recruit, including roster behavior and Pretty Cards. The IWD Diplomat's corrected one-weapon-per-hand selection (revision 10) has passed owner review, replacing the earlier, overly permissive choose-two-of-four model. The PL-16 Scout Mechs' one-of-two weapon-package selection (revision 9) has passed owner testing. The IWD Pacifier's choice-before-each-CC-attack rule is represented descriptively in catalogue revision 11 rather than as a fixed roster selection.
 
 ## Maintenance conventions
 
