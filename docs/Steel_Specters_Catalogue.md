@@ -17,4 +17,6 @@ The shared system includes the concrete Steel Specters variants required for exa
 - Commander, Core, Elite, and Support categories are linked to the shared system.
 - Unit and weapon profiles and shared-rule links have been validated.
 - Yurion Lazgore is available as a Commander without a separate Mercenaries force.
-- Source-described weapon/loadout options remain text; interactive Builder choices are a future development task.
+- Weapon-selection audit: no confirmed roster-time weapon loadout choices require interactive Builder groups. Spectral Soldiers choose ammunition when activated, so both ammunition profiles remain available as tactical options.
+- MAR Turrets have a fixed five-model composition: 1 Telrathi Engineer, 2 Small Turrets, 1 Shield Generator, and 1 Large Turret. This composition is explicitly stated in the New Recruit Special Rules description; Harness Arms remain identified as Engineer-only.
+- The broader conditional-rules and Boost audit is the next development phase.
