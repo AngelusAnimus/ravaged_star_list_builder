@@ -41,3 +41,6 @@ Interactive loadout implementation has begun in Immari. The IWD Oppressor's Anti
 3. When changing the shared game system, increment its revision and update every faction catalogue's `gameSystemRevision`.
 4. Keep each selectable unit's catalogue entry and its top-level entry link together; a unit definition without its catalogue entry link will not appear in New Recruit.
 5. Create a backup branch before significant catalogue changes. The active working branch remains `main`.
+
+
+The Gorkog and Steel Specters weapon-selection audit found no confirmed roster-time weapon loadout choices requiring interactive Builder groups. Spectral Soldiers choose ammunition when activated, and MAR Turrets have a fixed five-model composition. The Steel Specters MAR Turrets description now explicitly lists 1 Telrathi Engineer, 2 Small Turrets, 1 Shield Generator, and 1 Large Turret. A broader conditional-rules and Boost audit is the next development phase.
