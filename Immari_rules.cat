@@ -1579,6 +1579,7 @@ Boost 2: Redeploy</characteristic>
         <infoLink name="Fly" id="rs000000-0000-4000-8000-000000001487" hidden="false" targetId="rs000000-0000-4000-8000-000000000612" type="rule" />
         <infoLink name="Large" id="rs000000-0000-4000-8000-000000001488" hidden="false" targetId="rs000000-0000-4000-8000-000000000619" type="rule" />
         <infoLink name="Nova (2)" id="rs000000-0000-4000-8000-000000001489" hidden="false" targetId="fadf2482-5a84-5123-a35d-53eb83bc7597" type="rule" />
+        <infoLink name="Reaping (8+, 2)" id="rs000000-0000-4000-8000-00000000148c" hidden="false" targetId="076344b9-4758-5ca2-8507-25f73a279ee7" type="rule" />
         <infoLink name="Redeploy" id="rs000000-0000-4000-8000-00000000148d" hidden="false" targetId="rs000000-0000-4000-8000-000000000626" type="rule" />
         <infoLink name="Skirmisher" id="rs000000-0000-4000-8000-00000000148e" hidden="false" targetId="rs000000-0000-4000-8000-00000000062a" type="rule" />
         <infoLink name="Swift" id="rs000000-0000-4000-8000-00000000148f" hidden="false" targetId="rs000000-0000-4000-8000-00000000062f" type="rule" />
@@ -1612,7 +1613,7 @@ Boost 2: Redeploy</characteristic>
             <infoLinks>
             <infoLink name="Close Volley" id="rs000000-0000-4000-8000-000000002537" hidden="false" targetId="rs000000-0000-4000-8000-00000000060b" type="rule" />
             <infoLink name="Point Blank (4)" id="rs000000-0000-4000-8000-000000002538" hidden="false" targetId="rs000000-0000-4000-8000-000000001a0b" type="rule" />
-            <infoLink name="Reaping (8+, 2)" id="rs000000-0000-4000-8000-000000002539" hidden="false" targetId="076344b9-4758-5ca2-8507-25f73a279ee7" type="rule" />
+            
             </infoLinks>
           </selectionEntry>
           <selectionEntry name="Anti-Vehicle Array" id="rs000000-0000-4000-8000-000000002534" hidden="false" collective="false" import="true" type="upgrade">
