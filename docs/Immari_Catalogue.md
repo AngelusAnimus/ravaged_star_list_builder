@@ -79,6 +79,10 @@ This is not represented as a New Recruit selection group. A roster-time choice w
 The catalogue update passed static XML nesting, unique-ID, and regression checks. Owner review confirmed that New Recruit displays the per-attack choice correctly as descriptive gameplay-time text.
 
 
+## Presentation notes
+
+`Infantry` and `Shield Maidens` have empty `special_rules` objects in the detailed JSON. They intentionally omit a unit-level Special Rules profile rather than showing an empty placeholder; their weapon-specific rules remain on their weapon profiles.
+
 ## Runtime effects and Boosts
 
 Boosts are determined during play through the activation draw bag. Their effects remain in the descriptive Boosts profile and are not modelled as roster selections or always-active weapon modifiers. Choices made before an individual attack, such as the Pacifier's melee mode, likewise remain gameplay-time instructions.
