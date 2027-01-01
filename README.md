@@ -32,7 +32,7 @@ Yurion Lazgore is included in each faction catalogue as a Unique Commander merce
 
 All four faction catalogues and the cross-faction Yurion Lazgore integration have been imported and tested by the project owner.
 
-Interactive loadout implementation has begun with the IWD Oppressor in Immari catalogue revision 7. Its Anti-Infantry Array / Anti-Vehicle Array choice is now represented as a required one-of-two Builder selection group and awaits owner-side New Recruit testing. Other source-described choices are still descriptive text and have not yet been implemented as selectable options.
+Interactive loadout implementation has begun with the IWD Oppressor in Immari catalogue revision 7. Its Anti-Infantry Array / Anti-Vehicle Array choice is represented as a required one-of-two Builder selection group and has passed owner testing in New Recruit, including roster behavior and Pretty Cards. Other source-described choices are still descriptive text and have not yet been implemented as selectable options.
 
 ## Maintenance conventions
 
