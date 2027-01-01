@@ -2,7 +2,7 @@
 
 ## Canonical New Recruit files
 
-- Catalogue: `Immari_rules.cat` — revision 9.
+- Catalogue: `Immari_rules.cat` — revision 10.
 - Shared game system: `Ravaged_Star.gst` — revision 10.
 - Source data: `data/Immari.json`.
 
@@ -24,7 +24,7 @@ The shared system includes the concrete Immari rule variants required for exact-
 - Shared rules and conditional Character/Stealth references are linked.
 - Unique units have clickable Unique rules and roster-wide maximum-one constraints.
 - Yurion Lazgore is available as a Commander without a separate Mercenaries force.
-- Weapon and loadout choices are being implemented incrementally as Builder selections. The IWD Oppressor's one-of-two weapon-array choice is now implemented and has passed owner testing in New Recruit. Remaining examples include the Pacifier's conditional melee rules.
+- Weapon and loadout choices are being implemented incrementally as Builder selections. The IWD Oppressor's one-of-two weapon-array choice and the PL-16 Scout Mechs' one-of-two weapon-package choice have passed owner testing in New Recruit. The IWD Diplomat's corrected one-per-hand weapon selection is implemented in revision 10 and awaits a fresh New Recruit check. The Pacifier's conditional melee rules remain to be implemented.
 
 ## Interactive loadout pilot — IWD Oppressor (catalogue revision 7)
 
@@ -38,18 +38,21 @@ Each weapon profile is attached to its own selectable upgrade entry. The group h
 This pilot passed owner testing in New Recruit: the choice is visible, mutually exclusive, changes the roster's selected weapon profile, and displays correctly in Pretty Cards.
 
 
-## Interactive loadout — IWD Diplomat (catalogue revision 8)
+## Interactive loadout — IWD Diplomat (catalogue revision 10)
 
-The IWD Diplomat now has a required `Weapon Selection` group with exactly two of four choices:
+Community clarification established that the Diplomat must take one weapon for each hand, rather than any two weapons from a shared pool. The catalogue now has two required selection groups, each with exactly one choice:
 
-- `Diplomatic Immunity`: RNG M, ATT 3, ACC 4, AP 2, DMG 3; Piercing (8+, 4), Crushing (8+, 4).
-- `Hellfire Cannon`: RNG 8, ATT 5, ACC 4, AP 2, DMG 1; Reaping (8+, 2), Point Blank (5).
+**Right hand — choose one:**
 - `Armor Piercing Cannon`: RNG 8, ATT 3, ACC 4, AP 0, DMG 3; Anti-Armor (8+), Piercing (8+, 3), Point Blank (1).
+- `Hellfire Cannon` (the minigun): RNG 8, ATT 5, ACC 4, AP 2, DMG 1; Reaping (8+, 2), Point Blank (5).
+
+**Left hand — choose one:**
+- `Diplomatic Immunity` (the fist): RNG M, ATT 3, ACC 4, AP 2, DMG 3; Piercing (8+, 4), Crushing (8+, 4).
 - `Focused Precision Laser`: RNG 8, ATT 1, ACC 4, AP 2, DMG 5; Anti-Armor (8+), Piercing (8+, 5), Sniper.
 
-Each weapon profile and its specific rule links are attached to its own selectable upgrade entry. The group has parent-scoped minimum and maximum constraints of two selections. The static “Choose two weapons” sentence has been removed from the Special Rules profile because the Builder group represents that choice. The Boost profile remains descriptive; Boost 3's Close Volley / Point Blank effects are not yet modeled as interactive modifiers.
+Each weapon profile and its specific rule links remain attached to its own selectable upgrade entry. The `Right Hand Weapon` group contains the Armor Piercing Cannon and Hellfire Cannon; the `Left Hand Weapon` group contains Diplomatic Immunity and the Focused Precision Laser. Each group has parent-scoped minimum and maximum constraints of one selection, so neither hand can be left empty or assigned both options. The static “Choose two weapons” sentence has been removed from the Special Rules profile because the two Builder groups now represent the legal configuration. The Boost profile remains descriptive; Boost 3's Close Volley / Point Blank effects are not yet modeled as interactive modifiers.
 
-This implementation passed owner testing in New Recruit: exactly two weapons can be selected, the third is blocked, incomplete selections are flagged, and the roster / Pretty Cards show only the chosen weapon profiles.
+Revision 8's broader choose-two-of-four implementation had passed the initial New Recruit behavior check, but community clarification showed that it did not reflect the faction's actual hand restrictions. Revision 10 corrects that model and awaits a fresh owner test in New Recruit.
 
 
 ## Interactive loadout — IWD PL-16 Scout Mechs (catalogue revision 9)
@@ -61,4 +64,4 @@ The PL-16 Scout Mechs now have a required `Weapon Package` selection group with 
 
 Each package is a selectable upgrade entry containing both weapon profiles and all corresponding weapon-rule links. The group has parent-scoped minimum and maximum constraints of one selection. The static Weapon Options sentence has been removed from the Special Rules profile. The common unit profile, rules, and Boosts remain on the parent unit; Boost effects themselves are still descriptive rather than interactive modifiers.
 
-This implementation passed static XML, ID uniqueness, and shared-rule reference validation. It awaits owner testing in New Recruit.
+This implementation passed static XML, ID uniqueness, and shared-rule reference validation, and the project owner confirmed that the Scout's New Recruit test is successful.
