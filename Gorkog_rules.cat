@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='UTF-8'?>
-<catalogue xmlns="http://www.battlescribe.net/schema/catalogueSchema" name="Gorkog" id="rs000000-0000-4000-8000-000000000003" battleScribeVersion="2.03" gameSystemId="rs000000-0000-4000-8000-000000000001" gameSystemRevision="5" revision="2" library="false">
+<catalogue xmlns="http://www.battlescribe.net/schema/catalogueSchema" name="Gorkog" id="rs000000-0000-4000-8000-000000000003" battleScribeVersion="2.03" gameSystemId="rs000000-0000-4000-8000-000000000001" gameSystemRevision="6" revision="3" library="false">
   <entryLinks>
     <entryLink name="Korvaxx, the Bonecrusher" id="rs000000-0000-4000-8000-00000000110f" hidden="false" import="true" targetId="rs000000-0000-4000-8000-00000000110e" type="selectionEntry" />
     <entryLink name="Null, the Hordemaster" id="rs000000-0000-4000-8000-000000001117" hidden="false" import="true" targetId="rs000000-0000-4000-8000-000000001116" type="selectionEntry" />
@@ -97,6 +97,8 @@ Boost 2: Battle Synergy (12"), Ripping Claws gain Reaping (8+, 3)</characteristi
         <infoLink name="Reaping (8+, 3)" id="rs000000-0000-4000-8000-00000000200c" hidden="false" targetId="c3618e03-e278-57c7-aecd-f2fb71223a22" type="rule" />
         <infoLink name="Stun" id="rs000000-0000-4000-8000-00000000200d" hidden="false" targetId="rs000000-0000-4000-8000-00000000062e" type="rule" />
         <infoLink name="Swift" id="rs000000-0000-4000-8000-00000000200e" hidden="false" targetId="rs000000-0000-4000-8000-00000000062f" type="rule" />
+      
+        <infoLink name="Unique" id="unique-link-rs000000-0000-4000-8000-00000000110e" hidden="false" targetId="9a2e5f8c-7d31-4be9-a629-1c0b4dfe2631" type="rule" />
       </infoLinks>
       <categoryLinks>
         <categoryLink name="Commander" id="rs000000-0000-4000-8000-000000001115" hidden="false" primary="true" targetId="rs000000-0000-4000-8000-0000000003ec" />
@@ -104,6 +106,9 @@ Boost 2: Battle Synergy (12"), Ripping Claws gain Reaping (8+, 3)</characteristi
       <costs>
         <cost name="pts" typeId="rs000000-0000-4000-8000-0000000003e8" value="85" />
       </costs>
+      <constraints>
+        <constraint field="selections" scope="roster" value="1.0" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="true" id="unique-max-rs000000-0000-4000-8000-00000000110e" type="max" />
+      </constraints>
     </selectionEntry>
     <selectionEntry name="Null, the Hordemaster" id="rs000000-0000-4000-8000-000000001116" hidden="false" import="true" type="unit">
       <profiles>
@@ -160,13 +165,18 @@ Boost 2: Swift, Claws and Talons gain Reaping (7+, 3)</characteristic>
         <infoLink name="Scout (6&quot;)" id="rs000000-0000-4000-8000-000000002017" hidden="false" targetId="rs000000-0000-4000-8000-000000001101" type="rule" />
         <infoLink name="Swift" id="rs000000-0000-4000-8000-000000002018" hidden="false" targetId="rs000000-0000-4000-8000-00000000062f" type="rule" />
       
-        <infoLink name="Reaping (7+, 3)" id="b21a6ed7-2f17-4a1d-9c6e-8d0df1d81003" hidden="false" targetId="b21a6ed7-2f17-4a1d-9c6e-8d0df1d80003" type="rule" /></infoLinks>
+        <infoLink name="Reaping (7+, 3)" id="b21a6ed7-2f17-4a1d-9c6e-8d0df1d81003" hidden="false" targetId="b21a6ed7-2f17-4a1d-9c6e-8d0df1d80003" type="rule" />
+        <infoLink name="Unique" id="unique-link-rs000000-0000-4000-8000-000000001116" hidden="false" targetId="9a2e5f8c-7d31-4be9-a629-1c0b4dfe2631" type="rule" />
+      </infoLinks>
       <categoryLinks>
         <categoryLink name="Commander" id="rs000000-0000-4000-8000-00000000111c" hidden="false" primary="true" targetId="rs000000-0000-4000-8000-0000000003ec" />
       </categoryLinks>
       <costs>
         <cost name="pts" typeId="rs000000-0000-4000-8000-0000000003e8" value="90" />
       </costs>
+      <constraints>
+        <constraint field="selections" scope="roster" value="1.0" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="true" id="unique-max-rs000000-0000-4000-8000-000000001116" type="max" />
+      </constraints>
     </selectionEntry>
     <selectionEntry name="Incarnate Grudgemancer" id="rs000000-0000-4000-8000-00000000111d" hidden="false" import="true" type="unit">
       <profiles>
@@ -586,6 +596,8 @@ Boost 3: (Once per game) Interact (Single): Create a new unit of 12 Fleshseekers
         <infoLink name="Reaping (7+, 2)" id="rs000000-0000-4000-8000-000000002058" hidden="false" targetId="dde1b76c-8029-5170-bb8a-2a805b743d9d" type="rule" />
         <infoLink name="Stealth (12&quot;)" id="rs000000-0000-4000-8000-000000002059" hidden="false" targetId="rs000000-0000-4000-8000-000000001107" type="rule" />
         <infoLink name="Swift" id="rs000000-0000-4000-8000-00000000205a" hidden="false" targetId="rs000000-0000-4000-8000-00000000062f" type="rule" />
+      
+        <infoLink name="Unique" id="unique-link-rs000000-0000-4000-8000-000000001147" hidden="false" targetId="9a2e5f8c-7d31-4be9-a629-1c0b4dfe2631" type="rule" />
       </infoLinks>
       <categoryLinks>
         <categoryLink name="Commander" id="rs000000-0000-4000-8000-00000000114d" hidden="false" primary="true" targetId="rs000000-0000-4000-8000-0000000003ec" />
@@ -593,6 +605,9 @@ Boost 3: (Once per game) Interact (Single): Create a new unit of 12 Fleshseekers
       <costs>
         <cost name="pts" typeId="rs000000-0000-4000-8000-0000000003e8" value="95" />
       </costs>
+      <constraints>
+        <constraint field="selections" scope="roster" value="1.0" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="true" id="unique-max-rs000000-0000-4000-8000-000000001147" type="max" />
+      </constraints>
     </selectionEntry>
     <selectionEntry name="Razorspawn" id="rs000000-0000-4000-8000-00000000114e" hidden="false" import="true" type="unit">
       <profiles>
