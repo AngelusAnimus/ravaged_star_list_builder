@@ -7,6 +7,7 @@ This guide sets the display conventions for the Ravaged Star catalogues. The goa
 - Each unit entry should expose one Unit profile with the shared characteristics in the standard order: MOV, W, DEF, LD, Models, Base Size, Unique.
 - Weapon profiles should use the shared fields in this order: RNG, ATT, ACC, AP, DMG, Special Rules.
 - Special Rules and Boosts are separate Abilities profiles. Keep ordinary unit rules in Special Rules and draw-bag Boost effects in Boosts.
+- Include exactly one Boosts profile for each unit. Include a Special Rules profile only when the unit has one or more unit-level special rules; omit it rather than adding an empty placeholder when the source has none. Weapon-specific rules remain in the weapon profile.
 - Keep the standard profile names consistent: `Special Rules` and `Boosts`. Use descriptive weapon names that match the source data and distinguish different profiles where needed.
 
 ## Permanent equipment and selectable options
