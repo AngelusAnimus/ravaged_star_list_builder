@@ -2,7 +2,7 @@
 
 ## Canonical New Recruit files
 
-- Catalogue: `Veil_Touched_rules.cat` — revision 13.
+- Catalogue: `Veil_Touched_rules.cat` — revision 14.
 - Shared game system: `Ravaged_Star.gst` — revision 10.
 - Source data: `data/Veil_Touched.json`.
 
