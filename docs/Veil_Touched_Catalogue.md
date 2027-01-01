@@ -27,4 +27,4 @@ The VTAT Carnage now has a required `Main Weapon` selection group with exactly o
 
 The `Stubber Cannons` remain permanently equipped on the parent unit: RNG 8, ATT 4, ACC 5, AP 0, DMG 2; Piercing (8+, 2), Close Volley. Only the two alternative main-weapon profiles are selectable. Weapon-specific rule links move with those options; the shared Close Volley and Stubber Piercing links remain on the parent. The static “Choose one” sentence is removed from the Special Rules profile because the Builder group represents the choice.
 
-This update passed static XML nesting, unique-ID, profile-placement, and shared-rule regression checks. It awaits owner testing in New Recruit.
+This update passed static XML nesting, unique-ID, profile-placement, and shared-rule regression checks. Owner testing confirmed the weapon options appear correctly in the Builder and on Pretty Cards.
