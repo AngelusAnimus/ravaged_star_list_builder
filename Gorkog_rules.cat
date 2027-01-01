@@ -1,0 +1,1780 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<catalogue xmlns="http://www.battlescribe.net/schema/catalogueSchema" name="Gorkog" id="rs000000-0000-4000-8000-000000000003" battleScribeVersion="2.03" gameSystemId="rs000000-0000-4000-8000-000000000001" gameSystemRevision="4" revision="1" library="false">
+  <entryLinks>
+    <entryLink name="Korvaxx, the Bonecrusher" id="rs000000-0000-4000-8000-00000000110f" hidden="false" import="true" targetId="rs000000-0000-4000-8000-00000000110e" type="selectionEntry" />
+    <entryLink name="Null, the Hordemaster" id="rs000000-0000-4000-8000-000000001117" hidden="false" import="true" targetId="rs000000-0000-4000-8000-000000001116" type="selectionEntry" />
+    <entryLink name="Incarnate Grudgemancer" id="rs000000-0000-4000-8000-00000000111e" hidden="false" import="true" targetId="rs000000-0000-4000-8000-00000000111d" type="selectionEntry" />
+    <entryLink name="Mindshackler" id="rs000000-0000-4000-8000-000000001127" hidden="false" import="true" targetId="rs000000-0000-4000-8000-000000001126" type="selectionEntry" />
+    <entryLink name="Razorqueen" id="rs000000-0000-4000-8000-000000001131" hidden="false" import="true" targetId="rs000000-0000-4000-8000-000000001130" type="selectionEntry" />
+    <entryLink name="Ankarrian Grudge Belcher" id="rs000000-0000-4000-8000-000000001139" hidden="false" import="true" targetId="rs000000-0000-4000-8000-000000001138" type="selectionEntry" />
+    <entryLink name="Grudgewalker" id="rs000000-0000-4000-8000-000000001141" hidden="false" import="true" targetId="rs000000-0000-4000-8000-000000001140" type="selectionEntry" />
+    <entryLink name="Ryavis, the Flesh Eater" id="rs000000-0000-4000-8000-000000001148" hidden="false" import="true" targetId="rs000000-0000-4000-8000-000000001147" type="selectionEntry" />
+    <entryLink name="Razorspawn" id="rs000000-0000-4000-8000-00000000114f" hidden="false" import="true" targetId="rs000000-0000-4000-8000-00000000114e" type="selectionEntry" />
+    <entryLink name="Armored Grudge-Mites" id="rs000000-0000-4000-8000-000000001156" hidden="false" import="true" targetId="rs000000-0000-4000-8000-000000001155" type="selectionEntry" />
+    <entryLink name="Grudge-Mites" id="rs000000-0000-4000-8000-00000000115d" hidden="false" import="true" targetId="rs000000-0000-4000-8000-00000000115c" type="selectionEntry" />
+    <entryLink name="Grudge-Jammers" id="rs000000-0000-4000-8000-000000001164" hidden="false" import="true" targetId="rs000000-0000-4000-8000-000000001163" type="selectionEntry" />
+    <entryLink name="Fleshseekers" id="rs000000-0000-4000-8000-00000000116c" hidden="false" import="true" targetId="rs000000-0000-4000-8000-00000000116b" type="selectionEntry" />
+    <entryLink name="Ankarrian Plasma-Retchers" id="rs000000-0000-4000-8000-000000001173" hidden="false" import="true" targetId="rs000000-0000-4000-8000-000000001172" type="selectionEntry" />
+    <entryLink name="Ankarrian Plasma-Spitters" id="rs000000-0000-4000-8000-00000000117b" hidden="false" import="true" targetId="rs000000-0000-4000-8000-00000000117a" type="selectionEntry" />
+    <entryLink name="Bladefuries" id="rs000000-0000-4000-8000-000000001183" hidden="false" import="true" targetId="rs000000-0000-4000-8000-000000001182" type="selectionEntry" />
+    <entryLink name="Stalkers" id="rs000000-0000-4000-8000-00000000118b" hidden="false" import="true" targetId="rs000000-0000-4000-8000-00000000118a" type="selectionEntry" />
+    <entryLink name="Scream-Skitter" id="rs000000-0000-4000-8000-000000001192" hidden="false" import="true" targetId="rs000000-0000-4000-8000-000000001191" type="selectionEntry" />
+    <entryLink name="Razorbacks" id="rs000000-0000-4000-8000-00000000119a" hidden="false" import="true" targetId="rs000000-0000-4000-8000-000000001199" type="selectionEntry" />
+    <entryLink name="Fleshstealers" id="rs000000-0000-4000-8000-0000000011a2" hidden="false" import="true" targetId="rs000000-0000-4000-8000-0000000011a1" type="selectionEntry" />
+    <entryLink name="Flame Terrors" id="rs000000-0000-4000-8000-0000000011a9" hidden="false" import="true" targetId="rs000000-0000-4000-8000-0000000011a8" type="selectionEntry" />
+    <entryLink name="Rage Terrors" id="rs000000-0000-4000-8000-0000000011b1" hidden="false" import="true" targetId="rs000000-0000-4000-8000-0000000011b0" type="selectionEntry" />
+    <entryLink name="Razorworm" id="rs000000-0000-4000-8000-0000000011b9" hidden="false" import="true" targetId="rs000000-0000-4000-8000-0000000011b8" type="selectionEntry" />
+    <entryLink name="Fleshscorchers" id="rs000000-0000-4000-8000-0000000011c1" hidden="false" import="true" targetId="rs000000-0000-4000-8000-0000000011c0" type="selectionEntry" />
+    <entryLink name="Macidon" id="rs000000-0000-4000-8000-0000000011c9" hidden="false" import="true" targetId="rs000000-0000-4000-8000-0000000011c8" type="selectionEntry" />
+    <entryLink name="Aegidon" id="rs000000-0000-4000-8000-0000000011d0" hidden="false" import="true" targetId="rs000000-0000-4000-8000-0000000011cf" type="selectionEntry" />
+    <entryLink name="Ankarrian Fleshmelter" id="rs000000-0000-4000-8000-0000000011d7" hidden="false" import="true" targetId="rs000000-0000-4000-8000-0000000011d6" type="selectionEntry" />
+  </entryLinks>
+  <sharedSelectionEntries>
+    <selectionEntry name="Korvaxx, the Bonecrusher" id="rs000000-0000-4000-8000-00000000110e" hidden="false" import="true" type="unit">
+      <profiles>
+<profile name="Korvaxx, the Bonecrusher" id="rs000000-0000-4000-8000-000000001110" hidden="false" typeId="rs000000-0000-4000-8000-0000000003e9" typeName="Unit">
+          <characteristics>
+            <characteristic name="MOV" typeId="rs000000-0000-4000-8000-000000003f0">8</characteristic>
+            <characteristic name="W" typeId="rs000000-0000-4000-8000-000000003f1">10</characteristic>
+            <characteristic name="DEF" typeId="rs000000-0000-4000-8000-000000003f2">4</characteristic>
+            <characteristic name="LD" typeId="rs000000-0000-4000-8000-000000003f3">3</characteristic>
+            <characteristic name="Models" typeId="rs000000-0000-4000-8000-000000003f4">1</characteristic>
+            <characteristic name="Base Size" typeId="rs000000-0000-4000-8000-000000003f5">40</characteristic>
+            <characteristic name="Unique" typeId="rs000000-0000-4000-8000-000000003f6">Yes</characteristic>
+          </characteristics>
+        </profile>
+<profile name="Shriek" id="rs000000-0000-4000-8000-000000001111" hidden="false" typeId="rs000000-0000-4000-8000-0000000003ea" typeName="Weapon">
+          <characteristics>
+            <characteristic name="RNG" typeId="rs000000-0000-4000-8000-000000003f7">4</characteristic>
+            <characteristic name="ATT" typeId="rs000000-0000-4000-8000-000000003f8">1</characteristic>
+            <characteristic name="ACC" typeId="rs000000-0000-4000-8000-000000003f9">3</characteristic>
+            <characteristic name="AP" typeId="rs000000-0000-4000-8000-000000003fa">1</characteristic>
+            <characteristic name="DMG" typeId="rs000000-0000-4000-8000-000000003fb">1</characteristic>
+            <characteristic name="Special Rules" typeId="rs000000-0000-4000-8000-000000003fc">Assault; Blast; Stun</characteristic>
+          </characteristics>
+        </profile>
+<profile name="Ripping Claws" id="rs000000-0000-4000-8000-000000001112" hidden="false" typeId="rs000000-0000-4000-8000-0000000003ea" typeName="Weapon">
+          <characteristics>
+            <characteristic name="RNG" typeId="rs000000-0000-4000-8000-000000003f7">M</characteristic>
+            <characteristic name="ATT" typeId="rs000000-0000-4000-8000-000000003f8">5</characteristic>
+            <characteristic name="ACC" typeId="rs000000-0000-4000-8000-000000003f9">3</characteristic>
+            <characteristic name="AP" typeId="rs000000-0000-4000-8000-000000003fa">1</characteristic>
+            <characteristic name="DMG" typeId="rs000000-0000-4000-8000-000000003fb">3</characteristic>
+            <characteristic name="Special Rules" typeId="rs000000-0000-4000-8000-000000003fc">Piercing (8+, 3); Reaping (8+, 2)</characteristic>
+          </characteristics>
+        </profile>
+<profile name="Special Rules" id="rs000000-0000-4000-8000-000000001113" hidden="false" typeId="rs000000-0000-4000-8000-0000000003eb" typeName="Abilities">
+          <characteristics>
+            <characteristic name="Description" typeId="rs000000-0000-4000-8000-000000003fd">Unique
+Fly
+Inspiring (12")
+Counterstrike
+Character
+Bulky (3)
+Armored (1)</characteristic>
+          </characteristics>
+        </profile>
+<profile name="Boosts" id="rs000000-0000-4000-8000-000000001114" hidden="false" typeId="rs000000-0000-4000-8000-0000000003eb" typeName="Abilities">
+          <characteristics>
+            <characteristic name="Description" typeId="rs000000-0000-4000-8000-000000003fd">Boost 1: Swift, Fear (12")
+Boost 2: Battle Synergy (12"), Ripping Claws gain Reaping (8+, 3)</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <infoLinks>
+        <infoLink name="Armored (1)" id="rs000000-0000-4000-8000-000000002000" hidden="false" targetId="6a0c5499-e76b-5485-8ab6-315ce634844f" type="rule" />
+        <infoLink name="Assault" id="rs000000-0000-4000-8000-000000002001" hidden="false" targetId="rs000000-0000-4000-8000-000000000603" type="rule" />
+        <infoLink name="Battle Synergy (12&quot;)" id="rs000000-0000-4000-8000-000000002002" hidden="false" targetId="5f36a9eb-3882-5b4f-84f5-5ae884849a0c" type="rule" />
+        <infoLink name="Blast" id="rs000000-0000-4000-8000-000000002003" hidden="false" targetId="rs000000-0000-4000-8000-000000000605" type="rule" />
+        <infoLink name="Bulky (3)" id="rs000000-0000-4000-8000-000000002004" hidden="false" targetId="302ca9fd-6f15-52ee-b08c-74c3e823da16" type="rule" />
+        <infoLink name="Character" id="rs000000-0000-4000-8000-000000002005" hidden="false" targetId="rs000000-0000-4000-8000-000000000609" type="rule" />
+        <infoLink name="Counterstrike" id="rs000000-0000-4000-8000-000000002006" hidden="false" targetId="rs000000-0000-4000-8000-00000000060c" type="rule" />
+        <infoLink name="Fear (12&quot;)" id="rs000000-0000-4000-8000-000000002007" hidden="false" targetId="c66796dc-ac0a-5ead-92a1-ff26ea7230d4" type="rule" />
+        <infoLink name="Fly" id="rs000000-0000-4000-8000-000000002008" hidden="false" targetId="rs000000-0000-4000-8000-000000000612" type="rule" />
+        <infoLink name="Inspiring (12&quot;)" id="rs000000-0000-4000-8000-000000002009" hidden="false" targetId="687ae43c-d592-573a-8bb3-d04405bbe8e3" type="rule" />
+        <infoLink name="Piercing (8+, 3)" id="rs000000-0000-4000-8000-00000000200a" hidden="false" targetId="bba2b453-b611-5417-a26c-f7b975bde9f8" type="rule" />
+        <infoLink name="Reaping (8+, 2)" id="rs000000-0000-4000-8000-00000000200b" hidden="false" targetId="076344b9-4758-5ca2-8507-25f73a279ee7" type="rule" />
+        <infoLink name="Reaping (8+, 3)" id="rs000000-0000-4000-8000-00000000200c" hidden="false" targetId="c3618e03-e278-57c7-aecd-f2fb71223a22" type="rule" />
+        <infoLink name="Stun" id="rs000000-0000-4000-8000-00000000200d" hidden="false" targetId="rs000000-0000-4000-8000-00000000062e" type="rule" />
+        <infoLink name="Swift" id="rs000000-0000-4000-8000-00000000200e" hidden="false" targetId="rs000000-0000-4000-8000-00000000062f" type="rule" />
+      </infoLinks>
+      <categoryLinks>
+        <categoryLink name="Commander" id="rs000000-0000-4000-8000-000000001115" hidden="false" primary="true" targetId="rs000000-0000-4000-8000-000000003ec" />
+      </categoryLinks>
+      <costs>
+        <cost name="pts" typeId="rs000000-0000-4000-8000-0000000003e8" value="85" />
+      </costs>
+    </selectionEntry>
+    <selectionEntry name="Null, the Hordemaster" id="rs000000-0000-4000-8000-000000001116" hidden="false" import="true" type="unit">
+      <profiles>
+<profile name="Null, the Hordemaster" id="rs000000-0000-4000-8000-000000001118" hidden="false" typeId="rs000000-0000-4000-8000-0000000003e9" typeName="Unit">
+          <characteristics>
+            <characteristic name="MOV" typeId="rs000000-0000-4000-8000-000000003f0">8</characteristic>
+            <characteristic name="W" typeId="rs000000-0000-4000-8000-000000003f1">8</characteristic>
+            <characteristic name="DEF" typeId="rs000000-0000-4000-8000-000000003f2">5</characteristic>
+            <characteristic name="LD" typeId="rs000000-0000-4000-8000-000000003f3">4</characteristic>
+            <characteristic name="Models" typeId="rs000000-0000-4000-8000-000000003f4">1</characteristic>
+            <characteristic name="Base Size" typeId="rs000000-0000-4000-8000-000000003f5">32</characteristic>
+            <characteristic name="Unique" typeId="rs000000-0000-4000-8000-000000003f6">Yes</characteristic>
+          </characteristics>
+        </profile>
+<profile name="Claws and Talons" id="rs000000-0000-4000-8000-000000001119" hidden="false" typeId="rs000000-0000-4000-8000-0000000003ea" typeName="Weapon">
+          <characteristics>
+            <characteristic name="RNG" typeId="rs000000-0000-4000-8000-000000003f7">M</characteristic>
+            <characteristic name="ATT" typeId="rs000000-0000-4000-8000-000000003f8">5</characteristic>
+            <characteristic name="ACC" typeId="rs000000-0000-4000-8000-000000003f9">3</characteristic>
+            <characteristic name="AP" typeId="rs000000-0000-4000-8000-000000003fa">1</characteristic>
+            <characteristic name="DMG" typeId="rs000000-0000-4000-8000-000000003fb">2</characteristic>
+            <characteristic name="Special Rules" typeId="rs000000-0000-4000-8000-000000003fc">Reaping (7+, 2); Piercing (7+, 3)</characteristic>
+          </characteristics>
+        </profile>
+<profile name="Special Rules" id="rs000000-0000-4000-8000-00000000111a" hidden="false" typeId="rs000000-0000-4000-8000-0000000003eb" typeName="Abilities">
+          <characteristics>
+            <characteristic name="Description" typeId="rs000000-0000-4000-8000-000000003fd">Unique
+Inspiring (12")
+Counterstrike
+Battle Synergy (12")
+Character
+Scout (6")
+Bulky (2)
+Interact (Single): Once per activation, choose a friendly Core unit within 12" that has already activated; return that unit's activation token to the pool
+(Aura) Friendly Fleshseeker units within 12" have Scout (6")</characteristic>
+          </characteristics>
+        </profile>
+<profile name="Boosts" id="rs000000-0000-4000-8000-00000000111b" hidden="false" typeId="rs000000-0000-4000-8000-0000000003eb" typeName="Abilities">
+          <characteristics>
+            <characteristic name="Description" typeId="rs000000-0000-4000-8000-000000003fd">Boost 1: Heal (Core, 6)
+Boost 2: Swift, Claws and Talons gain Reaping (7+, 3)</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <infoLinks>
+        <infoLink name="Battle Synergy (12&quot;)" id="rs000000-0000-4000-8000-00000000200f" hidden="false" targetId="5f36a9eb-3882-5b4f-84f5-5ae884849a0c" type="rule" />
+        <infoLink name="Bulky (2)" id="rs000000-0000-4000-8000-000000002010" hidden="false" targetId="a52fb7d9-8a34-52b5-9091-47ac3288392d" type="rule" />
+        <infoLink name="Character" id="rs000000-0000-4000-8000-000000002011" hidden="false" targetId="rs000000-0000-4000-8000-000000000609" type="rule" />
+        <infoLink name="Counterstrike" id="rs000000-0000-4000-8000-000000002012" hidden="false" targetId="rs000000-0000-4000-8000-00000000060c" type="rule" />
+        <infoLink name="Heal (Core, 6)" id="rs000000-0000-4000-8000-000000002013" hidden="false" targetId="rs000000-0000-4000-8000-000000001100" type="rule" />
+        <infoLink name="Inspiring (12&quot;)" id="rs000000-0000-4000-8000-000000002014" hidden="false" targetId="687ae43c-d592-573a-8bb3-d04405bbe8e3" type="rule" />
+        <infoLink name="Piercing (7+, 3)" id="rs000000-0000-4000-8000-000000002015" hidden="false" targetId="27178269-830a-5af8-9e53-4ca8246823e2" type="rule" />
+        <infoLink name="Reaping (7+, 2)" id="rs000000-0000-4000-8000-000000002016" hidden="false" targetId="dde1b76c-8029-5170-bb8a-2a805b743d9d" type="rule" />
+        <infoLink name="Scout (6&quot;)" id="rs000000-0000-4000-8000-000000002017" hidden="false" targetId="rs000000-0000-4000-8000-000000001101" type="rule" />
+        <infoLink name="Swift" id="rs000000-0000-4000-8000-000000002018" hidden="false" targetId="rs000000-0000-4000-8000-00000000062f" type="rule" />
+      </infoLinks>
+      <categoryLinks>
+        <categoryLink name="Commander" id="rs000000-0000-4000-8000-00000000111c" hidden="false" primary="true" targetId="rs000000-0000-4000-8000-000000003ec" />
+      </categoryLinks>
+      <costs>
+        <cost name="pts" typeId="rs000000-0000-4000-8000-0000000003e8" value="90" />
+      </costs>
+    </selectionEntry>
+    <selectionEntry name="Incarnate Grudgemancer" id="rs000000-0000-4000-8000-00000000111d" hidden="false" import="true" type="unit">
+      <profiles>
+<profile name="Incarnate Grudgemancer" id="rs000000-0000-4000-8000-00000000111f" hidden="false" typeId="rs000000-0000-4000-8000-0000000003e9" typeName="Unit">
+          <characteristics>
+            <characteristic name="MOV" typeId="rs000000-0000-4000-8000-000000003f0">6</characteristic>
+            <characteristic name="W" typeId="rs000000-0000-4000-8000-000000003f1">6</characteristic>
+            <characteristic name="DEF" typeId="rs000000-0000-4000-8000-000000003f2">4</characteristic>
+            <characteristic name="LD" typeId="rs000000-0000-4000-8000-000000003f3">4</characteristic>
+            <characteristic name="Models" typeId="rs000000-0000-4000-8000-000000003f4">1</characteristic>
+            <characteristic name="Base Size" typeId="rs000000-0000-4000-8000-000000003f5">40</characteristic>
+            <characteristic name="Unique" typeId="rs000000-0000-4000-8000-000000003f6">No</characteristic>
+          </characteristics>
+        </profile>
+<profile name="Grudge Spray" id="rs000000-0000-4000-8000-000000001120" hidden="false" typeId="rs000000-0000-4000-8000-0000000003ea" typeName="Weapon">
+          <characteristics>
+            <characteristic name="RNG" typeId="rs000000-0000-4000-8000-000000003f7">8</characteristic>
+            <characteristic name="ATT" typeId="rs000000-0000-4000-8000-000000003f8">2</characteristic>
+            <characteristic name="ACC" typeId="rs000000-0000-4000-8000-000000003f9">4</characteristic>
+            <characteristic name="AP" typeId="rs000000-0000-4000-8000-000000003fa">1</characteristic>
+            <characteristic name="DMG" typeId="rs000000-0000-4000-8000-000000003fb">1</characteristic>
+            <characteristic name="Special Rules" typeId="rs000000-0000-4000-8000-000000003fc">Short; Blast; Stun</characteristic>
+          </characteristics>
+        </profile>
+<profile name="Grudge Talon" id="rs000000-0000-4000-8000-000000001121" hidden="false" typeId="rs000000-0000-4000-8000-0000000003ea" typeName="Weapon">
+          <characteristics>
+            <characteristic name="RNG" typeId="rs000000-0000-4000-8000-000000003f7">8</characteristic>
+            <characteristic name="ATT" typeId="rs000000-0000-4000-8000-000000003f8">2</characteristic>
+            <characteristic name="ACC" typeId="rs000000-0000-4000-8000-000000003f9">4</characteristic>
+            <characteristic name="AP" typeId="rs000000-0000-4000-8000-000000003fa">3</characteristic>
+            <characteristic name="DMG" typeId="rs000000-0000-4000-8000-000000003fb">4</characteristic>
+            <characteristic name="Special Rules" typeId="rs000000-0000-4000-8000-000000003fc">Anti-Armor (8+)</characteristic>
+          </characteristics>
+        </profile>
+<profile name="Claws and Talons" id="rs000000-0000-4000-8000-000000001122" hidden="false" typeId="rs000000-0000-4000-8000-0000000003ea" typeName="Weapon">
+          <characteristics>
+            <characteristic name="RNG" typeId="rs000000-0000-4000-8000-000000003f7">M</characteristic>
+            <characteristic name="ATT" typeId="rs000000-0000-4000-8000-000000003f8">5</characteristic>
+            <characteristic name="ACC" typeId="rs000000-0000-4000-8000-000000003f9">3</characteristic>
+            <characteristic name="AP" typeId="rs000000-0000-4000-8000-000000003fa">1</characteristic>
+            <characteristic name="DMG" typeId="rs000000-0000-4000-8000-000000003fb">2</characteristic>
+            <characteristic name="Special Rules" typeId="rs000000-0000-4000-8000-000000003fc">Reaping (7+, 2); Piercing (7+, 3)</characteristic>
+          </characteristics>
+        </profile>
+<profile name="Special Rules" id="rs000000-0000-4000-8000-000000001123" hidden="false" typeId="rs000000-0000-4000-8000-0000000003eb" typeName="Abilities">
+          <characteristics>
+            <characteristic name="Description" typeId="rs000000-0000-4000-8000-000000003fd">Character
+Bulky (2)
+(Aura) All enemy units treat all area within 12" of this unit as Difficult Terrain</characteristic>
+          </characteristics>
+        </profile>
+<profile name="Boosts" id="rs000000-0000-4000-8000-000000001124" hidden="false" typeId="rs000000-0000-4000-8000-0000000003eb" typeName="Abilities">
+          <characteristics>
+            <characteristic name="Description" typeId="rs000000-0000-4000-8000-000000003fd">Boost 1: Interact (Single): Choose a friendly unit that is not Huge within 12"; that unit can immediately Redeploy for free
+Boost 2: Grudge Spray gains Nova (2)</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <infoLinks>
+        <infoLink name="Anti-Armor (8+)" id="rs000000-0000-4000-8000-000000002019" hidden="false" targetId="be3d5976-9859-580f-a9fc-96f6130c7e30" type="rule" />
+        <infoLink name="Blast" id="rs000000-0000-4000-8000-00000000201a" hidden="false" targetId="rs000000-0000-4000-8000-000000000605" type="rule" />
+        <infoLink name="Bulky (2)" id="rs000000-0000-4000-8000-00000000201b" hidden="false" targetId="a52fb7d9-8a34-52b5-9091-47ac3288392d" type="rule" />
+        <infoLink name="Character" id="rs000000-0000-4000-8000-00000000201c" hidden="false" targetId="rs000000-0000-4000-8000-000000000609" type="rule" />
+        <infoLink name="Huge" id="rs000000-0000-4000-8000-00000000201d" hidden="false" targetId="rs000000-0000-4000-8000-000000000615" type="rule" />
+        <infoLink name="Nova (2)" id="rs000000-0000-4000-8000-00000000201e" hidden="false" targetId="fadf2482-5a84-5123-a35d-53eb83bc7597" type="rule" />
+        <infoLink name="Piercing (7+, 3)" id="rs000000-0000-4000-8000-00000000201f" hidden="false" targetId="27178269-830a-5af8-9e53-4ca8246823e2" type="rule" />
+        <infoLink name="Reaping (7+, 2)" id="rs000000-0000-4000-8000-000000002020" hidden="false" targetId="dde1b76c-8029-5170-bb8a-2a805b743d9d" type="rule" />
+        <infoLink name="Redeploy" id="rs000000-0000-4000-8000-000000002021" hidden="false" targetId="rs000000-0000-4000-8000-000000000626" type="rule" />
+        <infoLink name="Short" id="rs000000-0000-4000-8000-000000002022" hidden="false" targetId="rs000000-0000-4000-8000-000000000629" type="rule" />
+        <infoLink name="Stun" id="rs000000-0000-4000-8000-000000002023" hidden="false" targetId="rs000000-0000-4000-8000-00000000062e" type="rule" />
+      </infoLinks>
+      <categoryLinks>
+        <categoryLink name="Commander" id="rs000000-0000-4000-8000-000000001125" hidden="false" primary="true" targetId="rs000000-0000-4000-8000-000000003ec" />
+      </categoryLinks>
+      <costs>
+        <cost name="pts" typeId="rs000000-0000-4000-8000-0000000003e8" value="65" />
+      </costs>
+    </selectionEntry>
+    <selectionEntry name="Mindshackler" id="rs000000-0000-4000-8000-000000001126" hidden="false" import="true" type="unit">
+      <profiles>
+<profile name="Mindshackler" id="rs000000-0000-4000-8000-000000001128" hidden="false" typeId="rs000000-0000-4000-8000-0000000003e9" typeName="Unit">
+          <characteristics>
+            <characteristic name="MOV" typeId="rs000000-0000-4000-8000-000000003f0">6</characteristic>
+            <characteristic name="W" typeId="rs000000-0000-4000-8000-000000003f1">10</characteristic>
+            <characteristic name="DEF" typeId="rs000000-0000-4000-8000-000000003f2">5</characteristic>
+            <characteristic name="LD" typeId="rs000000-0000-4000-8000-000000003f3">5</characteristic>
+            <characteristic name="Models" typeId="rs000000-0000-4000-8000-000000003f4">1</characteristic>
+            <characteristic name="Base Size" typeId="rs000000-0000-4000-8000-000000003f5">65x55</characteristic>
+            <characteristic name="Unique" typeId="rs000000-0000-4000-8000-000000003f6">No</characteristic>
+          </characteristics>
+        </profile>
+<profile name="Tripod Legs" id="rs000000-0000-4000-8000-000000001129" hidden="false" typeId="rs000000-0000-4000-8000-0000000003ea" typeName="Weapon">
+          <characteristics>
+            <characteristic name="RNG" typeId="rs000000-0000-4000-8000-000000003f7">M</characteristic>
+            <characteristic name="ATT" typeId="rs000000-0000-4000-8000-000000003f8">3</characteristic>
+            <characteristic name="ACC" typeId="rs000000-0000-4000-8000-000000003f9">4</characteristic>
+            <characteristic name="AP" typeId="rs000000-0000-4000-8000-000000003fa">1</characteristic>
+            <characteristic name="DMG" typeId="rs000000-0000-4000-8000-000000003fb">2</characteristic>
+            <characteristic name="Special Rules" typeId="rs000000-0000-4000-8000-000000003fc"></characteristic>
+          </characteristics>
+        </profile>
+<profile name="Mind Blast" id="rs000000-0000-4000-8000-00000000112a" hidden="false" typeId="rs000000-0000-4000-8000-0000000003ea" typeName="Weapon">
+          <characteristics>
+            <characteristic name="RNG" typeId="rs000000-0000-4000-8000-000000003f7">8</characteristic>
+            <characteristic name="ATT" typeId="rs000000-0000-4000-8000-000000003f8">3</characteristic>
+            <characteristic name="ACC" typeId="rs000000-0000-4000-8000-000000003f9">3</characteristic>
+            <characteristic name="AP" typeId="rs000000-0000-4000-8000-000000003fa">1</characteristic>
+            <characteristic name="DMG" typeId="rs000000-0000-4000-8000-000000003fb">2</characteristic>
+            <characteristic name="Special Rules" typeId="rs000000-0000-4000-8000-000000003fc">Blast; Stun</characteristic>
+          </characteristics>
+        </profile>
+<profile name="Mind Strike" id="rs000000-0000-4000-8000-00000000112b" hidden="false" typeId="rs000000-0000-4000-8000-0000000003ea" typeName="Weapon">
+          <characteristics>
+            <characteristic name="RNG" typeId="rs000000-0000-4000-8000-000000003f7">8</characteristic>
+            <characteristic name="ATT" typeId="rs000000-0000-4000-8000-000000003f8">1</characteristic>
+            <characteristic name="ACC" typeId="rs000000-0000-4000-8000-000000003f9">3</characteristic>
+            <characteristic name="AP" typeId="rs000000-0000-4000-8000-000000003fa">3</characteristic>
+            <characteristic name="DMG" typeId="rs000000-0000-4000-8000-000000003fb">5</characteristic>
+            <characteristic name="Special Rules" typeId="rs000000-0000-4000-8000-000000003fc">Stun; Sniper; Anti-Armor (7+); Ignore Cover</characteristic>
+          </characteristics>
+        </profile>
+<profile name="Mind Pulse" id="rs000000-0000-4000-8000-00000000112c" hidden="false" typeId="rs000000-0000-4000-8000-0000000003ea" typeName="Weapon">
+          <characteristics>
+            <characteristic name="RNG" typeId="rs000000-0000-4000-8000-000000003f7">12</characteristic>
+            <characteristic name="ATT" typeId="rs000000-0000-4000-8000-000000003f8">1</characteristic>
+            <characteristic name="ACC" typeId="rs000000-0000-4000-8000-000000003f9">3</characteristic>
+            <characteristic name="AP" typeId="rs000000-0000-4000-8000-000000003fa">2</characteristic>
+            <characteristic name="DMG" typeId="rs000000-0000-4000-8000-000000003fb">2</characteristic>
+            <characteristic name="Special Rules" typeId="rs000000-0000-4000-8000-000000003fc">Boost Only; Nova (4); Short; Stun; Volley Fire</characteristic>
+          </characteristics>
+        </profile>
+<profile name="Special Rules" id="rs000000-0000-4000-8000-00000000112d" hidden="false" typeId="rs000000-0000-4000-8000-0000000003eb" typeName="Abilities">
+          <characteristics>
+            <characteristic name="Description" typeId="rs000000-0000-4000-8000-000000003fd">Large
+Heavy Impact (1)
+Armored (1)
+Fear (12")
+Explodes (3")</characteristic>
+          </characteristics>
+        </profile>
+<profile name="Boosts" id="rs000000-0000-4000-8000-00000000112e" hidden="false" typeId="rs000000-0000-4000-8000-0000000003eb" typeName="Abilities">
+          <characteristics>
+            <characteristic name="Description" typeId="rs000000-0000-4000-8000-000000003fd">Boost 1: Multi-fire (2), but one must be Mind Pulse</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <infoLinks>
+        <infoLink name="Anti-Armor (7+)" id="rs000000-0000-4000-8000-000000002024" hidden="false" targetId="8c77c404-306a-58df-9a25-5038cd39e0ac" type="rule" />
+        <infoLink name="Armored (1)" id="rs000000-0000-4000-8000-000000002025" hidden="false" targetId="6a0c5499-e76b-5485-8ab6-315ce634844f" type="rule" />
+        <infoLink name="Blast" id="rs000000-0000-4000-8000-000000002026" hidden="false" targetId="rs000000-0000-4000-8000-000000000605" type="rule" />
+        <infoLink name="Boost Only" id="rs000000-0000-4000-8000-000000002027" hidden="false" targetId="rs000000-0000-4000-8000-000000000607" type="rule" />
+        <infoLink name="Explodes (3&quot;)" id="rs000000-0000-4000-8000-000000002028" hidden="false" targetId="9d8b8eb8-29f4-5c35-a0be-1d8e58193259" type="rule" />
+        <infoLink name="Fear (12&quot;)" id="rs000000-0000-4000-8000-000000002029" hidden="false" targetId="c66796dc-ac0a-5ead-92a1-ff26ea7230d4" type="rule" />
+        <infoLink name="Heavy Impact (1)" id="rs000000-0000-4000-8000-00000000202a" hidden="false" targetId="22df972d-8c07-5574-9f0a-5970660b86a5" type="rule" />
+        <infoLink name="Impact (1)" id="rs000000-0000-4000-8000-00000000202b" hidden="false" targetId="ae5c0efc-05a4-5ff5-a2ff-e934f79c271b" type="rule" />
+        <infoLink name="Large" id="rs000000-0000-4000-8000-00000000202c" hidden="false" targetId="rs000000-0000-4000-8000-000000000619" type="rule" />
+        <infoLink name="Multi-fire (2)" id="rs000000-0000-4000-8000-00000000202d" hidden="false" targetId="309d542a-c1c0-505b-8674-9e79cd8fab1a" type="rule" />
+        <infoLink name="Nova (4)" id="rs000000-0000-4000-8000-00000000202e" hidden="false" targetId="37f7e452-95f5-5cc1-85bf-d46437b9eac5" type="rule" />
+        <infoLink name="Short" id="rs000000-0000-4000-8000-00000000202f" hidden="false" targetId="rs000000-0000-4000-8000-000000000629" type="rule" />
+        <infoLink name="Sniper" id="rs000000-0000-4000-8000-000000002030" hidden="false" targetId="rs000000-0000-4000-8000-00000000062b" type="rule" />
+        <infoLink name="Stun" id="rs000000-0000-4000-8000-000000002031" hidden="false" targetId="rs000000-0000-4000-8000-00000000062e" type="rule" />
+        <infoLink name="Volley Fire" id="rs000000-0000-4000-8000-000000002032" hidden="false" targetId="rs000000-0000-4000-8000-000000000633" type="rule" />
+      </infoLinks>
+      <categoryLinks>
+        <categoryLink name="Commander" id="rs000000-0000-4000-8000-00000000112f" hidden="false" primary="true" targetId="rs000000-0000-4000-8000-000000003ec" />
+      </categoryLinks>
+      <costs>
+        <cost name="pts" typeId="rs000000-0000-4000-8000-0000000003e8" value="80" />
+      </costs>
+    </selectionEntry>
+    <selectionEntry name="Razorqueen" id="rs000000-0000-4000-8000-000000001130" hidden="false" import="true" type="unit">
+      <profiles>
+<profile name="Razorqueen" id="rs000000-0000-4000-8000-000000001132" hidden="false" typeId="rs000000-0000-4000-8000-0000000003e9" typeName="Unit">
+          <characteristics>
+            <characteristic name="MOV" typeId="rs000000-0000-4000-8000-000000003f0">6</characteristic>
+            <characteristic name="W" typeId="rs000000-0000-4000-8000-000000003f1">10</characteristic>
+            <characteristic name="DEF" typeId="rs000000-0000-4000-8000-000000003f2">5</characteristic>
+            <characteristic name="LD" typeId="rs000000-0000-4000-8000-000000003f3">4</characteristic>
+            <characteristic name="Models" typeId="rs000000-0000-4000-8000-000000003f4">1</characteristic>
+            <characteristic name="Base Size" typeId="rs000000-0000-4000-8000-000000003f5">90x65</characteristic>
+            <characteristic name="Unique" typeId="rs000000-0000-4000-8000-000000003f6">No</characteristic>
+          </characteristics>
+        </profile>
+<profile name="Razorbite" id="rs000000-0000-4000-8000-000000001133" hidden="false" typeId="rs000000-0000-4000-8000-0000000003ea" typeName="Weapon">
+          <characteristics>
+            <characteristic name="RNG" typeId="rs000000-0000-4000-8000-000000003f7">M</characteristic>
+            <characteristic name="ATT" typeId="rs000000-0000-4000-8000-000000003f8">3</characteristic>
+            <characteristic name="ACC" typeId="rs000000-0000-4000-8000-000000003f9">4</characteristic>
+            <characteristic name="AP" typeId="rs000000-0000-4000-8000-000000003fa">1</characteristic>
+            <characteristic name="DMG" typeId="rs000000-0000-4000-8000-000000003fb">3</characteristic>
+            <characteristic name="Special Rules" typeId="rs000000-0000-4000-8000-000000003fc">Piercing (8+, 3)</characteristic>
+          </characteristics>
+        </profile>
+<profile name="Razorspray" id="rs000000-0000-4000-8000-000000001134" hidden="false" typeId="rs000000-0000-4000-8000-0000000003ea" typeName="Weapon">
+          <characteristics>
+            <characteristic name="RNG" typeId="rs000000-0000-4000-8000-000000003f7">8</characteristic>
+            <characteristic name="ATT" typeId="rs000000-0000-4000-8000-000000003f8">1</characteristic>
+            <characteristic name="ACC" typeId="rs000000-0000-4000-8000-000000003f9">4</characteristic>
+            <characteristic name="AP" typeId="rs000000-0000-4000-8000-000000003fa">1</characteristic>
+            <characteristic name="DMG" typeId="rs000000-0000-4000-8000-000000003fb">1</characteristic>
+            <characteristic name="Special Rules" typeId="rs000000-0000-4000-8000-000000003fc">Short; Blast; Stun</characteristic>
+          </characteristics>
+        </profile>
+<profile name="Special Rules" id="rs000000-0000-4000-8000-000000001135" hidden="false" typeId="rs000000-0000-4000-8000-0000000003eb" typeName="Abilities">
+          <characteristics>
+            <characteristic name="Description" typeId="rs000000-0000-4000-8000-000000003fd">Armored (2)
+Large
+Impact (3)
+Heal (Razorspawn, 5)</characteristic>
+          </characteristics>
+        </profile>
+<profile name="Boosts" id="rs000000-0000-4000-8000-000000001136" hidden="false" typeId="rs000000-0000-4000-8000-0000000003eb" typeName="Abilities">
+          <characteristics>
+            <characteristic name="Description" typeId="rs000000-0000-4000-8000-000000003fd">Boost 1: Can use the Heal ability twice in the same turn
+Boost 2: (Once per game) Interact (Free): Create a new unit of 10 Razorspawn within 3" of this model</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <infoLinks>
+        <infoLink name="Armored (2)" id="rs000000-0000-4000-8000-000000002033" hidden="false" targetId="15ae9a3b-f4c6-51bb-ac9e-d070fea26015" type="rule" />
+        <infoLink name="Blast" id="rs000000-0000-4000-8000-000000002034" hidden="false" targetId="rs000000-0000-4000-8000-000000000605" type="rule" />
+        <infoLink name="Heal (Razorspawn, 5)" id="rs000000-0000-4000-8000-000000002035" hidden="false" targetId="rs000000-0000-4000-8000-000000001102" type="rule" />
+        <infoLink name="Impact (3)" id="rs000000-0000-4000-8000-000000002036" hidden="false" targetId="a897bb80-19b5-5dda-a537-04acf4b0adf2" type="rule" />
+        <infoLink name="Large" id="rs000000-0000-4000-8000-000000002037" hidden="false" targetId="rs000000-0000-4000-8000-000000000619" type="rule" />
+        <infoLink name="Piercing (8+, 3)" id="rs000000-0000-4000-8000-000000002038" hidden="false" targetId="bba2b453-b611-5417-a26c-f7b975bde9f8" type="rule" />
+        <infoLink name="Short" id="rs000000-0000-4000-8000-000000002039" hidden="false" targetId="rs000000-0000-4000-8000-000000000629" type="rule" />
+        <infoLink name="Stun" id="rs000000-0000-4000-8000-00000000203a" hidden="false" targetId="rs000000-0000-4000-8000-00000000062e" type="rule" />
+      </infoLinks>
+      <categoryLinks>
+        <categoryLink name="Commander" id="rs000000-0000-4000-8000-000000001137" hidden="false" primary="true" targetId="rs000000-0000-4000-8000-000000003ec" />
+      </categoryLinks>
+      <costs>
+        <cost name="pts" typeId="rs000000-0000-4000-8000-0000000003e8" value="50" />
+      </costs>
+    </selectionEntry>
+    <selectionEntry name="Ankarrian Grudge Belcher" id="rs000000-0000-4000-8000-000000001138" hidden="false" import="true" type="unit">
+      <profiles>
+<profile name="Ankarrian Grudge Belcher" id="rs000000-0000-4000-8000-00000000113a" hidden="false" typeId="rs000000-0000-4000-8000-0000000003e9" typeName="Unit">
+          <characteristics>
+            <characteristic name="MOV" typeId="rs000000-0000-4000-8000-000000003f0">6</characteristic>
+            <characteristic name="W" typeId="rs000000-0000-4000-8000-000000003f1">10</characteristic>
+            <characteristic name="DEF" typeId="rs000000-0000-4000-8000-000000003f2">5</characteristic>
+            <characteristic name="LD" typeId="rs000000-0000-4000-8000-000000003f3">4</characteristic>
+            <characteristic name="Models" typeId="rs000000-0000-4000-8000-000000003f4">1</characteristic>
+            <characteristic name="Base Size" typeId="rs000000-0000-4000-8000-000000003f5">90x65</characteristic>
+            <characteristic name="Unique" typeId="rs000000-0000-4000-8000-000000003f6">No</characteristic>
+          </characteristics>
+        </profile>
+<profile name="Razorbite" id="rs000000-0000-4000-8000-00000000113b" hidden="false" typeId="rs000000-0000-4000-8000-0000000003ea" typeName="Weapon">
+          <characteristics>
+            <characteristic name="RNG" typeId="rs000000-0000-4000-8000-000000003f7">M</characteristic>
+            <characteristic name="ATT" typeId="rs000000-0000-4000-8000-000000003f8">3</characteristic>
+            <characteristic name="ACC" typeId="rs000000-0000-4000-8000-000000003f9">4</characteristic>
+            <characteristic name="AP" typeId="rs000000-0000-4000-8000-000000003fa">1</characteristic>
+            <characteristic name="DMG" typeId="rs000000-0000-4000-8000-000000003fb">3</characteristic>
+            <characteristic name="Special Rules" typeId="rs000000-0000-4000-8000-000000003fc">Piercing (8+, 2)</characteristic>
+          </characteristics>
+        </profile>
+<profile name="Caustic Belch" id="rs000000-0000-4000-8000-00000000113c" hidden="false" typeId="rs000000-0000-4000-8000-0000000003ea" typeName="Weapon">
+          <characteristics>
+            <characteristic name="RNG" typeId="rs000000-0000-4000-8000-000000003f7">8</characteristic>
+            <characteristic name="ATT" typeId="rs000000-0000-4000-8000-000000003f8">1</characteristic>
+            <characteristic name="ACC" typeId="rs000000-0000-4000-8000-000000003f9">4</characteristic>
+            <characteristic name="AP" typeId="rs000000-0000-4000-8000-000000003fa">0</characteristic>
+            <characteristic name="DMG" typeId="rs000000-0000-4000-8000-000000003fb">1</characteristic>
+            <characteristic name="Special Rules" typeId="rs000000-0000-4000-8000-000000003fc">Short; Blast; Poison (9+); Anti-Armor (9+); Piercing (9+, 3)</characteristic>
+          </characteristics>
+        </profile>
+<profile name="Special Rules" id="rs000000-0000-4000-8000-00000000113d" hidden="false" typeId="rs000000-0000-4000-8000-0000000003eb" typeName="Abilities">
+          <characteristics>
+            <characteristic name="Description" typeId="rs000000-0000-4000-8000-000000003fd">Armored (2)
+Large
+Impact (3)
+Heal (Grudge-Mite, 4)
+Heal (Armored Grudge-Mite, 4)
+Explodes (6")
+Explodes ability only affects enemy units and activates on 7+ instead of 9+</characteristic>
+          </characteristics>
+        </profile>
+<profile name="Boosts" id="rs000000-0000-4000-8000-00000000113e" hidden="false" typeId="rs000000-0000-4000-8000-0000000003eb" typeName="Abilities">
+          <characteristics>
+            <characteristic name="Description" typeId="rs000000-0000-4000-8000-000000003fd">Boost 1: Can use the Heal ability twice in the same turn
+Boost 2: (Once per game) Interact (Free): Create a new unit of 8 Grudge-Mites or 8 Armored Grudge-Mites within 3" of this model</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <infoLinks>
+        <infoLink name="Anti-Armor (9+)" id="rs000000-0000-4000-8000-00000000203b" hidden="false" targetId="2ddd1bc5-4a49-5219-b139-61f2018547b6" type="rule" />
+        <infoLink name="Armored (2)" id="rs000000-0000-4000-8000-00000000203c" hidden="false" targetId="15ae9a3b-f4c6-51bb-ac9e-d070fea26015" type="rule" />
+        <infoLink name="Blast" id="rs000000-0000-4000-8000-00000000203d" hidden="false" targetId="rs000000-0000-4000-8000-000000000605" type="rule" />
+        <infoLink name="Explodes (6&quot;)" id="rs000000-0000-4000-8000-00000000203e" hidden="false" targetId="2f9c26b0-c2b8-52e0-aaee-cb02faaaa36e" type="rule" />
+        <infoLink name="Heal (Armored Grudge-Mite, 4)" id="rs000000-0000-4000-8000-00000000203f" hidden="false" targetId="rs000000-0000-4000-8000-000000001104" type="rule" />
+        <infoLink name="Heal (Grudge-Mite, 4)" id="rs000000-0000-4000-8000-000000002040" hidden="false" targetId="rs000000-0000-4000-8000-000000001103" type="rule" />
+        <infoLink name="Impact (3)" id="rs000000-0000-4000-8000-000000002041" hidden="false" targetId="a897bb80-19b5-5dda-a537-04acf4b0adf2" type="rule" />
+        <infoLink name="Large" id="rs000000-0000-4000-8000-000000002042" hidden="false" targetId="rs000000-0000-4000-8000-000000000619" type="rule" />
+        <infoLink name="Piercing (8+, 2)" id="rs000000-0000-4000-8000-000000002043" hidden="false" targetId="d518e0f5-318d-5c46-92b0-264ce9d0da83" type="rule" />
+        <infoLink name="Piercing (9+, 3)" id="rs000000-0000-4000-8000-000000002044" hidden="false" targetId="3a0cc7ef-fb13-55ef-bcef-d0de29030510" type="rule" />
+        <infoLink name="Poison (9+)" id="rs000000-0000-4000-8000-000000002045" hidden="false" targetId="05e4f8f5-a0f8-5209-89a7-38ee5d3cf3c8" type="rule" />
+        <infoLink name="Short" id="rs000000-0000-4000-8000-000000002046" hidden="false" targetId="rs000000-0000-4000-8000-000000000629" type="rule" />
+      </infoLinks>
+      <categoryLinks>
+        <categoryLink name="Commander" id="rs000000-0000-4000-8000-00000000113f" hidden="false" primary="true" targetId="rs000000-0000-4000-8000-000000003ec" />
+      </categoryLinks>
+      <costs>
+        <cost name="pts" typeId="rs000000-0000-4000-8000-0000000003e8" value="70" />
+      </costs>
+    </selectionEntry>
+    <selectionEntry name="Grudgewalker" id="rs000000-0000-4000-8000-000000001140" hidden="false" import="true" type="unit">
+      <profiles>
+<profile name="Grudgewalker" id="rs000000-0000-4000-8000-000000001142" hidden="false" typeId="rs000000-0000-4000-8000-0000000003e9" typeName="Unit">
+          <characteristics>
+            <characteristic name="MOV" typeId="rs000000-0000-4000-8000-000000003f0">8</characteristic>
+            <characteristic name="W" typeId="rs000000-0000-4000-8000-000000003f1">10</characteristic>
+            <characteristic name="DEF" typeId="rs000000-0000-4000-8000-000000003f2">5</characteristic>
+            <characteristic name="LD" typeId="rs000000-0000-4000-8000-000000003f3">5</characteristic>
+            <characteristic name="Models" typeId="rs000000-0000-4000-8000-000000003f4">1</characteristic>
+            <characteristic name="Base Size" typeId="rs000000-0000-4000-8000-000000003f5">55</characteristic>
+            <characteristic name="Unique" typeId="rs000000-0000-4000-8000-000000003f6">No</characteristic>
+          </characteristics>
+        </profile>
+<profile name="Grudge Spray" id="rs000000-0000-4000-8000-000000001143" hidden="false" typeId="rs000000-0000-4000-8000-0000000003ea" typeName="Weapon">
+          <characteristics>
+            <characteristic name="RNG" typeId="rs000000-0000-4000-8000-000000003f7">8</characteristic>
+            <characteristic name="ATT" typeId="rs000000-0000-4000-8000-000000003f8">1</characteristic>
+            <characteristic name="ACC" typeId="rs000000-0000-4000-8000-000000003f9">4</characteristic>
+            <characteristic name="AP" typeId="rs000000-0000-4000-8000-000000003fa">0</characteristic>
+            <characteristic name="DMG" typeId="rs000000-0000-4000-8000-000000003fb">2</characteristic>
+            <characteristic name="Special Rules" typeId="rs000000-0000-4000-8000-000000003fc">Short; Blast; Stun; Poison (9+); Anti-Armor (9+); Piercing (9+, 2)</characteristic>
+          </characteristics>
+        </profile>
+<profile name="Special Rules" id="rs000000-0000-4000-8000-000000001144" hidden="false" typeId="rs000000-0000-4000-8000-0000000003eb" typeName="Abilities">
+          <characteristics>
+            <characteristic name="Description" typeId="rs000000-0000-4000-8000-000000003fd">Large
+Fly
+Armored (1)
+Explodes (3")
+Transport (12)
+Advanced Deployment
+(Aura) All friendly units within 12" count as being in Light Cover</characteristic>
+          </characteristics>
+        </profile>
+<profile name="Boosts" id="rs000000-0000-4000-8000-000000001145" hidden="false" typeId="rs000000-0000-4000-8000-0000000003eb" typeName="Abilities">
+          <characteristics>
+            <characteristic name="Description" typeId="rs000000-0000-4000-8000-000000003fd">Boost 1: (Aura) All friendly units that begin any type of move within 12" gain +2" to Movement
+Boost 2: (Aura) Worsen the Defense of all enemy units by 2 while they are within 12"</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <infoLinks>
+        <infoLink name="Advanced Deployment" id="rs000000-0000-4000-8000-000000002047" hidden="false" targetId="rs000000-0000-4000-8000-000000000600" type="rule" />
+        <infoLink name="Anti-Armor (9+)" id="rs000000-0000-4000-8000-000000002048" hidden="false" targetId="2ddd1bc5-4a49-5219-b139-61f2018547b6" type="rule" />
+        <infoLink name="Armored (1)" id="rs000000-0000-4000-8000-000000002049" hidden="false" targetId="6a0c5499-e76b-5485-8ab6-315ce634844f" type="rule" />
+        <infoLink name="Blast" id="rs000000-0000-4000-8000-00000000204a" hidden="false" targetId="rs000000-0000-4000-8000-000000000605" type="rule" />
+        <infoLink name="Explodes (3&quot;)" id="rs000000-0000-4000-8000-00000000204b" hidden="false" targetId="9d8b8eb8-29f4-5c35-a0be-1d8e58193259" type="rule" />
+        <infoLink name="Fly" id="rs000000-0000-4000-8000-00000000204c" hidden="false" targetId="rs000000-0000-4000-8000-000000000612" type="rule" />
+        <infoLink name="Large" id="rs000000-0000-4000-8000-00000000204d" hidden="false" targetId="rs000000-0000-4000-8000-000000000619" type="rule" />
+        <infoLink name="Piercing (9+, 2)" id="rs000000-0000-4000-8000-00000000204e" hidden="false" targetId="f1877754-0259-56d6-b156-7c288f1e3dcb" type="rule" />
+        <infoLink name="Poison (9+)" id="rs000000-0000-4000-8000-00000000204f" hidden="false" targetId="05e4f8f5-a0f8-5209-89a7-38ee5d3cf3c8" type="rule" />
+        <infoLink name="Short" id="rs000000-0000-4000-8000-000000002050" hidden="false" targetId="rs000000-0000-4000-8000-000000000629" type="rule" />
+        <infoLink name="Stun" id="rs000000-0000-4000-8000-000000002051" hidden="false" targetId="rs000000-0000-4000-8000-00000000062e" type="rule" />
+        <infoLink name="Transport (12)" id="rs000000-0000-4000-8000-000000002052" hidden="false" targetId="rs000000-0000-4000-8000-000000001105" type="rule" />
+      </infoLinks>
+      <categoryLinks>
+        <categoryLink name="Commander" id="rs000000-0000-4000-8000-000000001146" hidden="false" primary="true" targetId="rs000000-0000-4000-8000-000000003ec" />
+      </categoryLinks>
+      <costs>
+        <cost name="pts" typeId="rs000000-0000-4000-8000-0000000003e8" value="75" />
+      </costs>
+    </selectionEntry>
+    <selectionEntry name="Ryavis, the Flesh Eater" id="rs000000-0000-4000-8000-000000001147" hidden="false" import="true" type="unit">
+      <profiles>
+<profile name="Ryavis, the Flesh Eater" id="rs000000-0000-4000-8000-000000001149" hidden="false" typeId="rs000000-0000-4000-8000-0000000003e9" typeName="Unit">
+          <characteristics>
+            <characteristic name="MOV" typeId="rs000000-0000-4000-8000-000000003f0">8</characteristic>
+            <characteristic name="W" typeId="rs000000-0000-4000-8000-000000003f1">8</characteristic>
+            <characteristic name="DEF" typeId="rs000000-0000-4000-8000-000000003f2">5</characteristic>
+            <characteristic name="LD" typeId="rs000000-0000-4000-8000-000000003f3">4</characteristic>
+            <characteristic name="Models" typeId="rs000000-0000-4000-8000-000000003f4">1</characteristic>
+            <characteristic name="Base Size" typeId="rs000000-0000-4000-8000-000000003f5">32</characteristic>
+            <characteristic name="Unique" typeId="rs000000-0000-4000-8000-000000003f6">Yes</characteristic>
+          </characteristics>
+        </profile>
+<profile name="Claws and Talons" id="rs000000-0000-4000-8000-00000000114a" hidden="false" typeId="rs000000-0000-4000-8000-0000000003ea" typeName="Weapon">
+          <characteristics>
+            <characteristic name="RNG" typeId="rs000000-0000-4000-8000-000000003f7">M</characteristic>
+            <characteristic name="ATT" typeId="rs000000-0000-4000-8000-000000003f8">5</characteristic>
+            <characteristic name="ACC" typeId="rs000000-0000-4000-8000-000000003f9">3</characteristic>
+            <characteristic name="AP" typeId="rs000000-0000-4000-8000-000000003fa">1</characteristic>
+            <characteristic name="DMG" typeId="rs000000-0000-4000-8000-000000003fb">2</characteristic>
+            <characteristic name="Special Rules" typeId="rs000000-0000-4000-8000-000000003fc">Reaping (7+, 2); Piercing (7+, 3)</characteristic>
+          </characteristics>
+        </profile>
+<profile name="Special Rules" id="rs000000-0000-4000-8000-00000000114b" hidden="false" typeId="rs000000-0000-4000-8000-0000000003eb" typeName="Abilities">
+          <characteristics>
+            <characteristic name="Description" typeId="rs000000-0000-4000-8000-000000003fd">Unique
+Character
+Heal (Fleshseeker, 4)
+Stealth (12")
+Interact (Free): Once per activation, choose a friendly Fleshseeker unit within 12" that is not shaken; that unit can immediately make a Move (Free) action
+(Aura) Friendly Fleshseeker units within 12" have Stealth (12") and gain +2" to any Charge moves</characteristic>
+          </characteristics>
+        </profile>
+<profile name="Boosts" id="rs000000-0000-4000-8000-00000000114c" hidden="false" typeId="rs000000-0000-4000-8000-0000000003eb" typeName="Abilities">
+          <characteristics>
+            <characteristic name="Description" typeId="rs000000-0000-4000-8000-000000003fd">Boost 1: Swift
+Boost 2: (Aura) Friendly Fleshseeker units within 12" gain Bloodthirsty
+Boost 3: (Once per game) Interact (Single): Create a new unit of 12 Fleshseekers with Advanced Deployment and place in reserve; add a new Core activation token to the pool</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <infoLinks>
+        <infoLink name="Advanced Deployment" id="rs000000-0000-4000-8000-000000002053" hidden="false" targetId="rs000000-0000-4000-8000-000000000600" type="rule" />
+        <infoLink name="Bloodthirsty" id="rs000000-0000-4000-8000-000000002054" hidden="false" targetId="rs000000-0000-4000-8000-000000000606" type="rule" />
+        <infoLink name="Character" id="rs000000-0000-4000-8000-000000002055" hidden="false" targetId="rs000000-0000-4000-8000-000000000609" type="rule" />
+        <infoLink name="Heal (Fleshseeker, 4)" id="rs000000-0000-4000-8000-000000002056" hidden="false" targetId="rs000000-0000-4000-8000-000000001106" type="rule" />
+        <infoLink name="Piercing (7+, 3)" id="rs000000-0000-4000-8000-000000002057" hidden="false" targetId="27178269-830a-5af8-9e53-4ca8246823e2" type="rule" />
+        <infoLink name="Reaping (7+, 2)" id="rs000000-0000-4000-8000-000000002058" hidden="false" targetId="dde1b76c-8029-5170-bb8a-2a805b743d9d" type="rule" />
+        <infoLink name="Stealth (12&quot;)" id="rs000000-0000-4000-8000-000000002059" hidden="false" targetId="rs000000-0000-4000-8000-000000001107" type="rule" />
+        <infoLink name="Swift" id="rs000000-0000-4000-8000-00000000205a" hidden="false" targetId="rs000000-0000-4000-8000-00000000062f" type="rule" />
+      </infoLinks>
+      <categoryLinks>
+        <categoryLink name="Commander" id="rs000000-0000-4000-8000-00000000114d" hidden="false" primary="true" targetId="rs000000-0000-4000-8000-000000003ec" />
+      </categoryLinks>
+      <costs>
+        <cost name="pts" typeId="rs000000-0000-4000-8000-0000000003e8" value="95" />
+      </costs>
+    </selectionEntry>
+    <selectionEntry name="Razorspawn" id="rs000000-0000-4000-8000-00000000114e" hidden="false" import="true" type="unit">
+      <profiles>
+<profile name="Razorspawn" id="rs000000-0000-4000-8000-000000001150" hidden="false" typeId="rs000000-0000-4000-8000-0000000003e9" typeName="Unit">
+          <characteristics>
+            <characteristic name="MOV" typeId="rs000000-0000-4000-8000-000000003f0">4</characteristic>
+            <characteristic name="W" typeId="rs000000-0000-4000-8000-000000003f1">1</characteristic>
+            <characteristic name="DEF" typeId="rs000000-0000-4000-8000-000000003f2">8</characteristic>
+            <characteristic name="LD" typeId="rs000000-0000-4000-8000-000000003f3">6</characteristic>
+            <characteristic name="Models" typeId="rs000000-0000-4000-8000-000000003f4">10</characteristic>
+            <characteristic name="Base Size" typeId="rs000000-0000-4000-8000-000000003f5">25</characteristic>
+            <characteristic name="Unique" typeId="rs000000-0000-4000-8000-000000003f6">No</characteristic>
+          </characteristics>
+        </profile>
+<profile name="Claws and Teeth" id="rs000000-0000-4000-8000-000000001151" hidden="false" typeId="rs000000-0000-4000-8000-0000000003ea" typeName="Weapon">
+          <characteristics>
+            <characteristic name="RNG" typeId="rs000000-0000-4000-8000-000000003f7">M</characteristic>
+            <characteristic name="ATT" typeId="rs000000-0000-4000-8000-000000003f8">1</characteristic>
+            <characteristic name="ACC" typeId="rs000000-0000-4000-8000-000000003f9">6</characteristic>
+            <characteristic name="AP" typeId="rs000000-0000-4000-8000-000000003fa">0</characteristic>
+            <characteristic name="DMG" typeId="rs000000-0000-4000-8000-000000003fb">1</characteristic>
+            <characteristic name="Special Rules" typeId="rs000000-0000-4000-8000-000000003fc"></characteristic>
+          </characteristics>
+        </profile>
+<profile name="Special Rules" id="rs000000-0000-4000-8000-000000001152" hidden="false" typeId="rs000000-0000-4000-8000-0000000003eb" typeName="Abilities">
+          <characteristics>
+            <characteristic name="Description" typeId="rs000000-0000-4000-8000-000000003fd">Leaderless</characteristic>
+          </characteristics>
+        </profile>
+<profile name="Boosts" id="rs000000-0000-4000-8000-000000001153" hidden="false" typeId="rs000000-0000-4000-8000-0000000003eb" typeName="Abilities">
+          <characteristics>
+            <characteristic name="Description" typeId="rs000000-0000-4000-8000-000000003fd">Boost 1: Swift, Claws and Teeth gain Reaping (9+, 2)
+Boost 2: Cannot make close combat attacks, but improve Defense to 5+</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <infoLinks>
+        <infoLink name="Leaderless" id="rs000000-0000-4000-8000-00000000205b" hidden="false" targetId="rs000000-0000-4000-8000-00000000061a" type="rule" />
+        <infoLink name="Reaping (9+, 2)" id="rs000000-0000-4000-8000-00000000205c" hidden="false" targetId="31a90882-8a70-5749-9a03-f604e327e1f7" type="rule" />
+        <infoLink name="Swift" id="rs000000-0000-4000-8000-00000000205d" hidden="false" targetId="rs000000-0000-4000-8000-00000000062f" type="rule" />
+      </infoLinks>
+      <categoryLinks>
+        <categoryLink name="Core" id="rs000000-0000-4000-8000-000000001154" hidden="false" primary="true" targetId="rs000000-0000-4000-8000-000000003ed" />
+      </categoryLinks>
+      <costs>
+        <cost name="pts" typeId="rs000000-0000-4000-8000-0000000003e8" value="25" />
+      </costs>
+    </selectionEntry>
+    <selectionEntry name="Armored Grudge-Mites" id="rs000000-0000-4000-8000-000000001155" hidden="false" import="true" type="unit">
+      <profiles>
+<profile name="Armored Grudge-Mites" id="rs000000-0000-4000-8000-000000001157" hidden="false" typeId="rs000000-0000-4000-8000-0000000003e9" typeName="Unit">
+          <characteristics>
+            <characteristic name="MOV" typeId="rs000000-0000-4000-8000-000000003f0">4</characteristic>
+            <characteristic name="W" typeId="rs000000-0000-4000-8000-000000003f1">1</characteristic>
+            <characteristic name="DEF" typeId="rs000000-0000-4000-8000-000000003f2">6</characteristic>
+            <characteristic name="LD" typeId="rs000000-0000-4000-8000-000000003f3">4</characteristic>
+            <characteristic name="Models" typeId="rs000000-0000-4000-8000-000000003f4">8</characteristic>
+            <characteristic name="Base Size" typeId="rs000000-0000-4000-8000-000000003f5">25</characteristic>
+            <characteristic name="Unique" typeId="rs000000-0000-4000-8000-000000003f6">No</characteristic>
+          </characteristics>
+        </profile>
+<profile name="Claws and Teeth" id="rs000000-0000-4000-8000-000000001158" hidden="false" typeId="rs000000-0000-4000-8000-0000000003ea" typeName="Weapon">
+          <characteristics>
+            <characteristic name="RNG" typeId="rs000000-0000-4000-8000-000000003f7">M</characteristic>
+            <characteristic name="ATT" typeId="rs000000-0000-4000-8000-000000003f8">1</characteristic>
+            <characteristic name="ACC" typeId="rs000000-0000-4000-8000-000000003f9">8</characteristic>
+            <characteristic name="AP" typeId="rs000000-0000-4000-8000-000000003fa">0</characteristic>
+            <characteristic name="DMG" typeId="rs000000-0000-4000-8000-000000003fb">1</characteristic>
+            <characteristic name="Special Rules" typeId="rs000000-0000-4000-8000-000000003fc"></characteristic>
+          </characteristics>
+        </profile>
+<profile name="Special Rules" id="rs000000-0000-4000-8000-000000001159" hidden="false" typeId="rs000000-0000-4000-8000-0000000003eb" typeName="Abilities">
+          <characteristics>
+            <characteristic name="Description" typeId="rs000000-0000-4000-8000-000000003fd">Leaderless
+Explodes (1")
+Stalwart
+When this unit Explodes, friendly Gorkog units are not affected
+Can choose to destroy models from this unit during CC attack; Explodes activates on 3+; Armored units suffer DMG 2 AP 3 hit that ignores Armored rule</characteristic>
+          </characteristics>
+        </profile>
+<profile name="Boosts" id="rs000000-0000-4000-8000-00000000115a" hidden="false" typeId="rs000000-0000-4000-8000-0000000003eb" typeName="Abilities">
+          <characteristics>
+            <characteristic name="Description" typeId="rs000000-0000-4000-8000-000000003fd">Boost 1: Redeploy
+Boost 2: Swift, and when this unit Explodes count the unit's Wounds as 2</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <infoLinks>
+        <infoLink name="Explodes (1&quot;)" id="rs000000-0000-4000-8000-00000000205e" hidden="false" targetId="rs000000-0000-4000-8000-000000001108" type="rule" />
+        <infoLink name="Leaderless" id="rs000000-0000-4000-8000-00000000205f" hidden="false" targetId="rs000000-0000-4000-8000-00000000061a" type="rule" />
+        <infoLink name="Redeploy" id="rs000000-0000-4000-8000-000000002060" hidden="false" targetId="rs000000-0000-4000-8000-000000000626" type="rule" />
+        <infoLink name="Stalwart" id="rs000000-0000-4000-8000-000000002061" hidden="false" targetId="rs000000-0000-4000-8000-00000000062c" type="rule" />
+        <infoLink name="Swift" id="rs000000-0000-4000-8000-000000002062" hidden="false" targetId="rs000000-0000-4000-8000-00000000062f" type="rule" />
+      </infoLinks>
+      <categoryLinks>
+        <categoryLink name="Core" id="rs000000-0000-4000-8000-00000000115b" hidden="false" primary="true" targetId="rs000000-0000-4000-8000-000000003ed" />
+      </categoryLinks>
+      <costs>
+        <cost name="pts" typeId="rs000000-0000-4000-8000-0000000003e8" value="45" />
+      </costs>
+    </selectionEntry>
+    <selectionEntry name="Grudge-Mites" id="rs000000-0000-4000-8000-00000000115c" hidden="false" import="true" type="unit">
+      <profiles>
+<profile name="Grudge-Mites" id="rs000000-0000-4000-8000-00000000115e" hidden="false" typeId="rs000000-0000-4000-8000-0000000003e9" typeName="Unit">
+          <characteristics>
+            <characteristic name="MOV" typeId="rs000000-0000-4000-8000-000000003f0">4</characteristic>
+            <characteristic name="W" typeId="rs000000-0000-4000-8000-000000003f1">1</characteristic>
+            <characteristic name="DEF" typeId="rs000000-0000-4000-8000-000000003f2">8</characteristic>
+            <characteristic name="LD" typeId="rs000000-0000-4000-8000-000000003f3">4</characteristic>
+            <characteristic name="Models" typeId="rs000000-0000-4000-8000-000000003f4">8</characteristic>
+            <characteristic name="Base Size" typeId="rs000000-0000-4000-8000-000000003f5">25</characteristic>
+            <characteristic name="Unique" typeId="rs000000-0000-4000-8000-000000003f6">No</characteristic>
+          </characteristics>
+        </profile>
+<profile name="Claws and Teeth" id="rs000000-0000-4000-8000-00000000115f" hidden="false" typeId="rs000000-0000-4000-8000-0000000003ea" typeName="Weapon">
+          <characteristics>
+            <characteristic name="RNG" typeId="rs000000-0000-4000-8000-000000003f7">M</characteristic>
+            <characteristic name="ATT" typeId="rs000000-0000-4000-8000-000000003f8">1</characteristic>
+            <characteristic name="ACC" typeId="rs000000-0000-4000-8000-000000003f9">8</characteristic>
+            <characteristic name="AP" typeId="rs000000-0000-4000-8000-000000003fa">0</characteristic>
+            <characteristic name="DMG" typeId="rs000000-0000-4000-8000-000000003fb">1</characteristic>
+            <characteristic name="Special Rules" typeId="rs000000-0000-4000-8000-000000003fc"></characteristic>
+          </characteristics>
+        </profile>
+<profile name="Special Rules" id="rs000000-0000-4000-8000-000000001160" hidden="false" typeId="rs000000-0000-4000-8000-0000000003eb" typeName="Abilities">
+          <characteristics>
+            <characteristic name="Description" typeId="rs000000-0000-4000-8000-000000003fd">Leaderless
+Explodes (1")
+Stalwart
+Swift
+When this unit Explodes, friendly Gorkog units are not affected
+Can choose to destroy models from this unit during CC attack; Explodes activates on 3+; Non-Armored units suffer DMG 2 AP 2 hit instead</characteristic>
+          </characteristics>
+        </profile>
+<profile name="Boosts" id="rs000000-0000-4000-8000-000000001161" hidden="false" typeId="rs000000-0000-4000-8000-0000000003eb" typeName="Abilities">
+          <characteristics>
+            <characteristic name="Description" typeId="rs000000-0000-4000-8000-000000003fd">Boost 1: Redeploy
+Boost 2: When this unit Explodes, count the unit's Wounds as 2</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <infoLinks>
+        <infoLink name="Explodes (1&quot;)" id="rs000000-0000-4000-8000-000000002063" hidden="false" targetId="rs000000-0000-4000-8000-000000001108" type="rule" />
+        <infoLink name="Leaderless" id="rs000000-0000-4000-8000-000000002064" hidden="false" targetId="rs000000-0000-4000-8000-00000000061a" type="rule" />
+        <infoLink name="Redeploy" id="rs000000-0000-4000-8000-000000002065" hidden="false" targetId="rs000000-0000-4000-8000-000000000626" type="rule" />
+        <infoLink name="Stalwart" id="rs000000-0000-4000-8000-000000002066" hidden="false" targetId="rs000000-0000-4000-8000-00000000062c" type="rule" />
+        <infoLink name="Swift" id="rs000000-0000-4000-8000-000000002067" hidden="false" targetId="rs000000-0000-4000-8000-00000000062f" type="rule" />
+      </infoLinks>
+      <categoryLinks>
+        <categoryLink name="Core" id="rs000000-0000-4000-8000-000000001162" hidden="false" primary="true" targetId="rs000000-0000-4000-8000-000000003ed" />
+      </categoryLinks>
+      <costs>
+        <cost name="pts" typeId="rs000000-0000-4000-8000-0000000003e8" value="45" />
+      </costs>
+    </selectionEntry>
+    <selectionEntry name="Grudge-Jammers" id="rs000000-0000-4000-8000-000000001163" hidden="false" import="true" type="unit">
+      <profiles>
+<profile name="Grudge-Jammers" id="rs000000-0000-4000-8000-000000001165" hidden="false" typeId="rs000000-0000-4000-8000-0000000003e9" typeName="Unit">
+          <characteristics>
+            <characteristic name="MOV" typeId="rs000000-0000-4000-8000-000000003f0">4</characteristic>
+            <characteristic name="W" typeId="rs000000-0000-4000-8000-000000003f1">1</characteristic>
+            <characteristic name="DEF" typeId="rs000000-0000-4000-8000-000000003f2">7</characteristic>
+            <characteristic name="LD" typeId="rs000000-0000-4000-8000-000000003f3">6</characteristic>
+            <characteristic name="Models" typeId="rs000000-0000-4000-8000-000000003f4">8</characteristic>
+            <characteristic name="Base Size" typeId="rs000000-0000-4000-8000-000000003f5">25</characteristic>
+            <characteristic name="Unique" typeId="rs000000-0000-4000-8000-000000003f6">No</characteristic>
+          </characteristics>
+        </profile>
+<profile name="Claws and Teeth" id="rs000000-0000-4000-8000-000000001166" hidden="false" typeId="rs000000-0000-4000-8000-0000000003ea" typeName="Weapon">
+          <characteristics>
+            <characteristic name="RNG" typeId="rs000000-0000-4000-8000-000000003f7">M</characteristic>
+            <characteristic name="ATT" typeId="rs000000-0000-4000-8000-000000003f8">1</characteristic>
+            <characteristic name="ACC" typeId="rs000000-0000-4000-8000-000000003f9">8</characteristic>
+            <characteristic name="AP" typeId="rs000000-0000-4000-8000-000000003fa">0</characteristic>
+            <characteristic name="DMG" typeId="rs000000-0000-4000-8000-000000003fb">1</characteristic>
+            <characteristic name="Special Rules" typeId="rs000000-0000-4000-8000-000000003fc"></characteristic>
+          </characteristics>
+        </profile>
+<profile name="Sonic Blast" id="rs000000-0000-4000-8000-000000001167" hidden="false" typeId="rs000000-0000-4000-8000-0000000003ea" typeName="Weapon">
+          <characteristics>
+            <characteristic name="RNG" typeId="rs000000-0000-4000-8000-000000003f7">12</characteristic>
+            <characteristic name="ATT" typeId="rs000000-0000-4000-8000-000000003f8">1</characteristic>
+            <characteristic name="ACC" typeId="rs000000-0000-4000-8000-000000003f9">7</characteristic>
+            <characteristic name="AP" typeId="rs000000-0000-4000-8000-000000003fa">0</characteristic>
+            <characteristic name="DMG" typeId="rs000000-0000-4000-8000-000000003fb">1</characteristic>
+            <characteristic name="Special Rules" typeId="rs000000-0000-4000-8000-000000003fc">Short; Stun; Boost Only</characteristic>
+          </characteristics>
+        </profile>
+<profile name="Special Rules" id="rs000000-0000-4000-8000-000000001168" hidden="false" typeId="rs000000-0000-4000-8000-0000000003eb" typeName="Abilities">
+          <characteristics>
+            <characteristic name="Description" typeId="rs000000-0000-4000-8000-000000003fd">Leaderless
+(Aura) Enemy units within 12" cannot benefit from friendly Aura abilities (e.g. Inspiring)
+(Aura) Enemy units within 12" worsen the Accuracy of all weapons by 1</characteristic>
+          </characteristics>
+        </profile>
+<profile name="Boosts" id="rs000000-0000-4000-8000-000000001169" hidden="false" typeId="rs000000-0000-4000-8000-0000000003eb" typeName="Abilities">
+          <characteristics>
+            <characteristic name="Description" typeId="rs000000-0000-4000-8000-000000003fd">Boost 1: Fear (12") and can activate Sonic Blast
+Boost 2: Target Lock (12") and Target Coordination (12")</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <infoLinks>
+        <infoLink name="Blast" id="rs000000-0000-4000-8000-000000002068" hidden="false" targetId="rs000000-0000-4000-8000-000000000605" type="rule" />
+        <infoLink name="Boost Only" id="rs000000-0000-4000-8000-000000002069" hidden="false" targetId="rs000000-0000-4000-8000-000000000607" type="rule" />
+        <infoLink name="Fear (12&quot;)" id="rs000000-0000-4000-8000-00000000206a" hidden="false" targetId="c66796dc-ac0a-5ead-92a1-ff26ea7230d4" type="rule" />
+        <infoLink name="Leaderless" id="rs000000-0000-4000-8000-00000000206b" hidden="false" targetId="rs000000-0000-4000-8000-00000000061a" type="rule" />
+        <infoLink name="Short" id="rs000000-0000-4000-8000-00000000206c" hidden="false" targetId="rs000000-0000-4000-8000-000000000629" type="rule" />
+        <infoLink name="Stun" id="rs000000-0000-4000-8000-00000000206d" hidden="false" targetId="rs000000-0000-4000-8000-00000000062e" type="rule" />
+        <infoLink name="Target Coordination (12&quot;)" id="rs000000-0000-4000-8000-00000000206e" hidden="false" targetId="72c9188b-04b2-5068-be7c-f893a9c99eb3" type="rule" />
+        <infoLink name="Target Lock (12&quot;)" id="rs000000-0000-4000-8000-00000000206f" hidden="false" targetId="rs000000-0000-4000-8000-000000001109" type="rule" />
+      </infoLinks>
+      <categoryLinks>
+        <categoryLink name="Core" id="rs000000-0000-4000-8000-00000000116a" hidden="false" primary="true" targetId="rs000000-0000-4000-8000-000000003ed" />
+      </categoryLinks>
+      <costs>
+        <cost name="pts" typeId="rs000000-0000-4000-8000-0000000003e8" value="40" />
+      </costs>
+    </selectionEntry>
+    <selectionEntry name="Fleshseekers" id="rs000000-0000-4000-8000-00000000116b" hidden="false" import="true" type="unit">
+      <profiles>
+<profile name="Fleshseekers" id="rs000000-0000-4000-8000-00000000116d" hidden="false" typeId="rs000000-0000-4000-8000-0000000003e9" typeName="Unit">
+          <characteristics>
+            <characteristic name="MOV" typeId="rs000000-0000-4000-8000-000000003f0">6</characteristic>
+            <characteristic name="W" typeId="rs000000-0000-4000-8000-000000003f1">1</characteristic>
+            <characteristic name="DEF" typeId="rs000000-0000-4000-8000-000000003f2">7</characteristic>
+            <characteristic name="LD" typeId="rs000000-0000-4000-8000-000000003f3">6</characteristic>
+            <characteristic name="Models" typeId="rs000000-0000-4000-8000-000000003f4">12</characteristic>
+            <characteristic name="Base Size" typeId="rs000000-0000-4000-8000-000000003f5">25</characteristic>
+            <characteristic name="Unique" typeId="rs000000-0000-4000-8000-000000003f6">No</characteristic>
+          </characteristics>
+        </profile>
+<profile name="Claws and Teeth" id="rs000000-0000-4000-8000-00000000116e" hidden="false" typeId="rs000000-0000-4000-8000-0000000003ea" typeName="Weapon">
+          <characteristics>
+            <characteristic name="RNG" typeId="rs000000-0000-4000-8000-000000003f7">M</characteristic>
+            <characteristic name="ATT" typeId="rs000000-0000-4000-8000-000000003f8">1</characteristic>
+            <characteristic name="ACC" typeId="rs000000-0000-4000-8000-000000003f9">6</characteristic>
+            <characteristic name="AP" typeId="rs000000-0000-4000-8000-000000003fa">1</characteristic>
+            <characteristic name="DMG" typeId="rs000000-0000-4000-8000-000000003fb">1</characteristic>
+            <characteristic name="Special Rules" typeId="rs000000-0000-4000-8000-000000003fc">Reaping (8+, 2)</characteristic>
+          </characteristics>
+        </profile>
+<profile name="Special Rules" id="rs000000-0000-4000-8000-00000000116f" hidden="false" typeId="rs000000-0000-4000-8000-0000000003eb" typeName="Abilities">
+          <characteristics>
+            <characteristic name="Description" typeId="rs000000-0000-4000-8000-000000003fd">Leaderless</characteristic>
+          </characteristics>
+        </profile>
+<profile name="Boosts" id="rs000000-0000-4000-8000-000000001170" hidden="false" typeId="rs000000-0000-4000-8000-0000000003eb" typeName="Abilities">
+          <characteristics>
+            <characteristic name="Description" typeId="rs000000-0000-4000-8000-000000003fd">Boost 1: Call Reinforcements: Before taking any actions, return up to 4 slain models to this unit
+Boost 2: Swift, and Claws and Teeth gain Reaping (8+, 3)</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <infoLinks>
+        <infoLink name="Leaderless" id="rs000000-0000-4000-8000-000000002070" hidden="false" targetId="rs000000-0000-4000-8000-00000000061a" type="rule" />
+        <infoLink name="Reaping (8+, 2)" id="rs000000-0000-4000-8000-000000002071" hidden="false" targetId="076344b9-4758-5ca2-8507-25f73a279ee7" type="rule" />
+        <infoLink name="Reaping (8+, 3)" id="rs000000-0000-4000-8000-000000002072" hidden="false" targetId="c3618e03-e278-57c7-aecd-f2fb71223a22" type="rule" />
+        <infoLink name="Swift" id="rs000000-0000-4000-8000-000000002073" hidden="false" targetId="rs000000-0000-4000-8000-00000000062f" type="rule" />
+      </infoLinks>
+      <categoryLinks>
+        <categoryLink name="Core" id="rs000000-0000-4000-8000-000000001171" hidden="false" primary="true" targetId="rs000000-0000-4000-8000-000000003ed" />
+      </categoryLinks>
+      <costs>
+        <cost name="pts" typeId="rs000000-0000-4000-8000-0000000003e8" value="50" />
+      </costs>
+    </selectionEntry>
+    <selectionEntry name="Ankarrian Plasma-Retchers" id="rs000000-0000-4000-8000-000000001172" hidden="false" import="true" type="unit">
+      <profiles>
+<profile name="Ankarrian Plasma-Retchers" id="rs000000-0000-4000-8000-000000001174" hidden="false" typeId="rs000000-0000-4000-8000-0000000003e9" typeName="Unit">
+          <characteristics>
+            <characteristic name="MOV" typeId="rs000000-0000-4000-8000-000000003f0">4</characteristic>
+            <characteristic name="W" typeId="rs000000-0000-4000-8000-000000003f1">1</characteristic>
+            <characteristic name="DEF" typeId="rs000000-0000-4000-8000-000000003f2">7</characteristic>
+            <characteristic name="LD" typeId="rs000000-0000-4000-8000-000000003f3">6</characteristic>
+            <characteristic name="Models" typeId="rs000000-0000-4000-8000-000000003f4">12</characteristic>
+            <characteristic name="Base Size" typeId="rs000000-0000-4000-8000-000000003f5">25</characteristic>
+            <characteristic name="Unique" typeId="rs000000-0000-4000-8000-000000003f6">No</characteristic>
+          </characteristics>
+        </profile>
+<profile name="Retcher Cannon" id="rs000000-0000-4000-8000-000000001175" hidden="false" typeId="rs000000-0000-4000-8000-0000000003ea" typeName="Weapon">
+          <characteristics>
+            <characteristic name="RNG" typeId="rs000000-0000-4000-8000-000000003f7">8</characteristic>
+            <characteristic name="ATT" typeId="rs000000-0000-4000-8000-000000003f8">1</characteristic>
+            <characteristic name="ACC" typeId="rs000000-0000-4000-8000-000000003f9">6</characteristic>
+            <characteristic name="AP" typeId="rs000000-0000-4000-8000-000000003fa">0</characteristic>
+            <characteristic name="DMG" typeId="rs000000-0000-4000-8000-000000003fb">1</characteristic>
+            <characteristic name="Special Rules" typeId="rs000000-0000-4000-8000-000000003fc">Anti-Armor (8+); Piercing (8+, 3)</characteristic>
+          </characteristics>
+        </profile>
+<profile name="Teeth and Claws" id="rs000000-0000-4000-8000-000000001176" hidden="false" typeId="rs000000-0000-4000-8000-0000000003ea" typeName="Weapon">
+          <characteristics>
+            <characteristic name="RNG" typeId="rs000000-0000-4000-8000-000000003f7">M</characteristic>
+            <characteristic name="ATT" typeId="rs000000-0000-4000-8000-000000003f8">1</characteristic>
+            <characteristic name="ACC" typeId="rs000000-0000-4000-8000-000000003f9">6</characteristic>
+            <characteristic name="AP" typeId="rs000000-0000-4000-8000-000000003fa">0</characteristic>
+            <characteristic name="DMG" typeId="rs000000-0000-4000-8000-000000003fb">1</characteristic>
+            <characteristic name="Special Rules" typeId="rs000000-0000-4000-8000-000000003fc"></characteristic>
+          </characteristics>
+        </profile>
+<profile name="Special Rules" id="rs000000-0000-4000-8000-000000001177" hidden="false" typeId="rs000000-0000-4000-8000-0000000003eb" typeName="Abilities">
+          <characteristics>
+            <characteristic name="Description" typeId="rs000000-0000-4000-8000-000000003fd">Leaderless</characteristic>
+          </characteristics>
+        </profile>
+<profile name="Boosts" id="rs000000-0000-4000-8000-000000001178" hidden="false" typeId="rs000000-0000-4000-8000-0000000003eb" typeName="Abilities">
+          <characteristics>
+            <characteristic name="Description" typeId="rs000000-0000-4000-8000-000000003fd">Boost 1: Retcher Cannon gains Stun
+Boost 2: Retcher Cannon gains Short and Crushing (8+, 2)</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <infoLinks>
+        <infoLink name="Anti-Armor (8+)" id="rs000000-0000-4000-8000-000000002074" hidden="false" targetId="be3d5976-9859-580f-a9fc-96f6130c7e30" type="rule" />
+        <infoLink name="Leaderless" id="rs000000-0000-4000-8000-000000002075" hidden="false" targetId="rs000000-0000-4000-8000-00000000061a" type="rule" />
+        <infoLink name="Piercing (8+, 3)" id="rs000000-0000-4000-8000-000000002076" hidden="false" targetId="bba2b453-b611-5417-a26c-f7b975bde9f8" type="rule" />
+        <infoLink name="Short" id="rs000000-0000-4000-8000-000000002077" hidden="false" targetId="rs000000-0000-4000-8000-000000000629" type="rule" />
+        <infoLink name="Stun" id="rs000000-0000-4000-8000-000000002078" hidden="false" targetId="rs000000-0000-4000-8000-00000000062e" type="rule" />
+      </infoLinks>
+      <categoryLinks>
+        <categoryLink name="Core" id="rs000000-0000-4000-8000-000000001179" hidden="false" primary="true" targetId="rs000000-0000-4000-8000-000000003ed" />
+      </categoryLinks>
+      <costs>
+        <cost name="pts" typeId="rs000000-0000-4000-8000-0000000003e8" value="35" />
+      </costs>
+    </selectionEntry>
+    <selectionEntry name="Ankarrian Plasma-Spitters" id="rs000000-0000-4000-8000-00000000117a" hidden="false" import="true" type="unit">
+      <profiles>
+<profile name="Ankarrian Plasma-Spitters" id="rs000000-0000-4000-8000-00000000117c" hidden="false" typeId="rs000000-0000-4000-8000-0000000003e9" typeName="Unit">
+          <characteristics>
+            <characteristic name="MOV" typeId="rs000000-0000-4000-8000-000000003f0">4</characteristic>
+            <characteristic name="W" typeId="rs000000-0000-4000-8000-000000003f1">1</characteristic>
+            <characteristic name="DEF" typeId="rs000000-0000-4000-8000-000000003f2">7</characteristic>
+            <characteristic name="LD" typeId="rs000000-0000-4000-8000-000000003f3">6</characteristic>
+            <characteristic name="Models" typeId="rs000000-0000-4000-8000-000000003f4">12</characteristic>
+            <characteristic name="Base Size" typeId="rs000000-0000-4000-8000-000000003f5">25</characteristic>
+            <characteristic name="Unique" typeId="rs000000-0000-4000-8000-000000003f6">No</characteristic>
+          </characteristics>
+        </profile>
+<profile name="Spitter Cannon" id="rs000000-0000-4000-8000-00000000117d" hidden="false" typeId="rs000000-0000-4000-8000-0000000003ea" typeName="Weapon">
+          <characteristics>
+            <characteristic name="RNG" typeId="rs000000-0000-4000-8000-000000003f7">8</characteristic>
+            <characteristic name="ATT" typeId="rs000000-0000-4000-8000-000000003f8">1</characteristic>
+            <characteristic name="ACC" typeId="rs000000-0000-4000-8000-000000003f9">6</characteristic>
+            <characteristic name="AP" typeId="rs000000-0000-4000-8000-000000003fa">0</characteristic>
+            <characteristic name="DMG" typeId="rs000000-0000-4000-8000-000000003fb">1</characteristic>
+            <characteristic name="Special Rules" typeId="rs000000-0000-4000-8000-000000003fc">Volley Fire; Stun</characteristic>
+          </characteristics>
+        </profile>
+<profile name="Teeth and Claws" id="rs000000-0000-4000-8000-00000000117e" hidden="false" typeId="rs000000-0000-4000-8000-0000000003ea" typeName="Weapon">
+          <characteristics>
+            <characteristic name="RNG" typeId="rs000000-0000-4000-8000-000000003f7">M</characteristic>
+            <characteristic name="ATT" typeId="rs000000-0000-4000-8000-000000003f8">1</characteristic>
+            <characteristic name="ACC" typeId="rs000000-0000-4000-8000-000000003f9">6</characteristic>
+            <characteristic name="AP" typeId="rs000000-0000-4000-8000-000000003fa">0</characteristic>
+            <characteristic name="DMG" typeId="rs000000-0000-4000-8000-000000003fb">1</characteristic>
+            <characteristic name="Special Rules" typeId="rs000000-0000-4000-8000-000000003fc"></characteristic>
+          </characteristics>
+        </profile>
+<profile name="Special Rules" id="rs000000-0000-4000-8000-00000000117f" hidden="false" typeId="rs000000-0000-4000-8000-0000000003eb" typeName="Abilities">
+          <characteristics>
+            <characteristic name="Description" typeId="rs000000-0000-4000-8000-000000003fd">Leaderless</characteristic>
+          </characteristics>
+        </profile>
+<profile name="Boosts" id="rs000000-0000-4000-8000-000000001180" hidden="false" typeId="rs000000-0000-4000-8000-0000000003eb" typeName="Abilities">
+          <characteristics>
+            <characteristic name="Description" typeId="rs000000-0000-4000-8000-000000003fd">Boost 1: Spitter Cannon gains Reaping (8+, 2)
+Boost 2: Spitter Cannon gains Piercing (8+, 2)</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <infoLinks>
+        <infoLink name="Leaderless" id="rs000000-0000-4000-8000-000000002079" hidden="false" targetId="rs000000-0000-4000-8000-00000000061a" type="rule" />
+        <infoLink name="Piercing (8+, 2)" id="rs000000-0000-4000-8000-00000000207a" hidden="false" targetId="d518e0f5-318d-5c46-92b0-264ce9d0da83" type="rule" />
+        <infoLink name="Reaping (8+, 2)" id="rs000000-0000-4000-8000-00000000207b" hidden="false" targetId="076344b9-4758-5ca2-8507-25f73a279ee7" type="rule" />
+        <infoLink name="Stun" id="rs000000-0000-4000-8000-00000000207c" hidden="false" targetId="rs000000-0000-4000-8000-00000000062e" type="rule" />
+        <infoLink name="Volley Fire" id="rs000000-0000-4000-8000-00000000207d" hidden="false" targetId="rs000000-0000-4000-8000-000000000633" type="rule" />
+      </infoLinks>
+      <categoryLinks>
+        <categoryLink name="Core" id="rs000000-0000-4000-8000-000000001181" hidden="false" primary="true" targetId="rs000000-0000-4000-8000-000000003ed" />
+      </categoryLinks>
+      <costs>
+        <cost name="pts" typeId="rs000000-0000-4000-8000-0000000003e8" value="50" />
+      </costs>
+    </selectionEntry>
+    <selectionEntry name="Bladefuries" id="rs000000-0000-4000-8000-000000001182" hidden="false" import="true" type="unit">
+      <profiles>
+<profile name="Bladefuries" id="rs000000-0000-4000-8000-000000001184" hidden="false" typeId="rs000000-0000-4000-8000-0000000003e9" typeName="Unit">
+          <characteristics>
+            <characteristic name="MOV" typeId="rs000000-0000-4000-8000-000000003f0">4</characteristic>
+            <characteristic name="W" typeId="rs000000-0000-4000-8000-000000003f1">3</characteristic>
+            <characteristic name="DEF" typeId="rs000000-0000-4000-8000-000000003f2">6</characteristic>
+            <characteristic name="LD" typeId="rs000000-0000-4000-8000-000000003f3">5</characteristic>
+            <characteristic name="Models" typeId="rs000000-0000-4000-8000-000000003f4">4</characteristic>
+            <characteristic name="Base Size" typeId="rs000000-0000-4000-8000-000000003f5">32</characteristic>
+            <characteristic name="Unique" typeId="rs000000-0000-4000-8000-000000003f6">No</characteristic>
+          </characteristics>
+        </profile>
+<profile name="Acid Cannon" id="rs000000-0000-4000-8000-000000001185" hidden="false" typeId="rs000000-0000-4000-8000-0000000003ea" typeName="Weapon">
+          <characteristics>
+            <characteristic name="RNG" typeId="rs000000-0000-4000-8000-000000003f7">8</characteristic>
+            <characteristic name="ATT" typeId="rs000000-0000-4000-8000-000000003f8">2</characteristic>
+            <characteristic name="ACC" typeId="rs000000-0000-4000-8000-000000003f9">5</characteristic>
+            <characteristic name="AP" typeId="rs000000-0000-4000-8000-000000003fa">0</characteristic>
+            <characteristic name="DMG" typeId="rs000000-0000-4000-8000-000000003fb">2</characteristic>
+            <characteristic name="Special Rules" typeId="rs000000-0000-4000-8000-000000003fc">Anti-Armor (9+); Piercing (9+, 3)</characteristic>
+          </characteristics>
+        </profile>
+<profile name="Crushing Claw" id="rs000000-0000-4000-8000-000000001186" hidden="false" typeId="rs000000-0000-4000-8000-0000000003ea" typeName="Weapon">
+          <characteristics>
+            <characteristic name="RNG" typeId="rs000000-0000-4000-8000-000000003f7">M</characteristic>
+            <characteristic name="ATT" typeId="rs000000-0000-4000-8000-000000003f8">2</characteristic>
+            <characteristic name="ACC" typeId="rs000000-0000-4000-8000-000000003f9">4</characteristic>
+            <characteristic name="AP" typeId="rs000000-0000-4000-8000-000000003fa">0</characteristic>
+            <characteristic name="DMG" typeId="rs000000-0000-4000-8000-000000003fb">2</characteristic>
+            <characteristic name="Special Rules" typeId="rs000000-0000-4000-8000-000000003fc">Piercing (8+, 2); Crushing (8+, 3)</characteristic>
+          </characteristics>
+        </profile>
+<profile name="Special Rules" id="rs000000-0000-4000-8000-000000001187" hidden="false" typeId="rs000000-0000-4000-8000-0000000003eb" typeName="Abilities">
+          <characteristics>
+            <characteristic name="Description" typeId="rs000000-0000-4000-8000-000000003fd">Leaderless
+Bulky (2)</characteristic>
+          </characteristics>
+        </profile>
+<profile name="Boosts" id="rs000000-0000-4000-8000-000000001188" hidden="false" typeId="rs000000-0000-4000-8000-0000000003eb" typeName="Abilities">
+          <characteristics>
+            <characteristic name="Description" typeId="rs000000-0000-4000-8000-000000003fd">Boost 1: Can perform three actions (or one single and one double action)</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <infoLinks>
+        <infoLink name="Anti-Armor (9+)" id="rs000000-0000-4000-8000-00000000207e" hidden="false" targetId="2ddd1bc5-4a49-5219-b139-61f2018547b6" type="rule" />
+        <infoLink name="Bulky (2)" id="rs000000-0000-4000-8000-00000000207f" hidden="false" targetId="a52fb7d9-8a34-52b5-9091-47ac3288392d" type="rule" />
+        <infoLink name="Leaderless" id="rs000000-0000-4000-8000-000000002080" hidden="false" targetId="rs000000-0000-4000-8000-00000000061a" type="rule" />
+        <infoLink name="Piercing (8+, 2)" id="rs000000-0000-4000-8000-000000002081" hidden="false" targetId="d518e0f5-318d-5c46-92b0-264ce9d0da83" type="rule" />
+        <infoLink name="Piercing (9+, 3)" id="rs000000-0000-4000-8000-000000002082" hidden="false" targetId="3a0cc7ef-fb13-55ef-bcef-d0de29030510" type="rule" />
+      </infoLinks>
+      <categoryLinks>
+        <categoryLink name="Elite" id="rs000000-0000-4000-8000-000000001189" hidden="false" primary="true" targetId="rs000000-0000-4000-8000-000000003ee" />
+      </categoryLinks>
+      <costs>
+        <cost name="pts" typeId="rs000000-0000-4000-8000-0000000003e8" value="85" />
+      </costs>
+    </selectionEntry>
+    <selectionEntry name="Stalkers" id="rs000000-0000-4000-8000-00000000118a" hidden="false" import="true" type="unit">
+      <profiles>
+<profile name="Stalkers" id="rs000000-0000-4000-8000-00000000118c" hidden="false" typeId="rs000000-0000-4000-8000-0000000003e9" typeName="Unit">
+          <characteristics>
+            <characteristic name="MOV" typeId="rs000000-0000-4000-8000-000000003f0">4</characteristic>
+            <characteristic name="W" typeId="rs000000-0000-4000-8000-000000003f1">3</characteristic>
+            <characteristic name="DEF" typeId="rs000000-0000-4000-8000-000000003f2">6</characteristic>
+            <characteristic name="LD" typeId="rs000000-0000-4000-8000-000000003f3">5</characteristic>
+            <characteristic name="Models" typeId="rs000000-0000-4000-8000-000000003f4">4</characteristic>
+            <characteristic name="Base Size" typeId="rs000000-0000-4000-8000-000000003f5">32</characteristic>
+            <characteristic name="Unique" typeId="rs000000-0000-4000-8000-000000003f6">No</characteristic>
+          </characteristics>
+        </profile>
+<profile name="Tearing Claws" id="rs000000-0000-4000-8000-00000000118d" hidden="false" typeId="rs000000-0000-4000-8000-0000000003ea" typeName="Weapon">
+          <characteristics>
+            <characteristic name="RNG" typeId="rs000000-0000-4000-8000-000000003f7">M</characteristic>
+            <characteristic name="ATT" typeId="rs000000-0000-4000-8000-000000003f8">3</characteristic>
+            <characteristic name="ACC" typeId="rs000000-0000-4000-8000-000000003f9">4</characteristic>
+            <characteristic name="AP" typeId="rs000000-0000-4000-8000-000000003fa">1</characteristic>
+            <characteristic name="DMG" typeId="rs000000-0000-4000-8000-000000003fb">2</characteristic>
+            <characteristic name="Special Rules" typeId="rs000000-0000-4000-8000-000000003fc">Reaping (8+, 2); Piercing (8+, 4)</characteristic>
+          </characteristics>
+        </profile>
+<profile name="Special Rules" id="rs000000-0000-4000-8000-00000000118e" hidden="false" typeId="rs000000-0000-4000-8000-0000000003eb" typeName="Abilities">
+          <characteristics>
+            <characteristic name="Description" typeId="rs000000-0000-4000-8000-000000003fd">Stealth (12")
+Scout (6")
+Counterstrike
+Parry (2)
+Leaderless
+Bulky (2)
+When this unit charges, it gains +3" to the charge distance</characteristic>
+          </characteristics>
+        </profile>
+<profile name="Boosts" id="rs000000-0000-4000-8000-00000000118f" hidden="false" typeId="rs000000-0000-4000-8000-0000000003eb" typeName="Abilities">
+          <characteristics>
+            <characteristic name="Description" typeId="rs000000-0000-4000-8000-000000003fd">Boost 1: Swift, Tearing Claws gain Reaping (8+, 3)
+Boost 2: Stealth (3")</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <infoLinks>
+        <infoLink name="Bulky (2)" id="rs000000-0000-4000-8000-000000002083" hidden="false" targetId="a52fb7d9-8a34-52b5-9091-47ac3288392d" type="rule" />
+        <infoLink name="Counterstrike" id="rs000000-0000-4000-8000-000000002084" hidden="false" targetId="rs000000-0000-4000-8000-00000000060c" type="rule" />
+        <infoLink name="Leaderless" id="rs000000-0000-4000-8000-000000002085" hidden="false" targetId="rs000000-0000-4000-8000-00000000061a" type="rule" />
+        <infoLink name="Parry (2)" id="rs000000-0000-4000-8000-000000002086" hidden="false" targetId="rs000000-0000-4000-8000-00000000110a" type="rule" />
+        <infoLink name="Piercing (8+, 4)" id="rs000000-0000-4000-8000-000000002087" hidden="false" targetId="384f3c90-9dde-5958-9449-d116267fc667" type="rule" />
+        <infoLink name="Reaping (8+, 2)" id="rs000000-0000-4000-8000-000000002088" hidden="false" targetId="076344b9-4758-5ca2-8507-25f73a279ee7" type="rule" />
+        <infoLink name="Reaping (8+, 3)" id="rs000000-0000-4000-8000-000000002089" hidden="false" targetId="c3618e03-e278-57c7-aecd-f2fb71223a22" type="rule" />
+        <infoLink name="Scout (6&quot;)" id="rs000000-0000-4000-8000-00000000208a" hidden="false" targetId="rs000000-0000-4000-8000-000000001101" type="rule" />
+        <infoLink name="Stealth (12&quot;)" id="rs000000-0000-4000-8000-00000000208b" hidden="false" targetId="rs000000-0000-4000-8000-000000001107" type="rule" />
+        <infoLink name="Stealth (3&quot;)" id="rs000000-0000-4000-8000-00000000208c" hidden="false" targetId="rs000000-0000-4000-8000-00000000110b" type="rule" />
+        <infoLink name="Swift" id="rs000000-0000-4000-8000-00000000208d" hidden="false" targetId="rs000000-0000-4000-8000-00000000062f" type="rule" />
+      </infoLinks>
+      <categoryLinks>
+        <categoryLink name="Elite" id="rs000000-0000-4000-8000-000000001190" hidden="false" primary="true" targetId="rs000000-0000-4000-8000-000000003ee" />
+      </categoryLinks>
+      <costs>
+        <cost name="pts" typeId="rs000000-0000-4000-8000-0000000003e8" value="90" />
+      </costs>
+    </selectionEntry>
+    <selectionEntry name="Scream-Skitter" id="rs000000-0000-4000-8000-000000001191" hidden="false" import="true" type="unit">
+      <profiles>
+<profile name="Scream-Skitter" id="rs000000-0000-4000-8000-000000001193" hidden="false" typeId="rs000000-0000-4000-8000-0000000003e9" typeName="Unit">
+          <characteristics>
+            <characteristic name="MOV" typeId="rs000000-0000-4000-8000-000000003f0">6</characteristic>
+            <characteristic name="W" typeId="rs000000-0000-4000-8000-000000003f1">10</characteristic>
+            <characteristic name="DEF" typeId="rs000000-0000-4000-8000-000000003f2">5</characteristic>
+            <characteristic name="LD" typeId="rs000000-0000-4000-8000-000000003f3">5</characteristic>
+            <characteristic name="Models" typeId="rs000000-0000-4000-8000-000000003f4">1</characteristic>
+            <characteristic name="Base Size" typeId="rs000000-0000-4000-8000-000000003f5">45</characteristic>
+            <characteristic name="Unique" typeId="rs000000-0000-4000-8000-000000003f6">No</characteristic>
+          </characteristics>
+        </profile>
+<profile name="Tentacle Talons" id="rs000000-0000-4000-8000-000000001194" hidden="false" typeId="rs000000-0000-4000-8000-0000000003ea" typeName="Weapon">
+          <characteristics>
+            <characteristic name="RNG" typeId="rs000000-0000-4000-8000-000000003f7">M</characteristic>
+            <characteristic name="ATT" typeId="rs000000-0000-4000-8000-000000003f8">5</characteristic>
+            <characteristic name="ACC" typeId="rs000000-0000-4000-8000-000000003f9">4</characteristic>
+            <characteristic name="AP" typeId="rs000000-0000-4000-8000-000000003fa">2</characteristic>
+            <characteristic name="DMG" typeId="rs000000-0000-4000-8000-000000003fb">2</characteristic>
+            <characteristic name="Special Rules" typeId="rs000000-0000-4000-8000-000000003fc">Poison (8+); Reaping (8+, 2); Stun</characteristic>
+          </characteristics>
+        </profile>
+<profile name="Horrifying Scream" id="rs000000-0000-4000-8000-000000001195" hidden="false" typeId="rs000000-0000-4000-8000-0000000003ea" typeName="Weapon">
+          <characteristics>
+            <characteristic name="RNG" typeId="rs000000-0000-4000-8000-000000003f7">12</characteristic>
+            <characteristic name="ATT" typeId="rs000000-0000-4000-8000-000000003f8">1</characteristic>
+            <characteristic name="ACC" typeId="rs000000-0000-4000-8000-000000003f9">3</characteristic>
+            <characteristic name="AP" typeId="rs000000-0000-4000-8000-000000003fa">0</characteristic>
+            <characteristic name="DMG" typeId="rs000000-0000-4000-8000-000000003fb">2</characteristic>
+            <characteristic name="Special Rules" typeId="rs000000-0000-4000-8000-000000003fc">Nova (4); Stun; Short; Volley Fire; Ignore Cover</characteristic>
+          </characteristics>
+        </profile>
+<profile name="Special Rules" id="rs000000-0000-4000-8000-000000001196" hidden="false" typeId="rs000000-0000-4000-8000-0000000003eb" typeName="Abilities">
+          <characteristics>
+            <characteristic name="Description" typeId="rs000000-0000-4000-8000-000000003fd">Fear (12")
+Armored (1)
+Stealth (12")
+Bulky (4)</characteristic>
+          </characteristics>
+        </profile>
+<profile name="Boosts" id="rs000000-0000-4000-8000-000000001197" hidden="false" typeId="rs000000-0000-4000-8000-0000000003eb" typeName="Abilities">
+          <characteristics>
+            <characteristic name="Description" typeId="rs000000-0000-4000-8000-000000003fd">Boost 1: Redeploy
+Boost 2: Tentacle Talons gain Range 12", Short, and Ignore Cover</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <infoLinks>
+        <infoLink name="Armored (1)" id="rs000000-0000-4000-8000-00000000208e" hidden="false" targetId="6a0c5499-e76b-5485-8ab6-315ce634844f" type="rule" />
+        <infoLink name="Bulky (4)" id="rs000000-0000-4000-8000-00000000208f" hidden="false" targetId="rs000000-0000-4000-8000-00000000110c" type="rule" />
+        <infoLink name="Fear (12&quot;)" id="rs000000-0000-4000-8000-000000002090" hidden="false" targetId="c66796dc-ac0a-5ead-92a1-ff26ea7230d4" type="rule" />
+        <infoLink name="Nova (4)" id="rs000000-0000-4000-8000-000000002091" hidden="false" targetId="37f7e452-95f5-5cc1-85bf-d46437b9eac5" type="rule" />
+        <infoLink name="Poison (8+)" id="rs000000-0000-4000-8000-000000002092" hidden="false" targetId="6d322d42-70b6-55c2-86a1-9cd10e205b68" type="rule" />
+        <infoLink name="Reaping (8+, 2)" id="rs000000-0000-4000-8000-000000002093" hidden="false" targetId="076344b9-4758-5ca2-8507-25f73a279ee7" type="rule" />
+        <infoLink name="Redeploy" id="rs000000-0000-4000-8000-000000002094" hidden="false" targetId="rs000000-0000-4000-8000-000000000626" type="rule" />
+        <infoLink name="Short" id="rs000000-0000-4000-8000-000000002095" hidden="false" targetId="rs000000-0000-4000-8000-000000000629" type="rule" />
+        <infoLink name="Stealth (12&quot;)" id="rs000000-0000-4000-8000-000000002096" hidden="false" targetId="rs000000-0000-4000-8000-000000001107" type="rule" />
+        <infoLink name="Stun" id="rs000000-0000-4000-8000-000000002097" hidden="false" targetId="rs000000-0000-4000-8000-00000000062e" type="rule" />
+        <infoLink name="Volley Fire" id="rs000000-0000-4000-8000-000000002098" hidden="false" targetId="rs000000-0000-4000-8000-000000000633" type="rule" />
+      </infoLinks>
+      <categoryLinks>
+        <categoryLink name="Elite" id="rs000000-0000-4000-8000-000000001198" hidden="false" primary="true" targetId="rs000000-0000-4000-8000-000000003ee" />
+      </categoryLinks>
+      <costs>
+        <cost name="pts" typeId="rs000000-0000-4000-8000-0000000003e8" value="70" />
+      </costs>
+    </selectionEntry>
+    <selectionEntry name="Razorbacks" id="rs000000-0000-4000-8000-000000001199" hidden="false" import="true" type="unit">
+      <profiles>
+<profile name="Razorbacks" id="rs000000-0000-4000-8000-00000000119b" hidden="false" typeId="rs000000-0000-4000-8000-0000000003e9" typeName="Unit">
+          <characteristics>
+            <characteristic name="MOV" typeId="rs000000-0000-4000-8000-000000003f0">4</characteristic>
+            <characteristic name="W" typeId="rs000000-0000-4000-8000-000000003f1">2</characteristic>
+            <characteristic name="DEF" typeId="rs000000-0000-4000-8000-000000003f2">5</characteristic>
+            <characteristic name="LD" typeId="rs000000-0000-4000-8000-000000003f3">5</characteristic>
+            <characteristic name="Models" typeId="rs000000-0000-4000-8000-000000003f4">6</characteristic>
+            <characteristic name="Base Size" typeId="rs000000-0000-4000-8000-000000003f5">32</characteristic>
+            <characteristic name="Unique" typeId="rs000000-0000-4000-8000-000000003f6">No</characteristic>
+          </characteristics>
+        </profile>
+<profile name="Hail of Spikes" id="rs000000-0000-4000-8000-00000000119c" hidden="false" typeId="rs000000-0000-4000-8000-0000000003ea" typeName="Weapon">
+          <characteristics>
+            <characteristic name="RNG" typeId="rs000000-0000-4000-8000-000000003f7">12</characteristic>
+            <characteristic name="ATT" typeId="rs000000-0000-4000-8000-000000003f8">2</characteristic>
+            <characteristic name="ACC" typeId="rs000000-0000-4000-8000-000000003f9">5</characteristic>
+            <characteristic name="AP" typeId="rs000000-0000-4000-8000-000000003fa">0</characteristic>
+            <characteristic name="DMG" typeId="rs000000-0000-4000-8000-000000003fb">1</characteristic>
+            <characteristic name="Special Rules" typeId="rs000000-0000-4000-8000-000000003fc">Reaping (9+, 2); Piercing (9+, 2); Volley Fire</characteristic>
+          </characteristics>
+        </profile>
+<profile name="Teeth and Claws" id="rs000000-0000-4000-8000-00000000119d" hidden="false" typeId="rs000000-0000-4000-8000-0000000003ea" typeName="Weapon">
+          <characteristics>
+            <characteristic name="RNG" typeId="rs000000-0000-4000-8000-000000003f7">M</characteristic>
+            <characteristic name="ATT" typeId="rs000000-0000-4000-8000-000000003f8">1</characteristic>
+            <characteristic name="ACC" typeId="rs000000-0000-4000-8000-000000003f9">6</characteristic>
+            <characteristic name="AP" typeId="rs000000-0000-4000-8000-000000003fa">0</characteristic>
+            <characteristic name="DMG" typeId="rs000000-0000-4000-8000-000000003fb">1</characteristic>
+            <characteristic name="Special Rules" typeId="rs000000-0000-4000-8000-000000003fc"></characteristic>
+          </characteristics>
+        </profile>
+<profile name="Special Rules" id="rs000000-0000-4000-8000-00000000119e" hidden="false" typeId="rs000000-0000-4000-8000-0000000003eb" typeName="Abilities">
+          <characteristics>
+            <characteristic name="Description" typeId="rs000000-0000-4000-8000-000000003fd">Leaderless</characteristic>
+          </characteristics>
+        </profile>
+<profile name="Boosts" id="rs000000-0000-4000-8000-00000000119f" hidden="false" typeId="rs000000-0000-4000-8000-0000000003eb" typeName="Abilities">
+          <characteristics>
+            <characteristic name="Description" typeId="rs000000-0000-4000-8000-000000003fd">Boost 1: Hail of Spikes loses Volley Fire and gains Sniper
+Boost 2: Hail of Spikes gains Point Blank (1) and Assault</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <infoLinks>
+        <infoLink name="Assault" id="rs000000-0000-4000-8000-000000002099" hidden="false" targetId="rs000000-0000-4000-8000-000000000603" type="rule" />
+        <infoLink name="Leaderless" id="rs000000-0000-4000-8000-00000000209a" hidden="false" targetId="rs000000-0000-4000-8000-00000000061a" type="rule" />
+        <infoLink name="Piercing (9+, 2)" id="rs000000-0000-4000-8000-00000000209b" hidden="false" targetId="f1877754-0259-56d6-b156-7c288f1e3dcb" type="rule" />
+        <infoLink name="Point Blank (1)" id="rs000000-0000-4000-8000-00000000209c" hidden="false" targetId="bf31031d-7517-5377-b511-0269834dcea7" type="rule" />
+        <infoLink name="Reaping (9+, 2)" id="rs000000-0000-4000-8000-00000000209d" hidden="false" targetId="31a90882-8a70-5749-9a03-f604e327e1f7" type="rule" />
+        <infoLink name="Sniper" id="rs000000-0000-4000-8000-00000000209e" hidden="false" targetId="rs000000-0000-4000-8000-00000000062b" type="rule" />
+        <infoLink name="Volley Fire" id="rs000000-0000-4000-8000-00000000209f" hidden="false" targetId="rs000000-0000-4000-8000-000000000633" type="rule" />
+      </infoLinks>
+      <categoryLinks>
+        <categoryLink name="Elite" id="rs000000-0000-4000-8000-0000000011a0" hidden="false" primary="true" targetId="rs000000-0000-4000-8000-000000003ee" />
+      </categoryLinks>
+      <costs>
+        <cost name="pts" typeId="rs000000-0000-4000-8000-0000000003e8" value="75" />
+      </costs>
+    </selectionEntry>
+    <selectionEntry name="Fleshstealers" id="rs000000-0000-4000-8000-0000000011a1" hidden="false" import="true" type="unit">
+      <profiles>
+<profile name="Fleshstealers" id="rs000000-0000-4000-8000-0000000011a3" hidden="false" typeId="rs000000-0000-4000-8000-0000000003e9" typeName="Unit">
+          <characteristics>
+            <characteristic name="MOV" typeId="rs000000-0000-4000-8000-000000003f0">8</characteristic>
+            <characteristic name="W" typeId="rs000000-0000-4000-8000-000000003f1">2</characteristic>
+            <characteristic name="DEF" typeId="rs000000-0000-4000-8000-000000003f2">6</characteristic>
+            <characteristic name="LD" typeId="rs000000-0000-4000-8000-000000003f3">5</characteristic>
+            <characteristic name="Models" typeId="rs000000-0000-4000-8000-000000003f4">4</characteristic>
+            <characteristic name="Base Size" typeId="rs000000-0000-4000-8000-000000003f5">32</characteristic>
+            <characteristic name="Unique" typeId="rs000000-0000-4000-8000-000000003f6">No</characteristic>
+          </characteristics>
+        </profile>
+<profile name="Venomous Spit" id="rs000000-0000-4000-8000-0000000011a4" hidden="false" typeId="rs000000-0000-4000-8000-0000000003ea" typeName="Weapon">
+          <characteristics>
+            <characteristic name="RNG" typeId="rs000000-0000-4000-8000-000000003f7">4</characteristic>
+            <characteristic name="ATT" typeId="rs000000-0000-4000-8000-000000003f8">3</characteristic>
+            <characteristic name="ACC" typeId="rs000000-0000-4000-8000-000000003f9">5</characteristic>
+            <characteristic name="AP" typeId="rs000000-0000-4000-8000-000000003fa">0</characteristic>
+            <characteristic name="DMG" typeId="rs000000-0000-4000-8000-000000003fb">1</characteristic>
+            <characteristic name="Special Rules" typeId="rs000000-0000-4000-8000-000000003fc">Poison (9+); Anti-Armor (9+); Point Blank (1); Piercing (9+, 3); Close Volley</characteristic>
+          </characteristics>
+        </profile>
+<profile name="Special Rules" id="rs000000-0000-4000-8000-0000000011a5" hidden="false" typeId="rs000000-0000-4000-8000-0000000003eb" typeName="Abilities">
+          <characteristics>
+            <characteristic name="Description" typeId="rs000000-0000-4000-8000-000000003fd">Fly
+Advanced Deployment
+Leaderless
+Bulky (2)</characteristic>
+          </characteristics>
+        </profile>
+<profile name="Boosts" id="rs000000-0000-4000-8000-0000000011a6" hidden="false" typeId="rs000000-0000-4000-8000-0000000003eb" typeName="Abilities">
+          <characteristics>
+            <characteristic name="Description" typeId="rs000000-0000-4000-8000-000000003fd">Boost 1: All weapons have Poison (7+), Anti-Armor (7+), and Piercing (7+, 3)
+Boost 2: Redeploy</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <infoLinks>
+        <infoLink name="Advanced Deployment" id="rs000000-0000-4000-8000-0000000020a0" hidden="false" targetId="rs000000-0000-4000-8000-000000000600" type="rule" />
+        <infoLink name="Anti-Armor (7+)" id="rs000000-0000-4000-8000-0000000020a1" hidden="false" targetId="8c77c404-306a-58df-9a25-5038cd39e0ac" type="rule" />
+        <infoLink name="Anti-Armor (9+)" id="rs000000-0000-4000-8000-0000000020a2" hidden="false" targetId="2ddd1bc5-4a49-5219-b139-61f2018547b6" type="rule" />
+        <infoLink name="Bulky (2)" id="rs000000-0000-4000-8000-0000000020a3" hidden="false" targetId="a52fb7d9-8a34-52b5-9091-47ac3288392d" type="rule" />
+        <infoLink name="Close Volley" id="rs000000-0000-4000-8000-0000000020a4" hidden="false" targetId="rs000000-0000-4000-8000-00000000060b" type="rule" />
+        <infoLink name="Fly" id="rs000000-0000-4000-8000-0000000020a5" hidden="false" targetId="rs000000-0000-4000-8000-000000000612" type="rule" />
+        <infoLink name="Leaderless" id="rs000000-0000-4000-8000-0000000020a6" hidden="false" targetId="rs000000-0000-4000-8000-00000000061a" type="rule" />
+        <infoLink name="Piercing (7+, 3)" id="rs000000-0000-4000-8000-0000000020a7" hidden="false" targetId="27178269-830a-5af8-9e53-4ca8246823e2" type="rule" />
+        <infoLink name="Piercing (9+, 3)" id="rs000000-0000-4000-8000-0000000020a8" hidden="false" targetId="3a0cc7ef-fb13-55ef-bcef-d0de29030510" type="rule" />
+        <infoLink name="Point Blank (1)" id="rs000000-0000-4000-8000-0000000020a9" hidden="false" targetId="bf31031d-7517-5377-b511-0269834dcea7" type="rule" />
+        <infoLink name="Poison (7+)" id="rs000000-0000-4000-8000-0000000020aa" hidden="false" targetId="rs000000-0000-4000-8000-00000000110d" type="rule" />
+        <infoLink name="Poison (9+)" id="rs000000-0000-4000-8000-0000000020ab" hidden="false" targetId="05e4f8f5-a0f8-5209-89a7-38ee5d3cf3c8" type="rule" />
+        <infoLink name="Redeploy" id="rs000000-0000-4000-8000-0000000020ac" hidden="false" targetId="rs000000-0000-4000-8000-000000000626" type="rule" />
+      </infoLinks>
+      <categoryLinks>
+        <categoryLink name="Elite" id="rs000000-0000-4000-8000-0000000011a7" hidden="false" primary="true" targetId="rs000000-0000-4000-8000-000000003ee" />
+      </categoryLinks>
+      <costs>
+        <cost name="pts" typeId="rs000000-0000-4000-8000-0000000003e8" value="80" />
+      </costs>
+    </selectionEntry>
+    <selectionEntry name="Flame Terrors" id="rs000000-0000-4000-8000-0000000011a8" hidden="false" import="true" type="unit">
+      <profiles>
+<profile name="Flame Terrors" id="rs000000-0000-4000-8000-0000000011aa" hidden="false" typeId="rs000000-0000-4000-8000-0000000003e9" typeName="Unit">
+          <characteristics>
+            <characteristic name="MOV" typeId="rs000000-0000-4000-8000-000000003f0">4</characteristic>
+            <characteristic name="W" typeId="rs000000-0000-4000-8000-000000003f1">6</characteristic>
+            <characteristic name="DEF" typeId="rs000000-0000-4000-8000-000000003f2">6</characteristic>
+            <characteristic name="LD" typeId="rs000000-0000-4000-8000-000000003f3">5</characteristic>
+            <characteristic name="Models" typeId="rs000000-0000-4000-8000-000000003f4">2</characteristic>
+            <characteristic name="Base Size" typeId="rs000000-0000-4000-8000-000000003f5">50x40</characteristic>
+            <characteristic name="Unique" typeId="rs000000-0000-4000-8000-000000003f6">No</characteristic>
+          </characteristics>
+        </profile>
+<profile name="Flamespitter" id="rs000000-0000-4000-8000-0000000011ab" hidden="false" typeId="rs000000-0000-4000-8000-0000000003ea" typeName="Weapon">
+          <characteristics>
+            <characteristic name="RNG" typeId="rs000000-0000-4000-8000-000000003f7">8</characteristic>
+            <characteristic name="ATT" typeId="rs000000-0000-4000-8000-000000003f8">1</characteristic>
+            <characteristic name="ACC" typeId="rs000000-0000-4000-8000-000000003f9">4</characteristic>
+            <characteristic name="AP" typeId="rs000000-0000-4000-8000-000000003fa">0</characteristic>
+            <characteristic name="DMG" typeId="rs000000-0000-4000-8000-000000003fb">1</characteristic>
+            <characteristic name="Special Rules" typeId="rs000000-0000-4000-8000-000000003fc">Blast; Stun; Poison (9+); Reaping (9+, 2)</characteristic>
+          </characteristics>
+        </profile>
+<profile name="Mandibles" id="rs000000-0000-4000-8000-0000000011ac" hidden="false" typeId="rs000000-0000-4000-8000-0000000003ea" typeName="Weapon">
+          <characteristics>
+            <characteristic name="RNG" typeId="rs000000-0000-4000-8000-000000003f7">M</characteristic>
+            <characteristic name="ATT" typeId="rs000000-0000-4000-8000-000000003f8">3</characteristic>
+            <characteristic name="ACC" typeId="rs000000-0000-4000-8000-000000003f9">4</characteristic>
+            <characteristic name="AP" typeId="rs000000-0000-4000-8000-000000003fa">2</characteristic>
+            <characteristic name="DMG" typeId="rs000000-0000-4000-8000-000000003fb">2</characteristic>
+            <characteristic name="Special Rules" typeId="rs000000-0000-4000-8000-000000003fc">Poison (9+); Stun</characteristic>
+          </characteristics>
+        </profile>
+<profile name="Special Rules" id="rs000000-0000-4000-8000-0000000011ad" hidden="false" typeId="rs000000-0000-4000-8000-0000000003eb" typeName="Abilities">
+          <characteristics>
+            <characteristic name="Description" typeId="rs000000-0000-4000-8000-000000003fd">Armored (1)
+Impact (2)
+Explodes (3")
+Fear (6")
+Leaderless
+Close Formation
+Bulky (3)</characteristic>
+          </characteristics>
+        </profile>
+<profile name="Boosts" id="rs000000-0000-4000-8000-0000000011ae" hidden="false" typeId="rs000000-0000-4000-8000-0000000003eb" typeName="Abilities">
+          <characteristics>
+            <characteristic name="Description" typeId="rs000000-0000-4000-8000-000000003fd">Boost 1: Flamespitter gains Nova (2)
+Boost 2: Flamespitter gains Anti-Armor (9+) and Piercing (9+, 2)</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <infoLinks>
+        <infoLink name="Anti-Armor (9+)" id="rs000000-0000-4000-8000-0000000020ad" hidden="false" targetId="2ddd1bc5-4a49-5219-b139-61f2018547b6" type="rule" />
+        <infoLink name="Armored (1)" id="rs000000-0000-4000-8000-0000000020ae" hidden="false" targetId="6a0c5499-e76b-5485-8ab6-315ce634844f" type="rule" />
+        <infoLink name="Blast" id="rs000000-0000-4000-8000-0000000020af" hidden="false" targetId="rs000000-0000-4000-8000-000000000605" type="rule" />
+        <infoLink name="Bulky (3)" id="rs000000-0000-4000-8000-0000000020b0" hidden="false" targetId="302ca9fd-6f15-52ee-b08c-74c3e823da16" type="rule" />
+        <infoLink name="Close Formation" id="rs000000-0000-4000-8000-0000000020b1" hidden="false" targetId="rs000000-0000-4000-8000-00000000060a" type="rule" />
+        <infoLink name="Explodes (3&quot;)" id="rs000000-0000-4000-8000-0000000020b2" hidden="false" targetId="9d8b8eb8-29f4-5c35-a0be-1d8e58193259" type="rule" />
+        <infoLink name="Fear (6&quot;)" id="rs000000-0000-4000-8000-0000000020b3" hidden="false" targetId="394b726f-8f8f-5eaf-bdd9-7338fc792e38" type="rule" />
+        <infoLink name="Impact (2)" id="rs000000-0000-4000-8000-0000000020b4" hidden="false" targetId="8508ce2d-23fc-576e-97ca-a0eec144c788" type="rule" />
+        <infoLink name="Leaderless" id="rs000000-0000-4000-8000-0000000020b5" hidden="false" targetId="rs000000-0000-4000-8000-00000000061a" type="rule" />
+        <infoLink name="Nova (2)" id="rs000000-0000-4000-8000-0000000020b6" hidden="false" targetId="fadf2482-5a84-5123-a35d-53eb83bc7597" type="rule" />
+        <infoLink name="Piercing (9+, 2)" id="rs000000-0000-4000-8000-0000000020b7" hidden="false" targetId="f1877754-0259-56d6-b156-7c288f1e3dcb" type="rule" />
+        <infoLink name="Poison (9+)" id="rs000000-0000-4000-8000-0000000020b8" hidden="false" targetId="05e4f8f5-a0f8-5209-89a7-38ee5d3cf3c8" type="rule" />
+        <infoLink name="Reaping (9+, 2)" id="rs000000-0000-4000-8000-0000000020b9" hidden="false" targetId="31a90882-8a70-5749-9a03-f604e327e1f7" type="rule" />
+        <infoLink name="Stun" id="rs000000-0000-4000-8000-0000000020ba" hidden="false" targetId="rs000000-0000-4000-8000-00000000062e" type="rule" />
+      </infoLinks>
+      <categoryLinks>
+        <categoryLink name="Elite" id="rs000000-0000-4000-8000-0000000011af" hidden="false" primary="true" targetId="rs000000-0000-4000-8000-000000003ee" />
+      </categoryLinks>
+      <costs>
+        <cost name="pts" typeId="rs000000-0000-4000-8000-0000000003e8" value="85" />
+      </costs>
+    </selectionEntry>
+    <selectionEntry name="Rage Terrors" id="rs000000-0000-4000-8000-0000000011b0" hidden="false" import="true" type="unit">
+      <profiles>
+<profile name="Rage Terrors" id="rs000000-0000-4000-8000-0000000011b2" hidden="false" typeId="rs000000-0000-4000-8000-0000000003e9" typeName="Unit">
+          <characteristics>
+            <characteristic name="MOV" typeId="rs000000-0000-4000-8000-000000003f0">4</characteristic>
+            <characteristic name="W" typeId="rs000000-0000-4000-8000-000000003f1">6</characteristic>
+            <characteristic name="DEF" typeId="rs000000-0000-4000-8000-000000003f2">6</characteristic>
+            <characteristic name="LD" typeId="rs000000-0000-4000-8000-000000003f3">5</characteristic>
+            <characteristic name="Models" typeId="rs000000-0000-4000-8000-000000003f4">2</characteristic>
+            <characteristic name="Base Size" typeId="rs000000-0000-4000-8000-000000003f5">50x40</characteristic>
+            <characteristic name="Unique" typeId="rs000000-0000-4000-8000-000000003f6">No</characteristic>
+          </characteristics>
+        </profile>
+<profile name="Disruption Pulse" id="rs000000-0000-4000-8000-0000000011b3" hidden="false" typeId="rs000000-0000-4000-8000-0000000003ea" typeName="Weapon">
+          <characteristics>
+            <characteristic name="RNG" typeId="rs000000-0000-4000-8000-000000003f7">8</characteristic>
+            <characteristic name="ATT" typeId="rs000000-0000-4000-8000-000000003f8">1</characteristic>
+            <characteristic name="ACC" typeId="rs000000-0000-4000-8000-000000003f9">4</characteristic>
+            <characteristic name="AP" typeId="rs000000-0000-4000-8000-000000003fa">0</characteristic>
+            <characteristic name="DMG" typeId="rs000000-0000-4000-8000-000000003fb">1</characteristic>
+            <characteristic name="Special Rules" typeId="rs000000-0000-4000-8000-000000003fc">Short; Stun; Assault</characteristic>
+          </characteristics>
+        </profile>
+<profile name="Mandibles" id="rs000000-0000-4000-8000-0000000011b4" hidden="false" typeId="rs000000-0000-4000-8000-0000000003ea" typeName="Weapon">
+          <characteristics>
+            <characteristic name="RNG" typeId="rs000000-0000-4000-8000-000000003f7">M</characteristic>
+            <characteristic name="ATT" typeId="rs000000-0000-4000-8000-000000003f8">3</characteristic>
+            <characteristic name="ACC" typeId="rs000000-0000-4000-8000-000000003f9">4</characteristic>
+            <characteristic name="AP" typeId="rs000000-0000-4000-8000-000000003fa">2</characteristic>
+            <characteristic name="DMG" typeId="rs000000-0000-4000-8000-000000003fb">2</characteristic>
+            <characteristic name="Special Rules" typeId="rs000000-0000-4000-8000-000000003fc">Poison (9+); Stun</characteristic>
+          </characteristics>
+        </profile>
+<profile name="Special Rules" id="rs000000-0000-4000-8000-0000000011b5" hidden="false" typeId="rs000000-0000-4000-8000-0000000003eb" typeName="Abilities">
+          <characteristics>
+            <characteristic name="Description" typeId="rs000000-0000-4000-8000-000000003fd">Armored (1)
+Impact (2)
+Fear (6")
+Shock Assault
+Leaderless
+Close Formation
+Bulky (3)
+When this unit charges, it gains +3" to the charge distance</characteristic>
+          </characteristics>
+        </profile>
+<profile name="Boosts" id="rs000000-0000-4000-8000-0000000011b6" hidden="false" typeId="rs000000-0000-4000-8000-0000000003eb" typeName="Abilities">
+          <characteristics>
+            <characteristic name="Description" typeId="rs000000-0000-4000-8000-000000003fd">Boost 1: Swift
+Boost 2: Disruption Pulse loses Assault and gains Nova (2)</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <infoLinks>
+        <infoLink name="Armored (1)" id="rs000000-0000-4000-8000-0000000020bb" hidden="false" targetId="6a0c5499-e76b-5485-8ab6-315ce634844f" type="rule" />
+        <infoLink name="Assault" id="rs000000-0000-4000-8000-0000000020bc" hidden="false" targetId="rs000000-0000-4000-8000-000000000603" type="rule" />
+        <infoLink name="Bulky (3)" id="rs000000-0000-4000-8000-0000000020bd" hidden="false" targetId="302ca9fd-6f15-52ee-b08c-74c3e823da16" type="rule" />
+        <infoLink name="Close Formation" id="rs000000-0000-4000-8000-0000000020be" hidden="false" targetId="rs000000-0000-4000-8000-00000000060a" type="rule" />
+        <infoLink name="Fear (6&quot;)" id="rs000000-0000-4000-8000-0000000020bf" hidden="false" targetId="394b726f-8f8f-5eaf-bdd9-7338fc792e38" type="rule" />
+        <infoLink name="Impact (2)" id="rs000000-0000-4000-8000-0000000020c0" hidden="false" targetId="8508ce2d-23fc-576e-97ca-a0eec144c788" type="rule" />
+        <infoLink name="Leaderless" id="rs000000-0000-4000-8000-0000000020c1" hidden="false" targetId="rs000000-0000-4000-8000-00000000061a" type="rule" />
+        <infoLink name="Nova (2)" id="rs000000-0000-4000-8000-0000000020c2" hidden="false" targetId="fadf2482-5a84-5123-a35d-53eb83bc7597" type="rule" />
+        <infoLink name="Poison (9+)" id="rs000000-0000-4000-8000-0000000020c3" hidden="false" targetId="05e4f8f5-a0f8-5209-89a7-38ee5d3cf3c8" type="rule" />
+        <infoLink name="Shock Assault" id="rs000000-0000-4000-8000-0000000020c4" hidden="false" targetId="rs000000-0000-4000-8000-000000000628" type="rule" />
+        <infoLink name="Short" id="rs000000-0000-4000-8000-0000000020c5" hidden="false" targetId="rs000000-0000-4000-8000-000000000629" type="rule" />
+        <infoLink name="Stun" id="rs000000-0000-4000-8000-0000000020c6" hidden="false" targetId="rs000000-0000-4000-8000-00000000062e" type="rule" />
+        <infoLink name="Swift" id="rs000000-0000-4000-8000-0000000020c7" hidden="false" targetId="rs000000-0000-4000-8000-00000000062f" type="rule" />
+      </infoLinks>
+      <categoryLinks>
+        <categoryLink name="Elite" id="rs000000-0000-4000-8000-0000000011b7" hidden="false" primary="true" targetId="rs000000-0000-4000-8000-000000003ee" />
+      </categoryLinks>
+      <costs>
+        <cost name="pts" typeId="rs000000-0000-4000-8000-0000000003e8" value="80" />
+      </costs>
+    </selectionEntry>
+    <selectionEntry name="Razorworm" id="rs000000-0000-4000-8000-0000000011b8" hidden="false" import="true" type="unit">
+      <profiles>
+<profile name="Razorworm" id="rs000000-0000-4000-8000-0000000011ba" hidden="false" typeId="rs000000-0000-4000-8000-0000000003e9" typeName="Unit">
+          <characteristics>
+            <characteristic name="MOV" typeId="rs000000-0000-4000-8000-000000003f0">6</characteristic>
+            <characteristic name="W" typeId="rs000000-0000-4000-8000-000000003f1">20</characteristic>
+            <characteristic name="DEF" typeId="rs000000-0000-4000-8000-000000003f2">4</characteristic>
+            <characteristic name="LD" typeId="rs000000-0000-4000-8000-000000003f3">5</characteristic>
+            <characteristic name="Models" typeId="rs000000-0000-4000-8000-000000003f4">1</characteristic>
+            <characteristic name="Base Size" typeId="rs000000-0000-4000-8000-000000003f5">120x92</characteristic>
+            <characteristic name="Unique" typeId="rs000000-0000-4000-8000-000000003f6">No</characteristic>
+          </characteristics>
+        </profile>
+<profile name="Monstrous Mandibles" id="rs000000-0000-4000-8000-0000000011bb" hidden="false" typeId="rs000000-0000-4000-8000-0000000003ea" typeName="Weapon">
+          <characteristics>
+            <characteristic name="RNG" typeId="rs000000-0000-4000-8000-000000003f7">M</characteristic>
+            <characteristic name="ATT" typeId="rs000000-0000-4000-8000-000000003f8">4</characteristic>
+            <characteristic name="ACC" typeId="rs000000-0000-4000-8000-000000003f9">3</characteristic>
+            <characteristic name="AP" typeId="rs000000-0000-4000-8000-000000003fa">1</characteristic>
+            <characteristic name="DMG" typeId="rs000000-0000-4000-8000-000000003fb">3</characteristic>
+            <characteristic name="Special Rules" typeId="rs000000-0000-4000-8000-000000003fc">Anti-Armor (7+); Piercing (7+, 3); Reaping (7+, 2)</characteristic>
+          </characteristics>
+        </profile>
+<profile name="Acid Spray" id="rs000000-0000-4000-8000-0000000011bc" hidden="false" typeId="rs000000-0000-4000-8000-0000000003ea" typeName="Weapon">
+          <characteristics>
+            <characteristic name="RNG" typeId="rs000000-0000-4000-8000-000000003f7">8</characteristic>
+            <characteristic name="ATT" typeId="rs000000-0000-4000-8000-000000003f8">3</characteristic>
+            <characteristic name="ACC" typeId="rs000000-0000-4000-8000-000000003f9">4</characteristic>
+            <characteristic name="AP" typeId="rs000000-0000-4000-8000-000000003fa">1</characteristic>
+            <characteristic name="DMG" typeId="rs000000-0000-4000-8000-000000003fb">1</characteristic>
+            <characteristic name="Special Rules" typeId="rs000000-0000-4000-8000-000000003fc">Short; Blast; Poison (9+)</characteristic>
+          </characteristics>
+        </profile>
+<profile name="Special Rules" id="rs000000-0000-4000-8000-0000000011bd" hidden="false" typeId="rs000000-0000-4000-8000-0000000003eb" typeName="Abilities">
+          <characteristics>
+            <characteristic name="Description" typeId="rs000000-0000-4000-8000-000000003fd">Huge
+Heavy Impact (3)
+Armored (3)
+Fear (6")
+Advanced Deployment
+Explodes (3")
+Degrades
+Redeploy (Double action): Can ignore normal placement restrictions and be placed anywhere on table, displacing non-Large/Huge enemy models; cannot use this to Charge</characteristic>
+          </characteristics>
+        </profile>
+<profile name="Boosts" id="rs000000-0000-4000-8000-0000000011be" hidden="false" typeId="rs000000-0000-4000-8000-0000000003eb" typeName="Abilities">
+          <characteristics>
+            <characteristic name="Description" typeId="rs000000-0000-4000-8000-000000003fd">Boost 1: Swift, Fly
+Boost 2: Redeploy, can choose to replace Heavy Impact (3) with Crushing Impact</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <infoLinks>
+        <infoLink name="Advanced Deployment" id="rs000000-0000-4000-8000-0000000020c8" hidden="false" targetId="rs000000-0000-4000-8000-000000000600" type="rule" />
+        <infoLink name="Anti-Armor (7+)" id="rs000000-0000-4000-8000-0000000020c9" hidden="false" targetId="8c77c404-306a-58df-9a25-5038cd39e0ac" type="rule" />
+        <infoLink name="Armored (3)" id="rs000000-0000-4000-8000-0000000020ca" hidden="false" targetId="01f3e7da-d623-51f5-a3e2-5930d1013b16" type="rule" />
+        <infoLink name="Blast" id="rs000000-0000-4000-8000-0000000020cb" hidden="false" targetId="rs000000-0000-4000-8000-000000000605" type="rule" />
+        <infoLink name="Crushing Impact" id="rs000000-0000-4000-8000-0000000020cc" hidden="false" targetId="rs000000-0000-4000-8000-00000000060e" type="rule" />
+        <infoLink name="Degrades" id="rs000000-0000-4000-8000-0000000020cd" hidden="false" targetId="rs000000-0000-4000-8000-00000000060f" type="rule" />
+        <infoLink name="Explodes (3&quot;)" id="rs000000-0000-4000-8000-0000000020ce" hidden="false" targetId="9d8b8eb8-29f4-5c35-a0be-1d8e58193259" type="rule" />
+        <infoLink name="Fear (6&quot;)" id="rs000000-0000-4000-8000-0000000020cf" hidden="false" targetId="394b726f-8f8f-5eaf-bdd9-7338fc792e38" type="rule" />
+        <infoLink name="Fly" id="rs000000-0000-4000-8000-0000000020d0" hidden="false" targetId="rs000000-0000-4000-8000-000000000612" type="rule" />
+        <infoLink name="Heavy Impact (3)" id="rs000000-0000-4000-8000-0000000020d1" hidden="false" targetId="45e2a1f0-b525-5e73-a8fa-4bf328abf7ba" type="rule" />
+        <infoLink name="Huge" id="rs000000-0000-4000-8000-0000000020d2" hidden="false" targetId="rs000000-0000-4000-8000-000000000615" type="rule" />
+        <infoLink name="Impact (3)" id="rs000000-0000-4000-8000-0000000020d3" hidden="false" targetId="a897bb80-19b5-5dda-a537-04acf4b0adf2" type="rule" />
+        <infoLink name="Piercing (7+, 3)" id="rs000000-0000-4000-8000-0000000020d4" hidden="false" targetId="27178269-830a-5af8-9e53-4ca8246823e2" type="rule" />
+        <infoLink name="Poison (9+)" id="rs000000-0000-4000-8000-0000000020d5" hidden="false" targetId="05e4f8f5-a0f8-5209-89a7-38ee5d3cf3c8" type="rule" />
+        <infoLink name="Reaping (7+, 2)" id="rs000000-0000-4000-8000-0000000020d6" hidden="false" targetId="dde1b76c-8029-5170-bb8a-2a805b743d9d" type="rule" />
+        <infoLink name="Redeploy" id="rs000000-0000-4000-8000-0000000020d7" hidden="false" targetId="rs000000-0000-4000-8000-000000000626" type="rule" />
+        <infoLink name="Short" id="rs000000-0000-4000-8000-0000000020d8" hidden="false" targetId="rs000000-0000-4000-8000-000000000629" type="rule" />
+        <infoLink name="Swift" id="rs000000-0000-4000-8000-0000000020d9" hidden="false" targetId="rs000000-0000-4000-8000-00000000062f" type="rule" />
+      </infoLinks>
+      <categoryLinks>
+        <categoryLink name="Support" id="rs000000-0000-4000-8000-0000000011bf" hidden="false" primary="true" targetId="rs000000-0000-4000-8000-000000003ef" />
+      </categoryLinks>
+      <costs>
+        <cost name="pts" typeId="rs000000-0000-4000-8000-0000000003e8" value="145" />
+      </costs>
+    </selectionEntry>
+    <selectionEntry name="Fleshscorchers" id="rs000000-0000-4000-8000-0000000011c0" hidden="false" import="true" type="unit">
+      <profiles>
+<profile name="Fleshscorchers" id="rs000000-0000-4000-8000-0000000011c2" hidden="false" typeId="rs000000-0000-4000-8000-0000000003e9" typeName="Unit">
+          <characteristics>
+            <characteristic name="MOV" typeId="rs000000-0000-4000-8000-000000003f0">6</characteristic>
+            <characteristic name="W" typeId="rs000000-0000-4000-8000-000000003f1">8</characteristic>
+            <characteristic name="DEF" typeId="rs000000-0000-4000-8000-000000003f2">5</characteristic>
+            <characteristic name="LD" typeId="rs000000-0000-4000-8000-000000003f3">5</characteristic>
+            <characteristic name="Models" typeId="rs000000-0000-4000-8000-000000003f4">1</characteristic>
+            <characteristic name="Base Size" typeId="rs000000-0000-4000-8000-000000003f5">55</characteristic>
+            <characteristic name="Unique" typeId="rs000000-0000-4000-8000-000000003f6">No</characteristic>
+          </characteristics>
+        </profile>
+<profile name="Massive Pincers" id="rs000000-0000-4000-8000-0000000011c3" hidden="false" typeId="rs000000-0000-4000-8000-0000000003ea" typeName="Weapon">
+          <characteristics>
+            <characteristic name="RNG" typeId="rs000000-0000-4000-8000-000000003f7">M</characteristic>
+            <characteristic name="ATT" typeId="rs000000-0000-4000-8000-000000003f8">3</characteristic>
+            <characteristic name="ACC" typeId="rs000000-0000-4000-8000-000000003f9">4</characteristic>
+            <characteristic name="AP" typeId="rs000000-0000-4000-8000-000000003fa">2</characteristic>
+            <characteristic name="DMG" typeId="rs000000-0000-4000-8000-000000003fb">3</characteristic>
+            <characteristic name="Special Rules" typeId="rs000000-0000-4000-8000-000000003fc">Piercing (8+, 4); Crushing (8+, 5)</characteristic>
+          </characteristics>
+        </profile>
+<profile name="Scorching Spray" id="rs000000-0000-4000-8000-0000000011c4" hidden="false" typeId="rs000000-0000-4000-8000-0000000003ea" typeName="Weapon">
+          <characteristics>
+            <characteristic name="RNG" typeId="rs000000-0000-4000-8000-000000003f7">8</characteristic>
+            <characteristic name="ATT" typeId="rs000000-0000-4000-8000-000000003f8">2</characteristic>
+            <characteristic name="ACC" typeId="rs000000-0000-4000-8000-000000003f9">4</characteristic>
+            <characteristic name="AP" typeId="rs000000-0000-4000-8000-000000003fa">0</characteristic>
+            <characteristic name="DMG" typeId="rs000000-0000-4000-8000-000000003fb">2</characteristic>
+            <characteristic name="Special Rules" typeId="rs000000-0000-4000-8000-000000003fc">Short; Blast; Stun; Poison (9+); Anti-Armor (9+); Piercing (9+, 3)</characteristic>
+          </characteristics>
+        </profile>
+<profile name="Special Rules" id="rs000000-0000-4000-8000-0000000011c5" hidden="false" typeId="rs000000-0000-4000-8000-0000000003eb" typeName="Abilities">
+          <characteristics>
+            <characteristic name="Description" typeId="rs000000-0000-4000-8000-000000003fd">Large
+Armored (1)
+Heavy Impact (2)
+Advanced Deployment</characteristic>
+          </characteristics>
+        </profile>
+<profile name="Boosts" id="rs000000-0000-4000-8000-0000000011c6" hidden="false" typeId="rs000000-0000-4000-8000-0000000003eb" typeName="Abilities">
+          <characteristics>
+            <characteristic name="Description" typeId="rs000000-0000-4000-8000-000000003fd">Boost 1: Redeploy
+Boost 2: Massive Pincers lose Crushing (8+, 5) and gain Reaping (8+, 2)</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <infoLinks>
+        <infoLink name="Advanced Deployment" id="rs000000-0000-4000-8000-0000000020da" hidden="false" targetId="rs000000-0000-4000-8000-000000000600" type="rule" />
+        <infoLink name="Anti-Armor (9+)" id="rs000000-0000-4000-8000-0000000020db" hidden="false" targetId="2ddd1bc5-4a49-5219-b139-61f2018547b6" type="rule" />
+        <infoLink name="Armored (1)" id="rs000000-0000-4000-8000-0000000020dc" hidden="false" targetId="6a0c5499-e76b-5485-8ab6-315ce634844f" type="rule" />
+        <infoLink name="Blast" id="rs000000-0000-4000-8000-0000000020dd" hidden="false" targetId="rs000000-0000-4000-8000-000000000605" type="rule" />
+        <infoLink name="Crushing (8+, 5)" id="rs000000-0000-4000-8000-0000000020de" hidden="false" targetId="2b3c333d-7af0-5043-987b-625536ec46dc" type="rule" />
+        <infoLink name="Heavy Impact (2)" id="rs000000-0000-4000-8000-0000000020df" hidden="false" targetId="40ac09f1-af7a-5dbb-97aa-9339125eb3ca" type="rule" />
+        <infoLink name="Impact (2)" id="rs000000-0000-4000-8000-0000000020e0" hidden="false" targetId="8508ce2d-23fc-576e-97ca-a0eec144c788" type="rule" />
+        <infoLink name="Large" id="rs000000-0000-4000-8000-0000000020e1" hidden="false" targetId="rs000000-0000-4000-8000-000000000619" type="rule" />
+        <infoLink name="Piercing (8+, 4)" id="rs000000-0000-4000-8000-0000000020e2" hidden="false" targetId="384f3c90-9dde-5958-9449-d116267fc667" type="rule" />
+        <infoLink name="Piercing (9+, 3)" id="rs000000-0000-4000-8000-0000000020e3" hidden="false" targetId="3a0cc7ef-fb13-55ef-bcef-d0de29030510" type="rule" />
+        <infoLink name="Poison (9+)" id="rs000000-0000-4000-8000-0000000020e4" hidden="false" targetId="05e4f8f5-a0f8-5209-89a7-38ee5d3cf3c8" type="rule" />
+        <infoLink name="Reaping (8+, 2)" id="rs000000-0000-4000-8000-0000000020e5" hidden="false" targetId="076344b9-4758-5ca2-8507-25f73a279ee7" type="rule" />
+        <infoLink name="Redeploy" id="rs000000-0000-4000-8000-0000000020e6" hidden="false" targetId="rs000000-0000-4000-8000-000000000626" type="rule" />
+        <infoLink name="Short" id="rs000000-0000-4000-8000-0000000020e7" hidden="false" targetId="rs000000-0000-4000-8000-000000000629" type="rule" />
+        <infoLink name="Stun" id="rs000000-0000-4000-8000-0000000020e8" hidden="false" targetId="rs000000-0000-4000-8000-00000000062e" type="rule" />
+      </infoLinks>
+      <categoryLinks>
+        <categoryLink name="Support" id="rs000000-0000-4000-8000-0000000011c7" hidden="false" primary="true" targetId="rs000000-0000-4000-8000-000000003ef" />
+      </categoryLinks>
+      <costs>
+        <cost name="pts" typeId="rs000000-0000-4000-8000-0000000003e8" value="90" />
+      </costs>
+    </selectionEntry>
+    <selectionEntry name="Macidon" id="rs000000-0000-4000-8000-0000000011c8" hidden="false" import="true" type="unit">
+      <profiles>
+<profile name="Macidon" id="rs000000-0000-4000-8000-0000000011ca" hidden="false" typeId="rs000000-0000-4000-8000-0000000003e9" typeName="Unit">
+          <characteristics>
+            <characteristic name="MOV" typeId="rs000000-0000-4000-8000-000000003f0">6</characteristic>
+            <characteristic name="W" typeId="rs000000-0000-4000-8000-000000003f1">15</characteristic>
+            <characteristic name="DEF" typeId="rs000000-0000-4000-8000-000000003f2">4</characteristic>
+            <characteristic name="LD" typeId="rs000000-0000-4000-8000-000000003f3">5</characteristic>
+            <characteristic name="Models" typeId="rs000000-0000-4000-8000-000000003f4">1</characteristic>
+            <characteristic name="Base Size" typeId="rs000000-0000-4000-8000-000000003f5">92x70</characteristic>
+            <characteristic name="Unique" typeId="rs000000-0000-4000-8000-000000003f6">No</characteristic>
+          </characteristics>
+        </profile>
+<profile name="Massive Jaws and Tail" id="rs000000-0000-4000-8000-0000000011cb" hidden="false" typeId="rs000000-0000-4000-8000-0000000003ea" typeName="Weapon">
+          <characteristics>
+            <characteristic name="RNG" typeId="rs000000-0000-4000-8000-000000003f7">M</characteristic>
+            <characteristic name="ATT" typeId="rs000000-0000-4000-8000-000000003f8">3</characteristic>
+            <characteristic name="ACC" typeId="rs000000-0000-4000-8000-000000003f9">4</characteristic>
+            <characteristic name="AP" typeId="rs000000-0000-4000-8000-000000003fa">2</characteristic>
+            <characteristic name="DMG" typeId="rs000000-0000-4000-8000-000000003fb">4</characteristic>
+            <characteristic name="Special Rules" typeId="rs000000-0000-4000-8000-000000003fc">Anti-Armor (8+); Piercing (8+, 4)</characteristic>
+          </characteristics>
+        </profile>
+<profile name="Special Rules" id="rs000000-0000-4000-8000-0000000011cc" hidden="false" typeId="rs000000-0000-4000-8000-0000000003eb" typeName="Abilities">
+          <characteristics>
+            <characteristic name="Description" typeId="rs000000-0000-4000-8000-000000003fd">Huge
+Armored (3)
+Heavy Impact (3)
+Degrades
+Explodes (3")
+Fear (6")</characteristic>
+          </characteristics>
+        </profile>
+<profile name="Boosts" id="rs000000-0000-4000-8000-0000000011cd" hidden="false" typeId="rs000000-0000-4000-8000-0000000003eb" typeName="Abilities">
+          <characteristics>
+            <characteristic name="Description" typeId="rs000000-0000-4000-8000-000000003fd">Boost 1: Swift
+Boost 2: Bloodthirsty, and Massive Jaws and Tail gain Reaping (8+, 2)</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <infoLinks>
+        <infoLink name="Anti-Armor (8+)" id="rs000000-0000-4000-8000-0000000020e9" hidden="false" targetId="be3d5976-9859-580f-a9fc-96f6130c7e30" type="rule" />
+        <infoLink name="Armored (3)" id="rs000000-0000-4000-8000-0000000020ea" hidden="false" targetId="01f3e7da-d623-51f5-a3e2-5930d1013b16" type="rule" />
+        <infoLink name="Bloodthirsty" id="rs000000-0000-4000-8000-0000000020eb" hidden="false" targetId="rs000000-0000-4000-8000-000000000606" type="rule" />
+        <infoLink name="Degrades" id="rs000000-0000-4000-8000-0000000020ec" hidden="false" targetId="rs000000-0000-4000-8000-00000000060f" type="rule" />
+        <infoLink name="Explodes (3&quot;)" id="rs000000-0000-4000-8000-0000000020ed" hidden="false" targetId="9d8b8eb8-29f4-5c35-a0be-1d8e58193259" type="rule" />
+        <infoLink name="Fear (6&quot;)" id="rs000000-0000-4000-8000-0000000020ee" hidden="false" targetId="394b726f-8f8f-5eaf-bdd9-7338fc792e38" type="rule" />
+        <infoLink name="Heavy Impact (3)" id="rs000000-0000-4000-8000-0000000020ef" hidden="false" targetId="45e2a1f0-b525-5e73-a8fa-4bf328abf7ba" type="rule" />
+        <infoLink name="Huge" id="rs000000-0000-4000-8000-0000000020f0" hidden="false" targetId="rs000000-0000-4000-8000-000000000615" type="rule" />
+        <infoLink name="Impact (3)" id="rs000000-0000-4000-8000-0000000020f1" hidden="false" targetId="a897bb80-19b5-5dda-a537-04acf4b0adf2" type="rule" />
+        <infoLink name="Piercing (8+, 4)" id="rs000000-0000-4000-8000-0000000020f2" hidden="false" targetId="384f3c90-9dde-5958-9449-d116267fc667" type="rule" />
+        <infoLink name="Reaping (8+, 2)" id="rs000000-0000-4000-8000-0000000020f3" hidden="false" targetId="076344b9-4758-5ca2-8507-25f73a279ee7" type="rule" />
+        <infoLink name="Swift" id="rs000000-0000-4000-8000-0000000020f4" hidden="false" targetId="rs000000-0000-4000-8000-00000000062f" type="rule" />
+      </infoLinks>
+      <categoryLinks>
+        <categoryLink name="Support" id="rs000000-0000-4000-8000-0000000011ce" hidden="false" primary="true" targetId="rs000000-0000-4000-8000-000000003ef" />
+      </categoryLinks>
+      <costs>
+        <cost name="pts" typeId="rs000000-0000-4000-8000-0000000003e8" value="105" />
+      </costs>
+    </selectionEntry>
+    <selectionEntry name="Aegidon" id="rs000000-0000-4000-8000-0000000011cf" hidden="false" import="true" type="unit">
+      <profiles>
+<profile name="Aegidon" id="rs000000-0000-4000-8000-0000000011d1" hidden="false" typeId="rs000000-0000-4000-8000-0000000003e9" typeName="Unit">
+          <characteristics>
+            <characteristic name="MOV" typeId="rs000000-0000-4000-8000-000000003f0">6</characteristic>
+            <characteristic name="W" typeId="rs000000-0000-4000-8000-000000003f1">12</characteristic>
+            <characteristic name="DEF" typeId="rs000000-0000-4000-8000-000000003f2">5</characteristic>
+            <characteristic name="LD" typeId="rs000000-0000-4000-8000-000000003f3">5</characteristic>
+            <characteristic name="Models" typeId="rs000000-0000-4000-8000-000000003f4">1</characteristic>
+            <characteristic name="Base Size" typeId="rs000000-0000-4000-8000-000000003f5">92x70</characteristic>
+            <characteristic name="Unique" typeId="rs000000-0000-4000-8000-000000003f6">No</characteristic>
+          </characteristics>
+        </profile>
+<profile name="Maw and Claws" id="rs000000-0000-4000-8000-0000000011d2" hidden="false" typeId="rs000000-0000-4000-8000-0000000003ea" typeName="Weapon">
+          <characteristics>
+            <characteristic name="RNG" typeId="rs000000-0000-4000-8000-000000003f7">M</characteristic>
+            <characteristic name="ATT" typeId="rs000000-0000-4000-8000-000000003f8">4</characteristic>
+            <characteristic name="ACC" typeId="rs000000-0000-4000-8000-000000003f9">5</characteristic>
+            <characteristic name="AP" typeId="rs000000-0000-4000-8000-000000003fa">1</characteristic>
+            <characteristic name="DMG" typeId="rs000000-0000-4000-8000-000000003fb">2</characteristic>
+            <characteristic name="Special Rules" typeId="rs000000-0000-4000-8000-000000003fc">Reaping (8+, 3); Piercing (8+, 3)</characteristic>
+          </characteristics>
+        </profile>
+<profile name="Special Rules" id="rs000000-0000-4000-8000-0000000011d3" hidden="false" typeId="rs000000-0000-4000-8000-0000000003eb" typeName="Abilities">
+          <characteristics>
+            <characteristic name="Description" typeId="rs000000-0000-4000-8000-000000003fd">Large
+Armored (2)
+Crushing Impact
+Explodes (3")</characteristic>
+          </characteristics>
+        </profile>
+<profile name="Boosts" id="rs000000-0000-4000-8000-0000000011d4" hidden="false" typeId="rs000000-0000-4000-8000-0000000003eb" typeName="Abilities">
+          <characteristics>
+            <characteristic name="Description" typeId="rs000000-0000-4000-8000-000000003fd">Boost 1: Swift
+Boost 2: Maw and Claws gain Stun, Fear (6")</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <infoLinks>
+        <infoLink name="Armored (2)" id="rs000000-0000-4000-8000-0000000020f5" hidden="false" targetId="15ae9a3b-f4c6-51bb-ac9e-d070fea26015" type="rule" />
+        <infoLink name="Crushing Impact" id="rs000000-0000-4000-8000-0000000020f6" hidden="false" targetId="rs000000-0000-4000-8000-00000000060e" type="rule" />
+        <infoLink name="Explodes (3&quot;)" id="rs000000-0000-4000-8000-0000000020f7" hidden="false" targetId="9d8b8eb8-29f4-5c35-a0be-1d8e58193259" type="rule" />
+        <infoLink name="Fear (6&quot;)" id="rs000000-0000-4000-8000-0000000020f8" hidden="false" targetId="394b726f-8f8f-5eaf-bdd9-7338fc792e38" type="rule" />
+        <infoLink name="Large" id="rs000000-0000-4000-8000-0000000020f9" hidden="false" targetId="rs000000-0000-4000-8000-000000000619" type="rule" />
+        <infoLink name="Piercing (8+, 3)" id="rs000000-0000-4000-8000-0000000020fa" hidden="false" targetId="bba2b453-b611-5417-a26c-f7b975bde9f8" type="rule" />
+        <infoLink name="Reaping (8+, 3)" id="rs000000-0000-4000-8000-0000000020fb" hidden="false" targetId="c3618e03-e278-57c7-aecd-f2fb71223a22" type="rule" />
+        <infoLink name="Stun" id="rs000000-0000-4000-8000-0000000020fc" hidden="false" targetId="rs000000-0000-4000-8000-00000000062e" type="rule" />
+        <infoLink name="Swift" id="rs000000-0000-4000-8000-0000000020fd" hidden="false" targetId="rs000000-0000-4000-8000-00000000062f" type="rule" />
+      </infoLinks>
+      <categoryLinks>
+        <categoryLink name="Support" id="rs000000-0000-4000-8000-0000000011d5" hidden="false" primary="true" targetId="rs000000-0000-4000-8000-000000003ef" />
+      </categoryLinks>
+      <costs>
+        <cost name="pts" typeId="rs000000-0000-4000-8000-0000000003e8" value="95" />
+      </costs>
+    </selectionEntry>
+    <selectionEntry name="Ankarrian Fleshmelter" id="rs000000-0000-4000-8000-0000000011d6" hidden="false" import="true" type="unit">
+      <profiles>
+<profile name="Ankarrian Fleshmelter" id="rs000000-0000-4000-8000-0000000011d8" hidden="false" typeId="rs000000-0000-4000-8000-0000000003e9" typeName="Unit">
+          <characteristics>
+            <characteristic name="MOV" typeId="rs000000-0000-4000-8000-000000003f0">8</characteristic>
+            <characteristic name="W" typeId="rs000000-0000-4000-8000-000000003f1">10</characteristic>
+            <characteristic name="DEF" typeId="rs000000-0000-4000-8000-000000003f2">5</characteristic>
+            <characteristic name="LD" typeId="rs000000-0000-4000-8000-000000003f3">5</characteristic>
+            <characteristic name="Models" typeId="rs000000-0000-4000-8000-000000003f4">1</characteristic>
+            <characteristic name="Base Size" typeId="rs000000-0000-4000-8000-000000003f5">55</characteristic>
+            <characteristic name="Unique" typeId="rs000000-0000-4000-8000-000000003f6">No</characteristic>
+          </characteristics>
+        </profile>
+<profile name="Monstrous Mandibles" id="rs000000-0000-4000-8000-0000000011d9" hidden="false" typeId="rs000000-0000-4000-8000-0000000003ea" typeName="Weapon">
+          <characteristics>
+            <characteristic name="RNG" typeId="rs000000-0000-4000-8000-000000003f7">M</characteristic>
+            <characteristic name="ATT" typeId="rs000000-0000-4000-8000-000000003f8">3</characteristic>
+            <characteristic name="ACC" typeId="rs000000-0000-4000-8000-000000003f9">3</characteristic>
+            <characteristic name="AP" typeId="rs000000-0000-4000-8000-000000003fa">0</characteristic>
+            <characteristic name="DMG" typeId="rs000000-0000-4000-8000-000000003fb">3</characteristic>
+            <characteristic name="Special Rules" typeId="rs000000-0000-4000-8000-000000003fc">Piercing (8+, 3); Reaping (8+, 2)</characteristic>
+          </characteristics>
+        </profile>
+<profile name="Fleshmelter" id="rs000000-0000-4000-8000-0000000011da" hidden="false" typeId="rs000000-0000-4000-8000-0000000003ea" typeName="Weapon">
+          <characteristics>
+            <characteristic name="RNG" typeId="rs000000-0000-4000-8000-000000003f7">8</characteristic>
+            <characteristic name="ATT" typeId="rs000000-0000-4000-8000-000000003f8">3</characteristic>
+            <characteristic name="ACC" typeId="rs000000-0000-4000-8000-000000003f9">3</characteristic>
+            <characteristic name="AP" typeId="rs000000-0000-4000-8000-000000003fa">0</characteristic>
+            <characteristic name="DMG" typeId="rs000000-0000-4000-8000-000000003fb">2</characteristic>
+            <characteristic name="Special Rules" typeId="rs000000-0000-4000-8000-000000003fc">Blast; Stun; Poison (8+); Anti-Armor (8+); Piercing (8+, 3)</characteristic>
+          </characteristics>
+        </profile>
+<profile name="Special Rules" id="rs000000-0000-4000-8000-0000000011db" hidden="false" typeId="rs000000-0000-4000-8000-0000000003eb" typeName="Abilities">
+          <characteristics>
+            <characteristic name="Description" typeId="rs000000-0000-4000-8000-000000003fd">Large
+Impact (3)
+Armored (1)
+Advanced Deployment
+Fly
+Explodes (6")</characteristic>
+          </characteristics>
+        </profile>
+<profile name="Boosts" id="rs000000-0000-4000-8000-0000000011dc" hidden="false" typeId="rs000000-0000-4000-8000-0000000003eb" typeName="Abilities">
+          <characteristics>
+            <characteristic name="Description" typeId="rs000000-0000-4000-8000-000000003fd">Boost 1: Fleshmelter gains Nova (2) and Short
+Boost 2: Redeploy</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <infoLinks>
+        <infoLink name="Advanced Deployment" id="rs000000-0000-4000-8000-0000000020fe" hidden="false" targetId="rs000000-0000-4000-8000-000000000600" type="rule" />
+        <infoLink name="Anti-Armor (8+)" id="rs000000-0000-4000-8000-0000000020ff" hidden="false" targetId="be3d5976-9859-580f-a9fc-96f6130c7e30" type="rule" />
+        <infoLink name="Armored (1)" id="rs000000-0000-4000-8000-000000002100" hidden="false" targetId="6a0c5499-e76b-5485-8ab6-315ce634844f" type="rule" />
+        <infoLink name="Blast" id="rs000000-0000-4000-8000-000000002101" hidden="false" targetId="rs000000-0000-4000-8000-000000000605" type="rule" />
+        <infoLink name="Explodes (6&quot;)" id="rs000000-0000-4000-8000-000000002102" hidden="false" targetId="2f9c26b0-c2b8-52e0-aaee-cb02faaaa36e" type="rule" />
+        <infoLink name="Fly" id="rs000000-0000-4000-8000-000000002103" hidden="false" targetId="rs000000-0000-4000-8000-000000000612" type="rule" />
+        <infoLink name="Impact (3)" id="rs000000-0000-4000-8000-000000002104" hidden="false" targetId="a897bb80-19b5-5dda-a537-04acf4b0adf2" type="rule" />
+        <infoLink name="Large" id="rs000000-0000-4000-8000-000000002105" hidden="false" targetId="rs000000-0000-4000-8000-000000000619" type="rule" />
+        <infoLink name="Nova (2)" id="rs000000-0000-4000-8000-000000002106" hidden="false" targetId="fadf2482-5a84-5123-a35d-53eb83bc7597" type="rule" />
+        <infoLink name="Piercing (8+, 3)" id="rs000000-0000-4000-8000-000000002107" hidden="false" targetId="bba2b453-b611-5417-a26c-f7b975bde9f8" type="rule" />
+        <infoLink name="Poison (8+)" id="rs000000-0000-4000-8000-000000002108" hidden="false" targetId="6d322d42-70b6-55c2-86a1-9cd10e205b68" type="rule" />
+        <infoLink name="Reaping (8+, 2)" id="rs000000-0000-4000-8000-000000002109" hidden="false" targetId="076344b9-4758-5ca2-8507-25f73a279ee7" type="rule" />
+        <infoLink name="Redeploy" id="rs000000-0000-4000-8000-00000000210a" hidden="false" targetId="rs000000-0000-4000-8000-000000000626" type="rule" />
+        <infoLink name="Short" id="rs000000-0000-4000-8000-00000000210b" hidden="false" targetId="rs000000-0000-4000-8000-000000000629" type="rule" />
+        <infoLink name="Stun" id="rs000000-0000-4000-8000-00000000210c" hidden="false" targetId="rs000000-0000-4000-8000-00000000062e" type="rule" />
+      </infoLinks>
+      <categoryLinks>
+        <categoryLink name="Support" id="rs000000-0000-4000-8000-0000000011dd" hidden="false" primary="true" targetId="rs000000-0000-4000-8000-000000003ef" />
+      </categoryLinks>
+      <costs>
+        <cost name="pts" typeId="rs000000-0000-4000-8000-0000000003e8" value="130" />
+      </costs>
+    </selectionEntry>
+  </sharedSelectionEntries>
+</catalogue>
