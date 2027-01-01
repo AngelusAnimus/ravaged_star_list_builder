@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='UTF-8'?>
-<catalogue xmlns="http://www.battlescribe.net/schema/catalogueSchema" name="Veil-Touched" id="rs000000-0000-4000-8000-000000000002" battleScribeVersion="2.03" gameSystemId="rs000000-0000-4000-8000-000000000001" gameSystemRevision="10" revision="18" library="false">
+<catalogue xmlns="http://www.battlescribe.net/schema/catalogueSchema" name="Veil-Touched" id="rs000000-0000-4000-8000-000000000002" battleScribeVersion="2.03" gameSystemId="rs000000-0000-4000-8000-000000000001" gameSystemRevision="10" revision="19" library="false">
   <entryLinks>
     <entryLink name="Lord Davicus the Afflicted" id="rs000000-0000-4000-8000-000000000535" hidden="false" import="true" targetId="rs000000-0000-4000-8000-000000000404" type="selectionEntry" />
     <entryLink name="Lord Davicus the Corrupted" id="rs000000-0000-4000-8000-000000000536" hidden="false" import="true" targetId="rs000000-0000-4000-8000-00000000040b" type="selectionEntry" />
@@ -1398,6 +1398,14 @@ Boost 2: Shock Assault, Pistols gain Stun</characteristic>
             <characteristic name="Base Size" typeId="rs000000-0000-4000-8000-0000000003f5">32</characteristic>
             <characteristic name="Unique" typeId="rs000000-0000-4000-8000-0000000003f6">No</characteristic>
           </characteristics>
+        
+          <modifiers>
+            <modifier type="set" field="rs000000-0000-4000-8000-0000000003f3" value="5+">
+              <conditions>
+                <condition field="selections" scope="self" value="1.0" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="rs000000-0000-4000-8000-000000002598" type="atLeast" />
+              </conditions>
+            </modifier>
+          </modifiers>
         </profile>
         <profile name="Disintegrators" id="rs000000-0000-4000-8000-00000000047e" hidden="false" typeId="rs000000-0000-4000-8000-0000000003ea" typeName="Weapon">
           <characteristics>
@@ -1504,6 +1512,14 @@ Boost 2: Disintegrators gain Sniper</characteristic>
             <characteristic name="Base Size" typeId="rs000000-0000-4000-8000-0000000003f5">32</characteristic>
             <characteristic name="Unique" typeId="rs000000-0000-4000-8000-0000000003f6">No</characteristic>
           </characteristics>
+        
+          <modifiers>
+            <modifier type="set" field="rs000000-0000-4000-8000-0000000003f3" value="5+">
+              <conditions>
+                <condition field="selections" scope="self" value="1.0" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="rs000000-0000-4000-8000-0000000025a3" type="atLeast" />
+              </conditions>
+            </modifier>
+          </modifiers>
         </profile>
         <profile name="Disintegrators" id="rs000000-0000-4000-8000-000000000485" hidden="false" typeId="rs000000-0000-4000-8000-0000000003ea" typeName="Weapon">
           <characteristics>
