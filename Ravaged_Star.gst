@@ -1,6 +1,6 @@
 <?xml version='1.0' encoding='UTF-8'?>
-<gameSystem xmlns="http://www.battlescribe.net/schema/gameSystemSchema" name="Ravaged Star" id="rs000000-0000-4000-8000-000000000001" battleScribeVersion="2.03" revision="3">
-  <readme>Ravaged Star homebrew game system. Revision 3 retains the canonical Universal Special Rules and adds exact-name shared-rule entries for concrete parameterized variants found in faction profiles. Faction catalogues should link each displayed keyword variant to its exact-name shared rule using infoLinks of type="rule". The card-data spelling "Poisoned (X+)" is supported as an alias of the core-rulebook Poison rule. Unit-specific abilities and boosts remain in faction catalogues.</readme>
+<gameSystem xmlns="http://www.battlescribe.net/schema/gameSystemSchema" name="Ravaged Star" id="rs000000-0000-4000-8000-000000000001" battleScribeVersion="2.03" revision="5">
+  <readme>Ravaged Star homebrew game system. Revision 5 retains the canonical Universal Special Rules and includes the concrete Gorkog rule variants required for exact-name New Recruit links. and adds exact-name shared-rule entries for concrete parameterized variants found in faction profiles. Faction catalogues should link each displayed keyword variant to its exact-name shared rule using infoLinks of type="rule". The card-data spelling "Poisoned (X+)" is supported as an alias of the core-rulebook Poison rule. Unit-specific abilities and boosts remain in faction catalogues.</readme>
   <publications>
     <publication name="Ravaged Star community data (Veil-Touched v0.9.2)" id="rs000000-0000-4000-8000-0000000003fe" publisherUrl="https://ravagedstar.com" />
     <publication name="Ravaged Star Core Rulebook" id="rs000000-0000-4000-8000-0000000005f0" publisherUrl="https://ravagedstar.com" />
@@ -557,6 +557,133 @@ Any models that cannot be placed when disembarking are destroyed.
 Once a unit has disembarked, if it has not yet acted this game round, place an activation token in the activation pool matching the disembarked unit's type.
 
 If a model with this rule is destroyed, before removing the Transport, disembark (as an Interact (Free) Action) all units inside. All units that disembark from a destroyed model must immediately take a Leadership test, worsening their Leadership by 2 (this stacks with Fear). On a failure, this unit becomes shaken.</description>
+    </rule>
+      <rule name="Heal (Core, 6)" id="rs000000-0000-4000-8000-000000001100" hidden="false">
+      <description>This unit may perform an Interact (Single) action to heal a friendly unit with the matching Core within 3” by choosing one of the following:
+
+• Restore up to 6 lost wounds to one model from that unit.
+
+• Return up to 6 wounds worth of models to the unit (this cannot bring the unit above its starting size).
+
+For example, if a unit has a Wounds of 2 and you were returning 4 wounds worth of models, you would return 2 models.
+
+If the unit had a Wounds of 3 and you were returning 4 wounds worth of models, you would only return 1 model (the extra wound would be lost).</description>
+    </rule>
+    <rule name="Scout (6&quot;)" id="rs000000-0000-4000-8000-000000001101" hidden="false">
+      <description>After deployment, but before the first game round, this unit can perform a Move (Free) action, counting their Movement stat as 6”.
+
+No models in the unit can end movement within 12” of an enemy unit.
+
+If both players have units with Scout, then roll-off. Starting with the winner of the roll-off, both players take turns making their Scout moves.</description>
+    </rule>
+    <rule name="Heal (Razorspawn, 5)" id="rs000000-0000-4000-8000-000000001102" hidden="false">
+      <description>This unit may perform an Interact (Single) action to heal a friendly unit with the matching Razorspawn within 3” by choosing one of the following:
+
+• Restore up to 5 lost wounds to one model from that unit.
+
+• Return up to 5 wounds worth of models to the unit (this cannot bring the unit above its starting size).
+
+For example, if a unit has a Wounds of 2 and you were returning 4 wounds worth of models, you would return 2 models.
+
+If the unit had a Wounds of 3 and you were returning 4 wounds worth of models, you would only return 1 model (the extra wound would be lost).</description>
+    </rule>
+    <rule name="Heal (Grudge-Mite, 4)" id="rs000000-0000-4000-8000-000000001103" hidden="false">
+      <description>This unit may perform an Interact (Single) action to heal a friendly unit with the matching Grudge-Mite within 3” by choosing one of the following:
+
+• Restore up to 4 lost wounds to one model from that unit.
+
+• Return up to 4 wounds worth of models to the unit (this cannot bring the unit above its starting size).
+
+For example, if a unit has a Wounds of 2 and you were returning 4 wounds worth of models, you would return 2 models.
+
+If the unit had a Wounds of 3 and you were returning 4 wounds worth of models, you would only return 1 model (the extra wound would be lost).</description>
+    </rule>
+    <rule name="Heal (Armored Grudge-Mite, 4)" id="rs000000-0000-4000-8000-000000001104" hidden="false">
+      <description>This unit may perform an Interact (Single) action to heal a friendly unit with the matching Armored Grudge-Mite within 3” by choosing one of the following:
+
+• Restore up to 4 lost wounds to one model from that unit.
+
+• Return up to 4 wounds worth of models to the unit (this cannot bring the unit above its starting size).
+
+For example, if a unit has a Wounds of 2 and you were returning 4 wounds worth of models, you would return 2 models.
+
+If the unit had a Wounds of 3 and you were returning 4 wounds worth of models, you would only return 1 model (the extra wound would be lost).</description>
+    </rule>
+    <rule name="Transport (12)" id="rs000000-0000-4000-8000-000000001105" hidden="false">
+      <description>This unit can transport up to 12 models that do not have the Large or Huge special rules. A unit cannot be split between being transported and not being transported. A unit being transported is said to be embarked.
+
+Embarked units do not count as being on the table, and no activation token is placed in the pool for them.
+
+Friendly units can begin the game embarked in friendly transports.
+
+A friendly unit can embark (as an Interact (Single) action) on a Transport if a unit leader is within 2” of this unit, and there is sufficient Transport capacity.
+
+A Transport can disembark any number of transported units (as an Interact (Single) action) by placing the unit leader within 2” and the rest in coherency.
+
+Any models that cannot be placed when disembarking are destroyed.
+
+Once a unit has disembarked, if it has not yet acted this game round, place an activation token in the activation pool matching the disembarked unit's type.
+
+If a model with this rule is destroyed, before removing the Transport, disembark (as an Interact (Free) Action) all units inside. All units that disembark from a destroyed model must immediately take a Leadership test, worsening their Leadership by 2 (this stacks with Fear). On a failure, this unit becomes shaken.</description>
+    </rule>
+    <rule name="Heal (Fleshseeker, 4)" id="rs000000-0000-4000-8000-000000001106" hidden="false">
+      <description>This unit may perform an Interact (Single) action to heal a friendly unit with the matching Fleshseeker within 3” by choosing one of the following:
+
+• Restore up to 4 lost wounds to one model from that unit.
+
+• Return up to 4 wounds worth of models to the unit (this cannot bring the unit above its starting size).
+
+For example, if a unit has a Wounds of 2 and you were returning 4 wounds worth of models, you would return 2 models.
+
+If the unit had a Wounds of 3 and you were returning 4 wounds worth of models, you would only return 1 model (the extra wound would be lost).</description>
+    </rule>
+    <rule name="Stealth (12&quot;)" id="rs000000-0000-4000-8000-000000001107" hidden="false">
+      <description>This unit cannot be targeted by ranged weapons or attacks more than 12” away.
+
+Enemy units that target this unit within X” worsen the Accuracy of all ranged weapons by 2.</description>
+    </rule>
+    <rule name="Explodes (1&quot;)" id="rs000000-0000-4000-8000-000000001108" hidden="false">
+      <description>When a model from this unit is destroyed, before removing the model roll a number of d10s equal to the Wounds of that model.
+
+For every 9+, all other units within 1” that are visible to the exploding model (and any embarked units if this unit has the Transport special rule) suffer an automatic hit at Damage 1 and AP 1 that has the Ignores Cover special rule.
+
+If the exploding model has the Large special rule, increase the AP to 2.
+
+If the exploding model has the Huge special rule, increase the Damage to 2 and the AP to 2.</description>
+    </rule>
+    <rule name="Target Lock (12&quot;)" id="rs000000-0000-4000-8000-000000001109" hidden="false">
+      <description>(Aura) All friendly units' ranged weapons gain the Ignores Cover special rule when targeting units that are affected by this aura, as long as the unit leader from this unit can see the target units.</description>
+    </rule>
+    <rule name="Parry (2)" id="rs000000-0000-4000-8000-00000000110a" hidden="false">
+      <description>Worsen the Accuracy of melee weapons by 2 that target this unit.</description>
+    </rule>
+    <rule name="Stealth (3&quot;)" id="rs000000-0000-4000-8000-00000000110b" hidden="false">
+      <description>This unit cannot be targeted by ranged weapons or attacks more than 3” away.
+
+Enemy units that target this unit within X” worsen the Accuracy of all ranged weapons by 2.</description>
+    </rule>
+    <rule name="Bulky (4)" id="rs000000-0000-4000-8000-00000000110c" hidden="false">
+      <description>Counts as 4 models for the purposes of transports.</description>
+    </rule>
+    <rule name="Poison (7+)" id="rs000000-0000-4000-8000-00000000110d" hidden="false">
+      <description>All Accuracy tests of 7+ that succeed cause the target to automatically fail Defense tests against those hits unless the target has the Armored special rule.</description>
+    </rule>
+      <rule name="Crushing (8+, 2)" id="b21a6ed7-2f17-4a1d-9c6e-8d0df1d80001" hidden="false">
+      <description>All Accuracy tests of 8+ that succeed increase their Damage stat to 2.
+
+This will often end up with some of the attacks having a different damage stat than some of the other attacks. When this happens, the attacker can choose the order in which the attacks are resolved but must group all the same types of damage together.
+
+Example: After rolling the attacks, the attackers get 3 hits at Damage 2 and 2 hits at Damage 4. The attacker can choose to have the defender roll the Defense test on either the 2 Damage 4 hits first or the 3 Damage 2 hits first.</description>
+    </rule>
+    <rule name="Crushing (8+, 3)" id="b21a6ed7-2f17-4a1d-9c6e-8d0df1d80002" hidden="false">
+      <description>All Accuracy tests of 8+ that succeed increase their Damage stat to 3.
+
+This will often end up with some of the attacks having a different damage stat than some of the other attacks. When this happens, the attacker can choose the order in which the attacks are resolved but must group all the same types of damage together.
+
+Example: After rolling the attacks, the attackers get 3 hits at Damage 2 and 2 hits at Damage 4. The attacker can choose to have the defender roll the Defense test on either the 2 Damage 4 hits first or the 3 Damage 2 hits first.</description>
+    </rule>
+    <rule name="Reaping (7+, 3)" id="b21a6ed7-2f17-4a1d-9c6e-8d0df1d80003" hidden="false">
+      <description>All Accuracy tests of 7+ that succeed cause 3 hits instead of 1. These additional hits are added to the hit pool at the same value as the dice that triggered them (so a 9+ adds an extra “9” to the pool).</description>
     </rule>
   </sharedRules>
 </gameSystem>
