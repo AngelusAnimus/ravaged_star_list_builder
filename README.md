@@ -32,7 +32,7 @@ Yurion Lazgore is included in each faction catalogue as a Unique Commander merce
 
 All four faction catalogues and the cross-faction Yurion Lazgore integration have been imported and tested by the project owner.
 
-Interactive loadout implementation has begun in Immari. The IWD Oppressor's Anti-Infantry Array / Anti-Vehicle Array choice (catalogue revision 7) has passed owner testing in New Recruit, including roster behavior and Pretty Cards. The IWD Diplomat's corrected one-weapon-per-hand selection (revision 10) has passed owner review, replacing the earlier, overly permissive choose-two-of-four model. The PL-16 Scout Mechs' one-of-two weapon-package selection (revision 9) has passed owner testing. The IWD Pacifier's choice-before-each-CC-attack rule is represented descriptively in catalogue revision 11 rather than as a fixed roster selection.
+Interactive loadout implementation has begun in Immari. The IWD Oppressor's Anti-Infantry Array / Anti-Vehicle Array choice (catalogue revision 7) has passed owner testing in New Recruit, including roster behavior and Pretty Cards. The IWD Diplomat's corrected one-weapon-per-hand selection (revision 10) has passed owner review, replacing the earlier, overly permissive choose-two-of-four model. The PL-16 Scout Mechs' one-of-two weapon-package selection (revision 9) has passed owner testing. The IWD Pacifier's choice-before-each-CC-attack rule is represented descriptively in catalogue revision 11 rather than as a fixed roster selection. The project owner confirmed it works in New Recruit. The first Veil-Touched interactive loadout, VTAT Carnage's required one-of-two main weapon selection (revision 12), is now implemented and awaits owner testing.
 
 ## Maintenance conventions
 
