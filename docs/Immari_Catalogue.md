@@ -24,7 +24,7 @@ The shared system includes the concrete Immari rule variants required for exact-
 - Shared rules and conditional Character/Stealth references are linked.
 - Unique units have clickable Unique rules and roster-wide maximum-one constraints.
 - Yurion Lazgore is available as a Commander without a separate Mercenaries force.
-- Weapon and loadout choices are preserved in unit descriptions but are not yet enforced as Builder selections. Examples include PL-16 Scout Mech weapon packages, IWD Diplomat's choose-two-of-four weapons, IWD Oppressor's weapon-array choice, and the Pacifier's conditional melee rules.
+- Weapon and loadout choices are being implemented incrementally as Builder selections. The IWD Oppressor's one-of-two weapon-array choice is now implemented and has passed owner testing in New Recruit. Remaining examples include the PL-16 Scout Mech packages, IWD Diplomat's choose-two-of-four weapons, and the Pacifier's conditional melee rules.
 
 ## Interactive loadout pilot — IWD Oppressor (catalogue revision 7)
 
@@ -35,4 +35,4 @@ The IWD Oppressor now has a required `Weapon Array` selection group with exactly
 
 Each weapon profile is attached to its own selectable upgrade entry. The group has a parent-scoped minimum and maximum of one selection. The static “Choose one” sentence has been removed from the Special Rules profile because the Builder group now represents that choice. Boost text remains descriptive; the conditional Boost 1 effects are not yet modeled as interactive modifiers.
 
-This is the first interactive loadout pilot and still requires an owner-side New Recruit test before the same pattern is applied to other units.
+This pilot passed owner testing in New Recruit: the choice is visible, mutually exclusive, changes the roster's selected weapon profile, and displays correctly in Pretty Cards.
