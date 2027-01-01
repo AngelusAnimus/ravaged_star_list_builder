@@ -27,7 +27,7 @@ Yurion Lazgore is integrated into all four faction catalogues as a Unique Comman
 
 ## Current development status
 
-All four faction catalogues and the cross-faction Yurion Lazgore integration have been imported into New Recruit. The shared force organization, Unique restrictions, core profiles, and common rule links are established.
+Each of the four faction catalogues has been imported into New Recruit during development, and the shared force organization, Unique restrictions, core profiles, and cross-faction Yurion Lazgore integration have been tested. Newly revised catalogues still require import and owner testing before that specific revision is marked complete.
 
 Roster-time selections are implemented where the unit must be configured when building the list:
 - Immari: IWD Oppressor weapon array, IWD Diplomat's one-weapon-per-hand configuration, and PL-16 Scout Mechs weapon package.
@@ -56,6 +56,6 @@ The detailed faction JSON files are the primary structured source for unit names
 3. Increment a faction catalogue's `revision` whenever that `.cat` file changes. Update its faction documentation and the revision table in this README in the same change.
 4. When changing the shared game system, increment its revision and update every faction catalogue's `gameSystemRevision`.
 5. Keep each selectable unit's shared selection entry and top-level entry link together; otherwise the unit may not appear in New Recruit.
-6. Run `python validate_catalogues.py` from the repository root before importing changed catalogues into New Recruit.
+6. Run `python validate_catalogues.py` from the repository root before importing changed catalogues into New Recruit. GitHub Actions also runs the validator when catalogue/system files or the validator itself are changed on `main` or in a pull request.
 7. Static validation does not replace New Recruit import, roster behavior, and Pretty Cards testing. Record those results separately; do not label a change owner-tested until it has actually been tested.
 8. Follow `docs/NEW_RECRUIT_PRESENTATION_GUIDE.md` when adding or revising profiles and descriptions.
