@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='UTF-8'?>
-<catalogue xmlns="http://www.battlescribe.net/schema/catalogueSchema" name="Immari" id="rs000000-0000-4000-8000-000000000004" battleScribeVersion="2.03" gameSystemId="rs000000-0000-4000-8000-000000000001" gameSystemRevision="10" revision="10" library="false">
+<catalogue xmlns="http://www.battlescribe.net/schema/catalogueSchema" name="Immari" id="rs000000-0000-4000-8000-000000000004" battleScribeVersion="2.03" gameSystemId="rs000000-0000-4000-8000-000000000001" gameSystemRevision="10" revision="11" library="false">
   <entryLinks>
     <entryLink name="General Alaghast Tarkonn" id="rs000000-0000-4000-8000-000000001301" hidden="false" import="true" targetId="rs000000-0000-4000-8000-000000001300" type="selectionEntry" />
     <entryLink name="Colonel Beauburron Trax" id="rs000000-0000-4000-8000-000000001316" hidden="false" import="true" targetId="rs000000-0000-4000-8000-000000001315" type="selectionEntry" />
@@ -1360,7 +1360,7 @@ Impact (3)
 Armored (2)
 Explodes (3")
 Shock Assault
-Before attacking in CC choose: Melee weapons gain Reaping (7+, 2) OR Melee weapons gain Crushing (7+, 5) and Piercing (7+, 5)</characteristic>
+Before each Close Combat (CC) attack, choose one mode for that attack: either all Melee weapons gain Reaping (7+, 2), or all Melee weapons gain Crushing (7+, 5) and Piercing (7+, 5).</characteristic>
           </characteristics>
         </profile>
         <profile name="Boosts" id="rs000000-0000-4000-8000-000000001436" hidden="false" typeId="rs000000-0000-4000-8000-0000000003eb" typeName="Abilities">
@@ -1374,13 +1374,10 @@ Boost 2: Swift and Fly</characteristic>
         <infoLink name="Armored (2)" id="rs000000-0000-4000-8000-000000001437" hidden="false" targetId="15ae9a3b-f4c6-51bb-ac9e-d070fea26015" type="rule" />
         <infoLink name="Assault" id="rs000000-0000-4000-8000-000000001438" hidden="false" targetId="rs000000-0000-4000-8000-000000000603" type="rule" />
         <infoLink name="Blast" id="rs000000-0000-4000-8000-000000001439" hidden="false" targetId="rs000000-0000-4000-8000-000000000605" type="rule" />
-        <infoLink name="Crushing (7+, 5)" id="rs000000-0000-4000-8000-00000000143a" hidden="false" targetId="rs000000-0000-4000-8000-000000001a00" type="rule" />
         <infoLink name="Explodes (3&quot;)" id="rs000000-0000-4000-8000-00000000143b" hidden="false" targetId="9d8b8eb8-29f4-5c35-a0be-1d8e58193259" type="rule" />
         <infoLink name="Fly" id="rs000000-0000-4000-8000-00000000143c" hidden="false" targetId="rs000000-0000-4000-8000-000000000612" type="rule" />
         <infoLink name="Impact (3)" id="rs000000-0000-4000-8000-00000000143d" hidden="false" targetId="a897bb80-19b5-5dda-a537-04acf4b0adf2" type="rule" />
         <infoLink name="Large" id="rs000000-0000-4000-8000-00000000143e" hidden="false" targetId="rs000000-0000-4000-8000-000000000619" type="rule" />
-        <infoLink name="Piercing (7+, 5)" id="rs000000-0000-4000-8000-00000000143f" hidden="false" targetId="rs000000-0000-4000-8000-000000001a07" type="rule" />
-        <infoLink name="Reaping (7+, 2)" id="rs000000-0000-4000-8000-000000001440" hidden="false" targetId="dde1b76c-8029-5170-bb8a-2a805b743d9d" type="rule" />
         <infoLink name="Shock Assault" id="rs000000-0000-4000-8000-000000001441" hidden="false" targetId="rs000000-0000-4000-8000-000000000628" type="rule" />
         <infoLink name="Stun" id="rs000000-0000-4000-8000-000000001442" hidden="false" targetId="rs000000-0000-4000-8000-00000000062e" type="rule" />
         <infoLink name="Swift" id="rs000000-0000-4000-8000-000000001443" hidden="false" targetId="rs000000-0000-4000-8000-00000000062f" type="rule" />
