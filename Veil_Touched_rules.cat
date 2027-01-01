@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='UTF-8'?>
-<catalogue xmlns="http://www.battlescribe.net/schema/catalogueSchema" name="Veil-Touched" id="rs000000-0000-4000-8000-000000000002" battleScribeVersion="2.03" gameSystemId="rs000000-0000-4000-8000-000000000001" gameSystemRevision="10" revision="16" library="false">
+<catalogue xmlns="http://www.battlescribe.net/schema/catalogueSchema" name="Veil-Touched" id="rs000000-0000-4000-8000-000000000002" battleScribeVersion="2.03" gameSystemId="rs000000-0000-4000-8000-000000000001" gameSystemRevision="10" revision="17" library="false">
   <entryLinks>
     <entryLink name="Lord Davicus the Afflicted" id="rs000000-0000-4000-8000-000000000535" hidden="false" import="true" targetId="rs000000-0000-4000-8000-000000000404" type="selectionEntry" />
     <entryLink name="Lord Davicus the Corrupted" id="rs000000-0000-4000-8000-000000000536" hidden="false" import="true" targetId="rs000000-0000-4000-8000-00000000040b" type="selectionEntry" />
@@ -1372,15 +1372,15 @@ Boost 2: Shock Assault, Pistols gain Stun</characteristic>
     </selectionEntryGroups>
     
     </selectionEntry>
-    <selectionEntry name="Enforcers (6–7)" id="rs000000-0000-4000-8000-00000000047c" hidden="false" import="true" type="unit">
+    <selectionEntry name="Enforcers (6)" id="rs000000-0000-4000-8000-00000000047c" hidden="false" import="true" type="unit">
       <profiles>
-        <profile name="Enforcers (6–7)" id="rs000000-0000-4000-8000-00000000047d" hidden="false" typeId="rs000000-0000-4000-8000-0000000003e9" typeName="Unit">
+        <profile name="Enforcers (6)" id="rs000000-0000-4000-8000-00000000047d" hidden="false" typeId="rs000000-0000-4000-8000-0000000003e9" typeName="Unit">
           <characteristics>
             <characteristic name="MOV" typeId="rs000000-0000-4000-8000-0000000003f0">6</characteristic>
             <characteristic name="W" typeId="rs000000-0000-4000-8000-0000000003f1">2</characteristic>
             <characteristic name="DEF" typeId="rs000000-0000-4000-8000-0000000003f2">6</characteristic>
             <characteristic name="LD" typeId="rs000000-0000-4000-8000-0000000003f3">6</characteristic>
-            <characteristic name="Models" typeId="rs000000-0000-4000-8000-0000000003f4">6-7</characteristic>
+            <characteristic name="Models" typeId="rs000000-0000-4000-8000-0000000003f4">6</characteristic>
             <characteristic name="Base Size" typeId="rs000000-0000-4000-8000-0000000003f5">32</characteristic>
             <characteristic name="Unique" typeId="rs000000-0000-4000-8000-0000000003f6">No</characteristic>
           </characteristics>
@@ -1395,21 +1395,10 @@ Boost 2: Shock Assault, Pistols gain Stun</characteristic>
             <characteristic name="Special Rules" typeId="rs000000-0000-4000-8000-0000000003fc">Reaping (6+, 2)</characteristic>
           </characteristics>
         </profile>
-        <profile name="Gun Butts" id="rs000000-0000-4000-8000-00000000047f" hidden="false" typeId="rs000000-0000-4000-8000-0000000003ea" typeName="Weapon">
-          <characteristics>
-            <characteristic name="RNG" typeId="rs000000-0000-4000-8000-0000000003f7">M</characteristic>
-            <characteristic name="ATT" typeId="rs000000-0000-4000-8000-0000000003f8">2</characteristic>
-            <characteristic name="ACC" typeId="rs000000-0000-4000-8000-0000000003f9">5</characteristic>
-            <characteristic name="AP" typeId="rs000000-0000-4000-8000-0000000003fa">0</characteristic>
-            <characteristic name="DMG" typeId="rs000000-0000-4000-8000-0000000003fb">1</characteristic>
-            <characteristic name="Special Rules" typeId="rs000000-0000-4000-8000-0000000003fc" />
-          </characteristics>
-        </profile>
+        
         <profile name="Special Rules" id="rs000000-0000-4000-8000-000000000480" hidden="false" typeId="rs000000-0000-4000-8000-0000000003eb" typeName="Abilities">
           <characteristics>
-            <characteristic name="Description" typeId="rs000000-0000-4000-8000-0000000003fd">Bulky (2)
-Option - Harbinger (Banner): Unit gains Leadership 5+ and Fear (6")
-Option - Kingslayer (Champion): Gun Butts gain AP 1 and Reaping (8+, 2)</characteristic>
+            <characteristic name="Description" typeId="rs000000-0000-4000-8000-0000000003fd">Bulky (2)</characteristic>
           </characteristics>
         </profile>
         <profile name="Boosts" id="rs000000-0000-4000-8000-000000000481" hidden="false" typeId="rs000000-0000-4000-8000-0000000003eb" typeName="Abilities">
@@ -1421,12 +1410,10 @@ Boost 2: Disintegrators gain Sniper</characteristic>
       </profiles>
       <infoLinks>
         <infoLink name="Bulky (2)" id="b7626f5b-43d9-5aaf-b77e-37da2e430244" hidden="false" targetId="a52fb7d9-8a34-52b5-9091-47ac3288392d" type="rule" />
-        <infoLink name="Fear (6&quot;)" id="5a07cd0a-7f5b-5351-a580-9faccdeedba2" hidden="false" targetId="394b726f-8f8f-5eaf-bdd9-7338fc792e38" type="rule" />
         <infoLink name="Options" id="667dc84f-78dc-58b0-bf70-e62ab5e275b2" hidden="false" targetId="rs000000-0000-4000-8000-00000000061e" type="rule" />
         <infoLink name="Piercing (6+, 3)" id="7364ab2a-bcef-55c1-b7f5-f64e2679f921" hidden="false" targetId="02a5e852-d907-5b13-a15c-ead576a5ad39" type="rule" />
         <infoLink name="Point Blank (1)" id="f4e4ebf5-3657-52c5-89d5-cfab6c1a8379" hidden="false" targetId="bf31031d-7517-5377-b511-0269834dcea7" type="rule" />
         <infoLink name="Reaping (6+, 2)" id="7273ccc2-18ed-5758-a9b5-62ea205d0912" hidden="false" targetId="1bdcb85a-5bd5-5c75-b9ad-9547674d8ac4" type="rule" />
-        <infoLink name="Reaping (8+, 2)" id="7541a17a-9efb-5c81-99c6-7e51ee494e3b" hidden="false" targetId="076344b9-4758-5ca2-8507-25f73a279ee7" type="rule" />
         <infoLink name="Sniper" id="cb91a633-62d5-5117-9b20-a73dbf26d873" hidden="false" targetId="rs000000-0000-4000-8000-00000000062b" type="rule" />
       </infoLinks>
       <categoryLinks>
@@ -1435,6 +1422,61 @@ Boost 2: Disintegrators gain Sniper</characteristic>
       <costs>
         <cost name="pts" typeId="rs000000-0000-4000-8000-0000000003e8" value="75" />
       </costs>
+    <selectionEntryGroups>
+      <selectionEntryGroup name="Unit Leader" id="rs000000-0000-4000-8000-000000002593" hidden="false" collective="false" import="true">
+        <constraints>
+          <constraint field="selections" scope="parent" value="1.0" percentValue="false" shared="false" includeChildSelections="true" includeChildForces="false" id="rs000000-0000-4000-8000-000000002594" type="min" />
+          <constraint field="selections" scope="parent" value="1.0" percentValue="false" shared="false" includeChildSelections="true" includeChildForces="false" id="rs000000-0000-4000-8000-000000002595" type="max" />
+        </constraints>
+        <selectionEntries>
+            <selectionEntry name="Harbinger (Banner)" id="rs000000-0000-4000-8000-000000002598" hidden="false" collective="false" import="true" type="upgrade">
+              <profiles>
+                <profile name="Gun Butts" id="rs000000-0000-4000-8000-000000002596" hidden="false" typeId="rs000000-0000-4000-8000-0000000003ea" typeName="Weapon">
+                          <characteristics>
+                            <characteristic name="RNG" typeId="rs000000-0000-4000-8000-0000000003f7">M</characteristic>
+                            <characteristic name="ATT" typeId="rs000000-0000-4000-8000-0000000003f8">2</characteristic>
+                            <characteristic name="ACC" typeId="rs000000-0000-4000-8000-0000000003f9">5</characteristic>
+                            <characteristic name="AP" typeId="rs000000-0000-4000-8000-0000000003fa">0</characteristic>
+                            <characteristic name="DMG" typeId="rs000000-0000-4000-8000-0000000003fb">1</characteristic>
+                            <characteristic name="Special Rules" typeId="rs000000-0000-4000-8000-0000000003fc" />
+                          </characteristics>
+                        </profile>
+                <profile name="Leader Option" id="rs000000-0000-4000-8000-000000002599" hidden="false" typeId="rs000000-0000-4000-8000-0000000003eb" typeName="Abilities">
+                  <characteristics>
+                    <characteristic name="Description" typeId="rs000000-0000-4000-8000-0000000003fd">Selected as the unit leader: the unit gains Fear (6&quot;) and uses Leadership 5+.</characteristic>
+                  </characteristics>
+                </profile>
+              </profiles>
+              <infoLinks>
+                <infoLink name="Fear (6&quot;)" id="rs000000-0000-4000-8000-00000000259a" hidden="false" targetId="394b726f-8f8f-5eaf-bdd9-7338fc792e38" type="rule" />
+              </infoLinks>
+            </selectionEntry>
+            <selectionEntry name="Kingslayer (Champion)" id="rs000000-0000-4000-8000-00000000259b" hidden="false" collective="false" import="true" type="upgrade">
+              <profiles>
+                <profile name="Gun Butts" id="rs000000-0000-4000-8000-000000002597" hidden="false" typeId="rs000000-0000-4000-8000-0000000003ea" typeName="Weapon">
+                          <characteristics>
+                            <characteristic name="RNG" typeId="rs000000-0000-4000-8000-0000000003f7">M</characteristic>
+                            <characteristic name="ATT" typeId="rs000000-0000-4000-8000-0000000003f8">2</characteristic>
+                            <characteristic name="ACC" typeId="rs000000-0000-4000-8000-0000000003f9">5</characteristic>
+                            <characteristic name="AP" typeId="rs000000-0000-4000-8000-0000000003fa">1</characteristic>
+                            <characteristic name="DMG" typeId="rs000000-0000-4000-8000-0000000003fb">1</characteristic>
+                            <characteristic name="Special Rules" typeId="rs000000-0000-4000-8000-0000000003fc" >Reaping (8+, 2)</characteristic>
+                          </characteristics>
+                        </profile>
+                <profile name="Leader Option" id="rs000000-0000-4000-8000-00000000259c" hidden="false" typeId="rs000000-0000-4000-8000-0000000003eb" typeName="Abilities">
+                  <characteristics>
+                    <characteristic name="Description" typeId="rs000000-0000-4000-8000-0000000003fd">Selected as the unit leader: Gun Butts gain AP 1 and Reaping (8+, 2).</characteristic>
+                  </characteristics>
+                </profile>
+              </profiles>
+              <infoLinks>
+                <infoLink name="Reaping (8+, 2)" id="rs000000-0000-4000-8000-00000000259d" hidden="false" targetId="076344b9-4758-5ca2-8507-25f73a279ee7" type="rule" />
+              </infoLinks>
+            </selectionEntry>
+        </selectionEntries>
+      </selectionEntryGroup>
+    </selectionEntryGroups>
+    
     </selectionEntry>
     <selectionEntry name="Enforcers (7)" id="rs000000-0000-4000-8000-000000000483" hidden="false" import="true" type="unit">
       <profiles>
@@ -1459,21 +1501,10 @@ Boost 2: Disintegrators gain Sniper</characteristic>
             <characteristic name="Special Rules" typeId="rs000000-0000-4000-8000-0000000003fc">Reaping (6+, 2)</characteristic>
           </characteristics>
         </profile>
-        <profile name="Gun Butts" id="rs000000-0000-4000-8000-000000000486" hidden="false" typeId="rs000000-0000-4000-8000-0000000003ea" typeName="Weapon">
-          <characteristics>
-            <characteristic name="RNG" typeId="rs000000-0000-4000-8000-0000000003f7">M</characteristic>
-            <characteristic name="ATT" typeId="rs000000-0000-4000-8000-0000000003f8">2</characteristic>
-            <characteristic name="ACC" typeId="rs000000-0000-4000-8000-0000000003f9">5</characteristic>
-            <characteristic name="AP" typeId="rs000000-0000-4000-8000-0000000003fa">0</characteristic>
-            <characteristic name="DMG" typeId="rs000000-0000-4000-8000-0000000003fb">1</characteristic>
-            <characteristic name="Special Rules" typeId="rs000000-0000-4000-8000-0000000003fc" />
-          </characteristics>
-        </profile>
+        
         <profile name="Special Rules" id="rs000000-0000-4000-8000-000000000487" hidden="false" typeId="rs000000-0000-4000-8000-0000000003eb" typeName="Abilities">
           <characteristics>
-            <characteristic name="Description" typeId="rs000000-0000-4000-8000-0000000003fd">Bulky (2)
-Option - Harbinger (Banner): Unit gains Leadership 5+ and Fear (6")
-Option - Kingslayer (Champion): Gun Butts gain AP 1 and Reaping (8+, 2)</characteristic>
+            <characteristic name="Description" typeId="rs000000-0000-4000-8000-0000000003fd">Bulky (2)</characteristic>
           </characteristics>
         </profile>
         <profile name="Boosts" id="rs000000-0000-4000-8000-000000000488" hidden="false" typeId="rs000000-0000-4000-8000-0000000003eb" typeName="Abilities">
@@ -1485,12 +1516,10 @@ Boost 2: Disintegrators gain Sniper</characteristic>
       </profiles>
       <infoLinks>
         <infoLink name="Bulky (2)" id="f66392f1-68c4-571f-a04d-e22ba335b61d" hidden="false" targetId="a52fb7d9-8a34-52b5-9091-47ac3288392d" type="rule" />
-        <infoLink name="Fear (6&quot;)" id="fc378038-9271-5d33-897f-eed6fdf4c20e" hidden="false" targetId="394b726f-8f8f-5eaf-bdd9-7338fc792e38" type="rule" />
         <infoLink name="Options" id="cd1c65e6-f19b-5506-8ee5-f7c897424559" hidden="false" targetId="rs000000-0000-4000-8000-00000000061e" type="rule" />
         <infoLink name="Piercing (6+, 3)" id="4dbf78e4-1a1f-5950-bf4e-7020fd4b6f81" hidden="false" targetId="02a5e852-d907-5b13-a15c-ead576a5ad39" type="rule" />
         <infoLink name="Point Blank (1)" id="9cbbbe58-7cd5-5602-bcfd-1a1f38756367" hidden="false" targetId="bf31031d-7517-5377-b511-0269834dcea7" type="rule" />
         <infoLink name="Reaping (6+, 2)" id="9808e849-2c0f-5c5e-bcfc-3b4efb164a79" hidden="false" targetId="1bdcb85a-5bd5-5c75-b9ad-9547674d8ac4" type="rule" />
-        <infoLink name="Reaping (8+, 2)" id="b05e0eda-ad09-58bb-a0bb-d755432fa68c" hidden="false" targetId="076344b9-4758-5ca2-8507-25f73a279ee7" type="rule" />
         <infoLink name="Sniper" id="8f458b24-e717-5881-bda1-7cfaef3f1115" hidden="false" targetId="rs000000-0000-4000-8000-00000000062b" type="rule" />
       </infoLinks>
       <categoryLinks>
@@ -1499,6 +1528,61 @@ Boost 2: Disintegrators gain Sniper</characteristic>
       <costs>
         <cost name="pts" typeId="rs000000-0000-4000-8000-0000000003e8" value="90" />
       </costs>
+    <selectionEntryGroups>
+      <selectionEntryGroup name="Unit Leader" id="rs000000-0000-4000-8000-00000000259e" hidden="false" collective="false" import="true">
+        <constraints>
+          <constraint field="selections" scope="parent" value="1.0" percentValue="false" shared="false" includeChildSelections="true" includeChildForces="false" id="rs000000-0000-4000-8000-00000000259f" type="min" />
+          <constraint field="selections" scope="parent" value="1.0" percentValue="false" shared="false" includeChildSelections="true" includeChildForces="false" id="rs000000-0000-4000-8000-0000000025a0" type="max" />
+        </constraints>
+        <selectionEntries>
+            <selectionEntry name="Harbinger (Banner)" id="rs000000-0000-4000-8000-0000000025a3" hidden="false" collective="false" import="true" type="upgrade">
+              <profiles>
+                <profile name="Gun Butts" id="rs000000-0000-4000-8000-0000000025a1" hidden="false" typeId="rs000000-0000-4000-8000-0000000003ea" typeName="Weapon">
+                          <characteristics>
+                            <characteristic name="RNG" typeId="rs000000-0000-4000-8000-0000000003f7">M</characteristic>
+                            <characteristic name="ATT" typeId="rs000000-0000-4000-8000-0000000003f8">2</characteristic>
+                            <characteristic name="ACC" typeId="rs000000-0000-4000-8000-0000000003f9">5</characteristic>
+                            <characteristic name="AP" typeId="rs000000-0000-4000-8000-0000000003fa">0</characteristic>
+                            <characteristic name="DMG" typeId="rs000000-0000-4000-8000-0000000003fb">1</characteristic>
+                            <characteristic name="Special Rules" typeId="rs000000-0000-4000-8000-0000000003fc" />
+                          </characteristics>
+                        </profile>
+                <profile name="Leader Option" id="rs000000-0000-4000-8000-0000000025a4" hidden="false" typeId="rs000000-0000-4000-8000-0000000003eb" typeName="Abilities">
+                  <characteristics>
+                    <characteristic name="Description" typeId="rs000000-0000-4000-8000-0000000003fd">Selected as the unit leader: the unit gains Fear (6&quot;) and uses Leadership 5+.</characteristic>
+                  </characteristics>
+                </profile>
+              </profiles>
+              <infoLinks>
+                <infoLink name="Fear (6&quot;)" id="rs000000-0000-4000-8000-0000000025a5" hidden="false" targetId="394b726f-8f8f-5eaf-bdd9-7338fc792e38" type="rule" />
+              </infoLinks>
+            </selectionEntry>
+            <selectionEntry name="Kingslayer (Champion)" id="rs000000-0000-4000-8000-0000000025a6" hidden="false" collective="false" import="true" type="upgrade">
+              <profiles>
+                <profile name="Gun Butts" id="rs000000-0000-4000-8000-0000000025a2" hidden="false" typeId="rs000000-0000-4000-8000-0000000003ea" typeName="Weapon">
+                          <characteristics>
+                            <characteristic name="RNG" typeId="rs000000-0000-4000-8000-0000000003f7">M</characteristic>
+                            <characteristic name="ATT" typeId="rs000000-0000-4000-8000-0000000003f8">2</characteristic>
+                            <characteristic name="ACC" typeId="rs000000-0000-4000-8000-0000000003f9">5</characteristic>
+                            <characteristic name="AP" typeId="rs000000-0000-4000-8000-0000000003fa">1</characteristic>
+                            <characteristic name="DMG" typeId="rs000000-0000-4000-8000-0000000003fb">1</characteristic>
+                            <characteristic name="Special Rules" typeId="rs000000-0000-4000-8000-0000000003fc" >Reaping (8+, 2)</characteristic>
+                          </characteristics>
+                        </profile>
+                <profile name="Leader Option" id="rs000000-0000-4000-8000-0000000025a7" hidden="false" typeId="rs000000-0000-4000-8000-0000000003eb" typeName="Abilities">
+                  <characteristics>
+                    <characteristic name="Description" typeId="rs000000-0000-4000-8000-0000000003fd">Selected as the unit leader: Gun Butts gain AP 1 and Reaping (8+, 2).</characteristic>
+                  </characteristics>
+                </profile>
+              </profiles>
+              <infoLinks>
+                <infoLink name="Reaping (8+, 2)" id="rs000000-0000-4000-8000-0000000025a8" hidden="false" targetId="076344b9-4758-5ca2-8507-25f73a279ee7" type="rule" />
+              </infoLinks>
+            </selectionEntry>
+        </selectionEntries>
+      </selectionEntryGroup>
+    </selectionEntryGroups>
+    
     </selectionEntry>
     <selectionEntry name="Dominiran Sentries" id="rs000000-0000-4000-8000-00000000048a" hidden="false" import="true" type="unit">
       <profiles>
