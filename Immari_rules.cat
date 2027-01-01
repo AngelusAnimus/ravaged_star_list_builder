@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='UTF-8'?>
-<catalogue xmlns="http://www.battlescribe.net/schema/catalogueSchema" name="Immari" id="rs000000-0000-4000-8000-000000000004" battleScribeVersion="2.03" gameSystemId="rs000000-0000-4000-8000-000000000001" gameSystemRevision="10" revision="8" library="false">
+<catalogue xmlns="http://www.battlescribe.net/schema/catalogueSchema" name="Immari" id="rs000000-0000-4000-8000-000000000004" battleScribeVersion="2.03" gameSystemId="rs000000-0000-4000-8000-000000000001" gameSystemRevision="10" revision="9" library="false">
   <entryLinks>
     <entryLink name="General Alaghast Tarkonn" id="rs000000-0000-4000-8000-000000001301" hidden="false" import="true" targetId="rs000000-0000-4000-8000-000000001300" type="selectionEntry" />
     <entryLink name="Colonel Beauburron Trax" id="rs000000-0000-4000-8000-000000001316" hidden="false" import="true" targetId="rs000000-0000-4000-8000-000000001315" type="selectionEntry" />
@@ -1203,8 +1203,8 @@ Boost 2: Skirmisher</characteristic>
       </costs>
     </selectionEntry>
     <selectionEntry name="IWD PL-16 Scout Mechs" id="rs000000-0000-4000-8000-000000001418" hidden="false" import="true" type="unit">
-      <profiles>
-        <profile name="IWD PL-16 Scout Mechs" id="rs000000-0000-4000-8000-00000000141a" hidden="false" typeId="rs000000-0000-4000-8000-0000000003e9" typeName="Unit">
+            <profiles>
+<profile name="IWD PL-16 Scout Mechs" id="rs000000-0000-4000-8000-00000000141a" hidden="false" typeId="rs000000-0000-4000-8000-0000000003e9" typeName="Unit">
           <characteristics>
             <characteristic name="MOV" typeId="rs000000-0000-4000-8000-0000000003f0">6</characteristic>
             <characteristic name="W" typeId="rs000000-0000-4000-8000-0000000003f1">5</characteristic>
@@ -1215,7 +1215,48 @@ Boost 2: Skirmisher</characteristic>
             <characteristic name="Unique" typeId="rs000000-0000-4000-8000-0000000003f6">No</characteristic>
           </characteristics>
         </profile>
-        <profile name="Gatling Guns" id="rs000000-0000-4000-8000-00000000141b" hidden="false" typeId="rs000000-0000-4000-8000-0000000003ea" typeName="Weapon">
+<profile name="Special Rules" id="rs000000-0000-4000-8000-00000000141e" hidden="false" typeId="rs000000-0000-4000-8000-0000000003eb" typeName="Abilities">
+          <characteristics>
+            <characteristic name="Description" typeId="rs000000-0000-4000-8000-0000000003fd">Armored (1)
+Scout (8")
+Impact (2)
+Leaderless
+Close Formation
+Bulky (4)
+</characteristic>
+          </characteristics>
+        </profile>
+<profile name="Boosts" id="rs000000-0000-4000-8000-00000000141f" hidden="false" typeId="rs000000-0000-4000-8000-0000000003eb" typeName="Abilities">
+          <characteristics>
+            <characteristic name="Description" typeId="rs000000-0000-4000-8000-0000000003fd">Boost 1: All weapons gain Close Volley
+Boost 2: Multi-fire (2)</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+            <infoLinks>
+        <infoLink name="Armored (1)" id="rs000000-0000-4000-8000-000000001421" hidden="false" targetId="6a0c5499-e76b-5485-8ab6-315ce634844f" type="rule" />
+        <infoLink name="Bulky (4)" id="rs000000-0000-4000-8000-000000001423" hidden="false" targetId="rs000000-0000-4000-8000-00000000110c" type="rule" />
+        <infoLink name="Close Formation" id="rs000000-0000-4000-8000-000000001424" hidden="false" targetId="rs000000-0000-4000-8000-00000000060a" type="rule" />
+        <infoLink name="Impact (2)" id="rs000000-0000-4000-8000-000000001426" hidden="false" targetId="8508ce2d-23fc-576e-97ca-a0eec144c788" type="rule" />
+        <infoLink name="Leaderless" id="rs000000-0000-4000-8000-000000001427" hidden="false" targetId="rs000000-0000-4000-8000-00000000061a" type="rule" />
+        <infoLink name="Scout (8&quot;)" id="rs000000-0000-4000-8000-00000000142d" hidden="false" targetId="rs000000-0000-4000-8000-000000001a0d" type="rule" />
+      </infoLinks>
+      <categoryLinks>
+        <categoryLink name="Elite" id="rs000000-0000-4000-8000-00000000142f" hidden="false" primary="true" targetId="rs000000-0000-4000-8000-0000000003ee" />
+      </categoryLinks>
+      <costs>
+        <cost name="pts" typeId="rs000000-0000-4000-8000-0000000003e8" value="105" />
+      </costs>
+      <selectionEntryGroups>
+        <selectionEntryGroup name="Weapon Package" id="rs000000-0000-4000-8000-000000002550" hidden="false" collective="false" import="true">
+          <constraints>
+            <constraint field="selections" scope="parent" value="1.0" percentValue="false" shared="false" includeChildSelections="true" includeChildForces="false" id="rs000000-0000-4000-8000-000000002551" type="min" />
+            <constraint field="selections" scope="parent" value="1.0" percentValue="false" shared="false" includeChildSelections="true" includeChildForces="false" id="rs000000-0000-4000-8000-000000002552" type="max" />
+          </constraints>
+          <selectionEntries>
+            <selectionEntry name="Gatling Guns + Rocket Pods" id="rs000000-0000-4000-8000-000000002553" hidden="false" collective="false" import="true" type="upgrade">
+              <profiles>
+<profile name="Gatling Guns" id="rs000000-0000-4000-8000-000000002555" hidden="false" typeId="rs000000-0000-4000-8000-0000000003ea" typeName="Weapon">
           <characteristics>
             <characteristic name="RNG" typeId="rs000000-0000-4000-8000-0000000003f7">8</characteristic>
             <characteristic name="ATT" typeId="rs000000-0000-4000-8000-0000000003f8">3</characteristic>
@@ -1225,17 +1266,7 @@ Boost 2: Skirmisher</characteristic>
             <characteristic name="Special Rules" typeId="rs000000-0000-4000-8000-0000000003fc">Point Blank (3); Reaping (8+, 2)</characteristic>
           </characteristics>
         </profile>
-        <profile name="Missile Launchers" id="rs000000-0000-4000-8000-00000000141c" hidden="false" typeId="rs000000-0000-4000-8000-0000000003ea" typeName="Weapon">
-          <characteristics>
-            <characteristic name="RNG" typeId="rs000000-0000-4000-8000-0000000003f7">8</characteristic>
-            <characteristic name="ATT" typeId="rs000000-0000-4000-8000-0000000003f8">2</characteristic>
-            <characteristic name="ACC" typeId="rs000000-0000-4000-8000-0000000003f9">5</characteristic>
-            <characteristic name="AP" typeId="rs000000-0000-4000-8000-0000000003fa">0</characteristic>
-            <characteristic name="DMG" typeId="rs000000-0000-4000-8000-0000000003fb">3</characteristic>
-            <characteristic name="Special Rules" typeId="rs000000-0000-4000-8000-0000000003fc">Anti-Armor (8+); Piercing (8+, 3)</characteristic>
-          </characteristics>
-        </profile>
-        <profile name="Rocket Pods" id="rs000000-0000-4000-8000-00000000141d" hidden="false" typeId="rs000000-0000-4000-8000-0000000003ea" typeName="Weapon">
+<profile name="Rocket Pods" id="rs000000-0000-4000-8000-000000002556" hidden="false" typeId="rs000000-0000-4000-8000-0000000003ea" typeName="Weapon">
           <characteristics>
             <characteristic name="RNG" typeId="rs000000-0000-4000-8000-0000000003f7">8</characteristic>
             <characteristic name="ATT" typeId="rs000000-0000-4000-8000-0000000003f8">1</characteristic>
@@ -1245,47 +1276,49 @@ Boost 2: Skirmisher</characteristic>
             <characteristic name="Special Rules" typeId="rs000000-0000-4000-8000-0000000003fc">Blast; Stun; Close Volley</characteristic>
           </characteristics>
         </profile>
-        <profile name="Special Rules" id="rs000000-0000-4000-8000-00000000141e" hidden="false" typeId="rs000000-0000-4000-8000-0000000003eb" typeName="Abilities">
+              </profiles>
+              <infoLinks>
+              <infoLink name="Blast" id="rs000000-0000-4000-8000-000000002559" hidden="false" targetId="rs000000-0000-4000-8000-000000000605" type="rule" />
+              <infoLink name="Close Volley" id="rs000000-0000-4000-8000-00000000255a" hidden="false" targetId="rs000000-0000-4000-8000-00000000060b" type="rule" />
+              <infoLink name="Point Blank (3)" id="rs000000-0000-4000-8000-00000000255b" hidden="false" targetId="rs000000-0000-4000-8000-000000001a0a" type="rule" />
+              <infoLink name="Reaping (8+, 2)" id="rs000000-0000-4000-8000-00000000255c" hidden="false" targetId="076344b9-4758-5ca2-8507-25f73a279ee7" type="rule" />
+              <infoLink name="Stun" id="rs000000-0000-4000-8000-00000000255d" hidden="false" targetId="rs000000-0000-4000-8000-00000000062e" type="rule" />
+              </infoLinks>
+            </selectionEntry>
+            <selectionEntry name="Missile Launchers + Rocket Pods" id="rs000000-0000-4000-8000-000000002554" hidden="false" collective="false" import="true" type="upgrade">
+              <profiles>
+<profile name="Missile Launchers" id="rs000000-0000-4000-8000-000000002557" hidden="false" typeId="rs000000-0000-4000-8000-0000000003ea" typeName="Weapon">
           <characteristics>
-            <characteristic name="Description" typeId="rs000000-0000-4000-8000-0000000003fd">Armored (1)
-Scout (8")
-Impact (2)
-Leaderless
-Close Formation
-Bulky (4)
-Weapon Options: Gatling Guns and Rocket Pods OR Missile Launchers and Rocket Pods</characteristic>
+            <characteristic name="RNG" typeId="rs000000-0000-4000-8000-0000000003f7">8</characteristic>
+            <characteristic name="ATT" typeId="rs000000-0000-4000-8000-0000000003f8">2</characteristic>
+            <characteristic name="ACC" typeId="rs000000-0000-4000-8000-0000000003f9">5</characteristic>
+            <characteristic name="AP" typeId="rs000000-0000-4000-8000-0000000003fa">0</characteristic>
+            <characteristic name="DMG" typeId="rs000000-0000-4000-8000-0000000003fb">3</characteristic>
+            <characteristic name="Special Rules" typeId="rs000000-0000-4000-8000-0000000003fc">Anti-Armor (8+); Piercing (8+, 3)</characteristic>
           </characteristics>
         </profile>
-        <profile name="Boosts" id="rs000000-0000-4000-8000-00000000141f" hidden="false" typeId="rs000000-0000-4000-8000-0000000003eb" typeName="Abilities">
+<profile name="Rocket Pods" id="rs000000-0000-4000-8000-000000002558" hidden="false" typeId="rs000000-0000-4000-8000-0000000003ea" typeName="Weapon">
           <characteristics>
-            <characteristic name="Description" typeId="rs000000-0000-4000-8000-0000000003fd">Boost 1: All weapons gain Close Volley
-Boost 2: Multi-fire (2)</characteristic>
+            <characteristic name="RNG" typeId="rs000000-0000-4000-8000-0000000003f7">8</characteristic>
+            <characteristic name="ATT" typeId="rs000000-0000-4000-8000-0000000003f8">1</characteristic>
+            <characteristic name="ACC" typeId="rs000000-0000-4000-8000-0000000003f9">5</characteristic>
+            <characteristic name="AP" typeId="rs000000-0000-4000-8000-0000000003fa">0</characteristic>
+            <characteristic name="DMG" typeId="rs000000-0000-4000-8000-0000000003fb">1</characteristic>
+            <characteristic name="Special Rules" typeId="rs000000-0000-4000-8000-0000000003fc">Blast; Stun; Close Volley</characteristic>
           </characteristics>
         </profile>
-      </profiles>
-      <infoLinks>
-        <infoLink name="Anti-Armor (8+)" id="rs000000-0000-4000-8000-000000001420" hidden="false" targetId="be3d5976-9859-580f-a9fc-96f6130c7e30" type="rule" />
-        <infoLink name="Armored (1)" id="rs000000-0000-4000-8000-000000001421" hidden="false" targetId="6a0c5499-e76b-5485-8ab6-315ce634844f" type="rule" />
-        <infoLink name="Blast" id="rs000000-0000-4000-8000-000000001422" hidden="false" targetId="rs000000-0000-4000-8000-000000000605" type="rule" />
-        <infoLink name="Bulky (4)" id="rs000000-0000-4000-8000-000000001423" hidden="false" targetId="rs000000-0000-4000-8000-00000000110c" type="rule" />
-        <infoLink name="Close Formation" id="rs000000-0000-4000-8000-000000001424" hidden="false" targetId="rs000000-0000-4000-8000-00000000060a" type="rule" />
-        <infoLink name="Close Volley" id="rs000000-0000-4000-8000-000000001425" hidden="false" targetId="rs000000-0000-4000-8000-00000000060b" type="rule" />
-        <infoLink name="Impact (2)" id="rs000000-0000-4000-8000-000000001426" hidden="false" targetId="8508ce2d-23fc-576e-97ca-a0eec144c788" type="rule" />
-        <infoLink name="Leaderless" id="rs000000-0000-4000-8000-000000001427" hidden="false" targetId="rs000000-0000-4000-8000-00000000061a" type="rule" />
-        <infoLink name="Multi-fire (2)" id="rs000000-0000-4000-8000-000000001428" hidden="false" targetId="309d542a-c1c0-505b-8674-9e79cd8fab1a" type="rule" />
-        <infoLink name="Options" id="rs000000-0000-4000-8000-000000001429" hidden="false" targetId="rs000000-0000-4000-8000-00000000061e" type="rule" />
-        <infoLink name="Piercing (8+, 3)" id="rs000000-0000-4000-8000-00000000142a" hidden="false" targetId="bba2b453-b611-5417-a26c-f7b975bde9f8" type="rule" />
-        <infoLink name="Point Blank (3)" id="rs000000-0000-4000-8000-00000000142b" hidden="false" targetId="rs000000-0000-4000-8000-000000001a0a" type="rule" />
-        <infoLink name="Reaping (8+, 2)" id="rs000000-0000-4000-8000-00000000142c" hidden="false" targetId="076344b9-4758-5ca2-8507-25f73a279ee7" type="rule" />
-        <infoLink name="Scout (8&quot;)" id="rs000000-0000-4000-8000-00000000142d" hidden="false" targetId="rs000000-0000-4000-8000-000000001a0d" type="rule" />
-        <infoLink name="Stun" id="rs000000-0000-4000-8000-00000000142e" hidden="false" targetId="rs000000-0000-4000-8000-00000000062e" type="rule" />
-      </infoLinks>
-      <categoryLinks>
-        <categoryLink name="Elite" id="rs000000-0000-4000-8000-00000000142f" hidden="false" primary="true" targetId="rs000000-0000-4000-8000-0000000003ee" />
-      </categoryLinks>
-      <costs>
-        <cost name="pts" typeId="rs000000-0000-4000-8000-0000000003e8" value="105" />
-      </costs>
+              </profiles>
+              <infoLinks>
+              <infoLink name="Anti-Armor (8+)" id="rs000000-0000-4000-8000-00000000255e" hidden="false" targetId="be3d5976-9859-580f-a9fc-96f6130c7e30" type="rule" />
+              <infoLink name="Blast" id="rs000000-0000-4000-8000-00000000255f" hidden="false" targetId="rs000000-0000-4000-8000-000000000605" type="rule" />
+              <infoLink name="Close Volley" id="rs000000-0000-4000-8000-000000002560" hidden="false" targetId="rs000000-0000-4000-8000-00000000060b" type="rule" />
+              <infoLink name="Piercing (8+, 3)" id="rs000000-0000-4000-8000-000000002561" hidden="false" targetId="bba2b453-b611-5417-a26c-f7b975bde9f8" type="rule" />
+              <infoLink name="Stun" id="rs000000-0000-4000-8000-000000002562" hidden="false" targetId="rs000000-0000-4000-8000-00000000062e" type="rule" />
+              </infoLinks>
+            </selectionEntry>
+          </selectionEntries>
+        </selectionEntryGroup>
+      </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="IWD Pacifier" id="rs000000-0000-4000-8000-000000001430" hidden="false" import="true" type="unit">
       <profiles>
