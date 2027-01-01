@@ -50,3 +50,15 @@ The Builder workbook calls three Ankarrian entries `Grudge-Belcher`, `Plasma-Ret
 - Added concrete exact-name shared rules and InfoLinks for Crushing (8+, 2), Crushing (8+, 3), and Reaping (7+, 3).
 - Updated the catalogue to GST revision 5. The Veil-Touched catalogue's system revision was also advanced to 5 to remain paired with the canonical shared system.
 - The `Unique` label remains a unit uniqueness flag/characteristic for now. It is not an entry in the core Universal Special Rules glossary; no definition has been invented.
+
+
+## Unique keyword — shared rule and army limit
+
+The shared glossary now defines `Unique` as: "A unit with this keyword can only be included once in your army roster. You cannot include more than one copy of the same Unique unit in an army."
+
+Each unit marked Unique in the currently published Gorkog and Veil-Touched catalogue has both:
+
+- A clickable `Unique` InfoLink to the shared rule.
+- A roster-scoped maximum of one selection in the New Recruit catalogue.
+
+The source-data audit also found four Unique Immari units and Yurion Lazgore in Mercenaries. These will receive the same InfoLink and roster limit when those catalogues are built. No Steel Specters units are marked Unique in the current JSON.
