@@ -270,24 +270,22 @@ def validate(root_dir: Path) -> Report:
                 if constraint.get("field") == "selections"
                 and constraint.get("scope") == "parent"
             ]
+            minimums: list[float] = []
+            maximums: list[float] = []
             for constraint in group_constraints:
                 try:
-                    float(constraint.get("value", ""))
-                except ValueError:
+                    value = float(constraint.get("value"))
+                except (TypeError, ValueError):
                     report.error(
                         f"{source}: selection group '{group_name}' "
-                        f"has a non-numeric selection constraint value"
+                        f"has a missing or non-numeric selection constraint value"
                     )
-            minimums = [
-                float(constraint.get("value")) for constraint in group_constraints
-                if constraint.get("type") == "min"
-                and constraint.get("value", "").replace(".", "", 1).isdigit()
-            ]
-            maximums = [
-                float(constraint.get("value")) for constraint in group_constraints
-                if constraint.get("type") == "max"
-                and constraint.get("value", "").replace(".", "", 1).isdigit()
-            ]
+                    continue
+                if constraint.get("type") == "min":
+                    minimums.append(value)
+                elif constraint.get("type") == "max":
+                    maximums.append(value)
+
             if minimums and maximums and max(minimums) > min(maximums):
                 report.error(
                     f"{source}: selection group '{group_name}' "
