@@ -290,7 +290,7 @@ def validate(root_dir: Path) -> Report:
             ]
             if minimums and maximums and max(minimums) > min(maximums):
                 report.error(
-                    f"{source}: selection group '{group.get('name', \"(unnamed)\")}' "
+                    f"{source}: selection group '{group_name}' "
                     f"has a minimum greater than its maximum"
                 )
 
