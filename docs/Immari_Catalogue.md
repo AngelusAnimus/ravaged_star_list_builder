@@ -2,7 +2,7 @@
 
 ## Canonical New Recruit files
 
-- Catalogue: `Immari_rules.cat` — revision 7.
+- Catalogue: `Immari_rules.cat` — revision 8.
 - Shared game system: `Ravaged_Star.gst` — revision 10.
 - Source data: `data/Immari.json`.
 
@@ -36,3 +36,17 @@ The IWD Oppressor now has a required `Weapon Array` selection group with exactly
 Each weapon profile is attached to its own selectable upgrade entry. The group has a parent-scoped minimum and maximum of one selection. The static “Choose one” sentence has been removed from the Special Rules profile because the Builder group now represents that choice. Boost text remains descriptive; the conditional Boost 1 effects are not yet modeled as interactive modifiers.
 
 This pilot passed owner testing in New Recruit: the choice is visible, mutually exclusive, changes the roster's selected weapon profile, and displays correctly in Pretty Cards.
+
+
+## Interactive loadout — IWD Diplomat (catalogue revision 8)
+
+The IWD Diplomat now has a required `Weapon Selection` group with exactly two of four choices:
+
+- `Diplomatic Immunity`: RNG M, ATT 3, ACC 4, AP 2, DMG 3; Piercing (8+, 4), Crushing (8+, 4).
+- `Hellfire Cannon`: RNG 8, ATT 5, ACC 4, AP 2, DMG 1; Reaping (8+, 2), Point Blank (5).
+- `Armor Piercing Cannon`: RNG 8, ATT 3, ACC 4, AP 0, DMG 3; Anti-Armor (8+), Piercing (8+, 3), Point Blank (1).
+- `Focused Precision Laser`: RNG 8, ATT 1, ACC 4, AP 2, DMG 5; Anti-Armor (8+), Piercing (8+, 5), Sniper.
+
+Each weapon profile and its specific rule links are attached to its own selectable upgrade entry. The group has parent-scoped minimum and maximum constraints of two selections. The static “Choose two weapons” sentence has been removed from the Special Rules profile because the Builder group represents that choice. The Boost profile remains descriptive; Boost 3's Close Volley / Point Blank effects are not yet modeled as interactive modifiers.
+
+This implementation has passed static catalogue validation and awaits owner testing in New Recruit.
