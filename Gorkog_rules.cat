@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='UTF-8'?>
-<catalogue xmlns="http://www.battlescribe.net/schema/catalogueSchema" name="Gorkog" id="rs000000-0000-4000-8000-000000000003" battleScribeVersion="2.03" gameSystemId="rs000000-0000-4000-8000-000000000001" gameSystemRevision="8" revision="5" library="false">
+<catalogue xmlns="http://www.battlescribe.net/schema/catalogueSchema" name="Gorkog" id="rs000000-0000-4000-8000-000000000003" battleScribeVersion="2.03" gameSystemId="rs000000-0000-4000-8000-000000000001" gameSystemRevision="9" revision="6" library="false">
   <entryLinks>
     <entryLink name="Korvaxx, the Bonecrusher" id="rs000000-0000-4000-8000-00000000110f" hidden="false" import="true" targetId="rs000000-0000-4000-8000-00000000110e" type="selectionEntry" />
     <entryLink name="Null, the Hordemaster" id="rs000000-0000-4000-8000-000000001117" hidden="false" import="true" targetId="rs000000-0000-4000-8000-000000001116" type="selectionEntry" />
@@ -100,9 +100,9 @@ Boost 2: Battle Synergy (12"), Ripping Claws gain Reaping (8+, 3)</characteristi
       
         <infoLink name="Unique" id="unique-link-rs000000-0000-4000-8000-00000000110e" hidden="false" targetId="9a2e5f8c-7d31-4be9-a629-1c0b4dfe2631" type="rule" />
       
-        <infoLink name="Stealth" id="b812d996-e255-5ba3-a9b0-0e54ecbe5de0c" hidden="false" targetId="rs000000-0000-4000-8000-00000000062d" type="rule" />
-        <infoLink name="Stealth (6&quot;)" id="b785af2e-9095-510b-a7b9-a933665d931e0" hidden="false" targetId="70e0bb7d-4738-515e-a7ec-25085ae703e33" type="rule" />
-        <infoLink name="Stealth (3&quot;)" id="428f5186-b2ed-5bc5-a529-d7f8ec6da8bdc" hidden="false" targetId="rs000000-0000-4000-8000-00000000110b" type="rule" /></infoLinks>
+        <infoLink name="Stealth" id="b812d996-e255-5ba3-a9b0-0e54ecbe5de0" hidden="false" targetId="rs000000-0000-4000-8000-00000000062d" type="rule" />
+        <infoLink name="Stealth (6&quot;)" id="8aa8204f-ebed-589a-ac84-110574a2f926" hidden="false" targetId="6ca2d4d0-a370-567e-a896-b35b8763cef3" type="rule" />
+        <infoLink name="Stealth (3&quot;)" id="428f5186-b2ed-5bc5-a529-d7f8ec6da8bd" hidden="false" targetId="rs000000-0000-4000-8000-00000000110b" type="rule" /></infoLinks>
       <categoryLinks>
         <categoryLink name="Commander" id="rs000000-0000-4000-8000-000000001115" hidden="false" primary="true" targetId="rs000000-0000-4000-8000-0000000003ec" />
       </categoryLinks>
@@ -171,9 +171,9 @@ Boost 2: Swift, Claws and Talons gain Reaping (7+, 3)</characteristic>
         <infoLink name="Reaping (7+, 3)" id="b21a6ed7-2f17-4a1d-9c6e-8d0df1d81003" hidden="false" targetId="b21a6ed7-2f17-4a1d-9c6e-8d0df1d80003" type="rule" />
         <infoLink name="Unique" id="unique-link-rs000000-0000-4000-8000-000000001116" hidden="false" targetId="9a2e5f8c-7d31-4be9-a629-1c0b4dfe2631" type="rule" />
       
-        <infoLink name="Stealth" id="a8d20dd6-c561-54a7-a7b3-d726e344766e8" hidden="false" targetId="rs000000-0000-4000-8000-00000000062d" type="rule" />
-        <infoLink name="Stealth (6&quot;)" id="ec7c136e-4a36-5cc0-a2f5-bd2d668ba24ec" hidden="false" targetId="70e0bb7d-4738-515e-a7ec-25085ae703e33" type="rule" />
-        <infoLink name="Stealth (3&quot;)" id="43782446-5153-594f-a68f-d592edb8bba40" hidden="false" targetId="rs000000-0000-4000-8000-00000000110b" type="rule" /></infoLinks>
+        <infoLink name="Stealth" id="a8d20dd6-c561-54a7-a7b3-d726e344766e" hidden="false" targetId="rs000000-0000-4000-8000-00000000062d" type="rule" />
+        <infoLink name="Stealth (6&quot;)" id="b6fb488f-718b-55a2-a774-4abf70920256" hidden="false" targetId="6ca2d4d0-a370-567e-a896-b35b8763cef3" type="rule" />
+        <infoLink name="Stealth (3&quot;)" id="43782446-5153-594f-a68f-d592edb8bba4" hidden="false" targetId="rs000000-0000-4000-8000-00000000110b" type="rule" /></infoLinks>
       <categoryLinks>
         <categoryLink name="Commander" id="rs000000-0000-4000-8000-00000000111c" hidden="false" primary="true" targetId="rs000000-0000-4000-8000-0000000003ec" />
       </categoryLinks>
@@ -254,9 +254,9 @@ Boost 2: Grudge Spray gains Nova (2)</characteristic>
         <infoLink name="Short" id="rs000000-0000-4000-8000-000000002022" hidden="false" targetId="rs000000-0000-4000-8000-000000000629" type="rule" />
         <infoLink name="Stun" id="rs000000-0000-4000-8000-000000002023" hidden="false" targetId="rs000000-0000-4000-8000-00000000062e" type="rule" />
       
-        <infoLink name="Stealth" id="ad711348-b7cc-540b-a0d6-5ef4018ef9c76" hidden="false" targetId="rs000000-0000-4000-8000-00000000062d" type="rule" />
-        <infoLink name="Stealth (6&quot;)" id="5141fb4c-c601-589a-a394-75a94e4fb8d8e" hidden="false" targetId="70e0bb7d-4738-515e-a7ec-25085ae703e33" type="rule" />
-        <infoLink name="Stealth (3&quot;)" id="612c4920-19a2-5b1f-ac81-4e2c86f94fd66" hidden="false" targetId="rs000000-0000-4000-8000-00000000110b" type="rule" /></infoLinks>
+        <infoLink name="Stealth" id="ad711348-b7cc-540b-a0d6-5ef4018ef9c7" hidden="false" targetId="rs000000-0000-4000-8000-00000000062d" type="rule" />
+        <infoLink name="Stealth (6&quot;)" id="6f0fbac9-bcc1-532e-a19d-8be916840e02" hidden="false" targetId="6ca2d4d0-a370-567e-a896-b35b8763cef3" type="rule" />
+        <infoLink name="Stealth (3&quot;)" id="612c4920-19a2-5b1f-ac81-4e2c86f94fd6" hidden="false" targetId="rs000000-0000-4000-8000-00000000110b" type="rule" /></infoLinks>
       <categoryLinks>
         <categoryLink name="Commander" id="rs000000-0000-4000-8000-000000001125" hidden="false" primary="true" targetId="rs000000-0000-4000-8000-0000000003ec" />
       </categoryLinks>
@@ -608,9 +608,9 @@ Boost 3: (Once per game) Interact (Single): Create a new unit of 12 Fleshseekers
       
         <infoLink name="Unique" id="unique-link-rs000000-0000-4000-8000-000000001147" hidden="false" targetId="9a2e5f8c-7d31-4be9-a629-1c0b4dfe2631" type="rule" />
       
-        <infoLink name="Stealth" id="d40ef0e4-5d7b-5bca-a28a-5745c3ac39c5e" hidden="false" targetId="rs000000-0000-4000-8000-00000000062d" type="rule" />
-        <infoLink name="Stealth (6&quot;)" id="5f2daba8-800d-565b-ac7b-abab057776f46" hidden="false" targetId="70e0bb7d-4738-515e-a7ec-25085ae703e33" type="rule" />
-        <infoLink name="Stealth (3&quot;)" id="6e279884-ff7d-5611-a77f-ae9ac7270151e" hidden="false" targetId="rs000000-0000-4000-8000-00000000110b" type="rule" /></infoLinks>
+        <infoLink name="Stealth" id="d40ef0e4-5d7b-5bca-a28a-5745c3ac39c5" hidden="false" targetId="rs000000-0000-4000-8000-00000000062d" type="rule" />
+        <infoLink name="Stealth (6&quot;)" id="b294a7f5-0a6b-57bb-a92e-9a8dd047c388" hidden="false" targetId="6ca2d4d0-a370-567e-a896-b35b8763cef3" type="rule" />
+        <infoLink name="Stealth (3&quot;)" id="6e279884-ff7d-5611-a77f-ae9ac7270151" hidden="false" targetId="rs000000-0000-4000-8000-00000000110b" type="rule" /></infoLinks>
       <categoryLinks>
         <categoryLink name="Commander" id="rs000000-0000-4000-8000-00000000114d" hidden="false" primary="true" targetId="rs000000-0000-4000-8000-0000000003ec" />
       </categoryLinks>
