@@ -45,4 +45,15 @@ Each weapon profile and its weapon-specific rule links is attached to its corres
 
 The Boosts profile remains descriptive: it still explains that Cyclonic Gatling Gun gains Nova (2), while Siegebreaker gains Sniper and Precision when the relevant Boost is used. These Boost effects are not treated as always-active weapon rules or as additional roster-time choices.
 
-The implementation passed static XML structure, unique-ID, rule-target, profile-placement, and selection-constraint checks. It awaits owner testing in New Recruit.
+The implementation passed static XML structure, unique-ID, rule-target, profile-placement, and selection-constraint checks. Owner testing confirmed both choices work and display correctly.
+
+## Interactive loadout — Asalian Devourer (catalogue revision 14)
+
+The Asalian Devourer keeps `Maw and Claws` as a permanently equipped common weapon, and has a required `Weapon Configuration` selection group with exactly one of two alternatives:
+
+- `Lash Tendrils`: includes both `Lash Tendrils (Melee)` and `Lash Tendrils (Ranged)`.
+- `Plasma Cannon`: includes `Plasma Cannon`.
+
+The common `Maw and Claws` profile (RNG M, ATT 3, ACC 3, AP 2, DMG 3; Reaping (7+, 2)) remains on the parent unit because it is included in both configurations. The Lash Tendrils option has the shared Anti-Armor (7+) and Piercing (7+, 3) links, plus Short and Assault on its ranged profile. The Plasma Cannon option has Stun, Anti-Armor (7+), Piercing (7+, 3), Ignores Cover, and Blast. The static “Choose one” configuration sentence was removed from the Special Rules profile.
+
+The Boosts profile remains descriptive and unchanged. This update passed static catalogue integrity checks and awaits owner testing in New Recruit.
