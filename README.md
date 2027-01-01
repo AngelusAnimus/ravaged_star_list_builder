@@ -14,7 +14,7 @@ The faction catalogues all reference shared system revision 10:
 |---|---|---:|
 | Gorkog | `Gorkog_rules.cat` | 9 |
 | Veil-Touched | `Veil_Touched_rules.cat` | 11 |
-| Immari | `Immari_rules.cat` | 6 |
+| Immari | `Immari_rules.cat` | 7 |
 | Steel Specters | `Steel_Specters_rules.cat` | 3 |
 
 Yurion Lazgore is included in each faction catalogue as a Unique Commander mercenary. He does not have a separate army force or force-organization category.
@@ -32,7 +32,7 @@ Yurion Lazgore is included in each faction catalogue as a Unique Commander merce
 
 All four faction catalogues and the cross-faction Yurion Lazgore integration have been imported and tested by the project owner.
 
-The main remaining catalogue feature is interactive weapon and loadout selection. At present, source-described choices are preserved in unit descriptions, but are not yet enforced as selectable New Recruit options.
+Interactive loadout implementation has begun with the IWD Oppressor in Immari catalogue revision 7. Its Anti-Infantry Array / Anti-Vehicle Array choice is now represented as a required one-of-two Builder selection group and awaits owner-side New Recruit testing. Other source-described choices are still descriptive text and have not yet been implemented as selectable options.
 
 ## Maintenance conventions
 
