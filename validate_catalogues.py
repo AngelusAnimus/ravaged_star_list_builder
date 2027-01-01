@@ -262,6 +262,7 @@ def validate(root_dir: Path) -> Report:
                     )
 
         for group in selection_groups:
+            group_name = group.get("name", "(unnamed)")
             group_constraints = [
                 constraint
                 for section in children_named(group, "constraints")
@@ -274,7 +275,7 @@ def validate(root_dir: Path) -> Report:
                     float(constraint.get("value", ""))
                 except ValueError:
                     report.error(
-                        f"{source}: selection group '{group.get('name', \"(unnamed)\")}' "
+                        f"{source}: selection group '{group_name}' "
                         f"has a non-numeric selection constraint value"
                     )
             minimums = [
