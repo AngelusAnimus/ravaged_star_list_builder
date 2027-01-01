@@ -13,7 +13,7 @@ The faction catalogues all reference shared system revision 10:
 | Faction | Catalogue file | Catalogue revision |
 |---|---|---:|
 | Gorkog | `Gorkog_rules.cat` | 9 |
-| Veil-Touched | `Veil_Touched_rules.cat` | 14 |
+| Veil-Touched | `Veil_Touched_rules.cat` | 15 |
 | Immari | `Immari_rules.cat` | 10 |
 | Steel Specters | `Steel_Specters_rules.cat` | 3 |
 
