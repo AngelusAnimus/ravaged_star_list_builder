@@ -2,7 +2,7 @@
 
 ## Canonical New Recruit files
 
-- Catalogue: `Immari_rules.cat` — revision 10.
+- Catalogue: `Immari_rules.cat` — revision 11.
 - Shared game system: `Ravaged_Star.gst` — revision 10.
 - Source data: `data/Immari.json`.
 
@@ -33,7 +33,7 @@ The IWD Oppressor now has a required `Weapon Array` selection group with exactly
 - `Anti-Infantry Array`: RNG 8, ATT 4, ACC 5, AP 1, DMG 1; Point Blank (4), Reaping (8+, 2), Close Volley.
 - `Anti-Vehicle Array`: RNG 8, ATT 2, ACC 5, AP 2, DMG 5; Anti-Armor (8+), Piercing (8+, 5), Close Volley.
 
-Each weapon profile is attached to its own selectable upgrade entry. The group has a parent-scoped minimum and maximum of one selection. The static “Choose one” sentence has been removed from the Special Rules profile because the Builder group now represents that choice. Boost text remains descriptive; the conditional Boost 1 effects are not yet modeled as interactive modifiers.
+Each weapon profile is attached to its own selectable upgrade entry. The group has a parent-scoped minimum and maximum of one selection. The static “Choose one” sentence has been removed from the Special Rules profile because the Builder group now represents that choice. Boost text remains descriptive because Boosts are determined during play, not during roster construction. The catalogue does not treat the Boost 1 effect as permanently active.
 
 This pilot passed owner testing in New Recruit: the choice is visible, mutually exclusive, changes the roster's selected weapon profile, and displays correctly in Pretty Cards.
 
@@ -50,7 +50,7 @@ Community clarification established that the Diplomat must take one weapon for e
 - `Diplomatic Immunity` (the fist): RNG M, ATT 3, ACC 4, AP 2, DMG 3; Piercing (8+, 4), Crushing (8+, 4).
 - `Focused Precision Laser`: RNG 8, ATT 1, ACC 4, AP 2, DMG 5; Anti-Armor (8+), Piercing (8+, 5), Sniper.
 
-Each weapon profile and its specific rule links remain attached to its own selectable upgrade entry. The `Right Hand Weapon` group contains the Armor Piercing Cannon and Hellfire Cannon; the `Left Hand Weapon` group contains Diplomatic Immunity and the Focused Precision Laser. Each group has parent-scoped minimum and maximum constraints of one selection, so neither hand can be left empty or assigned both options. The static “Choose two weapons” sentence has been removed from the Special Rules profile because the two Builder groups now represent the legal configuration. The Boost profile remains descriptive; Boost 3's Close Volley / Point Blank effects are not yet modeled as interactive modifiers.
+Each weapon profile and its specific rule links remain attached to its own selectable upgrade entry. The `Right Hand Weapon` group contains the Armor Piercing Cannon and Hellfire Cannon; the `Left Hand Weapon` group contains Diplomatic Immunity and the Focused Precision Laser. Each group has parent-scoped minimum and maximum constraints of one selection, so neither hand can be left empty or assigned both options. The static “Choose two weapons” sentence has been removed from the Special Rules profile because the two Builder groups now represent the legal configuration. The Boost profile remains descriptive because Boosts are selected during play. Boost 3's Close Volley / Point Blank effects are conditional runtime effects, not roster-time choices.
 
 Revision 8's broader choose-two-of-four implementation had passed the initial New Recruit behavior check, but community clarification showed that it did not reflect the faction's actual hand restrictions. Revision 10 corrects that model, and the owner confirmed the corrected hand-selection setup looks good.
 
@@ -76,4 +76,9 @@ The Pacifier's source rule allows a tactical choice **before each Close Combat (
 
 This is not represented as a New Recruit selection group. A roster-time choice would lock the Pacifier into one mode for the entire list, which would not match the rule's per-attack timing. Instead, the Special Rules profile retains the choice in explicit language. The three conditional InfoLinks (Reaping, Crushing, and Piercing) have been removed from the Pacifier's parent unit entry so the conditional effects are not presented as permanently active. The base weapon profiles, other unit rules, and Boost text are unchanged.
 
-The catalogue update passed static XML nesting, unique-ID, and regression checks. It awaits owner import and visual review in New Recruit.
+The catalogue update passed static XML nesting, unique-ID, and regression checks. Owner review confirmed that New Recruit displays the per-attack choice correctly as descriptive gameplay-time text.
+
+
+## Runtime effects and Boosts
+
+Boosts are determined during play through the activation draw bag. Their effects remain in the descriptive Boosts profile and are not modelled as roster selections or always-active weapon modifiers. Choices made before an individual attack, such as the Pacifier's melee mode, likewise remain gameplay-time instructions.
