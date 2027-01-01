@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='UTF-8'?>
-<gameSystem xmlns="http://www.battlescribe.net/schema/gameSystemSchema" name="Ravaged Star" id="rs000000-0000-4000-8000-000000000001" battleScribeVersion="2.03" revision="6">
+<gameSystem xmlns="http://www.battlescribe.net/schema/gameSystemSchema" name="Ravaged Star" id="rs000000-0000-4000-8000-000000000001" battleScribeVersion="2.03" revision="7">
   <readme>Ravaged Star homebrew game system. Revision 5 retains the canonical Universal Special Rules and includes the concrete Gorkog rule variants required for exact-name New Recruit links. and adds exact-name shared-rule entries for concrete parameterized variants found in faction profiles. Faction catalogues should link each displayed keyword variant to its exact-name shared rule using infoLinks of type="rule". The card-data spelling "Poisoned (X+)" is supported as an alias of the core-rulebook Poison rule. Unit-specific abilities and boosts remain in faction catalogues.</readme>
   <publications>
     <publication name="Ravaged Star community data (Veil-Touched v0.9.2)" id="rs000000-0000-4000-8000-0000000003fe" publisherUrl="https://ravagedstar.com" />
@@ -687,6 +687,88 @@ Example: After rolling the attacks, the attackers get 3 hits at Damage 2 and 2 h
     </rule>
       <rule name="Unique" id="9a2e5f8c-7d31-4be9-a629-1c0b4dfe2631" hidden="false">
       <description>A unit with this keyword can only be included once in your army roster. You cannot include more than one copy of the same Unique unit in an army.</description>
+    </rule>
+      <rule name="Crushing (7+, 5)" id="rs000000-0000-4000-8000-000000001a00" hidden="false">
+      <description>All Accuracy tests of 7+ that succeed increase their Damage stat to 5.
+
+This will often end up with some of the attacks having a different damage stat than some of the other attacks. When this happens, the attacker can choose the order in which the attacks are resolved but must group all the same types of damage together.
+
+Example: After rolling the attacks, the attackers get 3 hits at Damage 2 and 2 hits at Damage 4. The attacker can choose to have the defender roll the Defense test on either the 2 Damage 4 hits first or the 3 Damage 2 hits first.</description>
+    </rule>
+    <rule name="Heal (Armored, 2)" id="rs000000-0000-4000-8000-000000001a01" hidden="false">
+      <description>This unit may perform an Interact (Single) action to heal a friendly unit with the matching Armored within 3” by choosing one of the following:
+
+• Restore up to 2 lost wounds to one model from that unit.
+
+• Return up to 2 wounds worth of models to the unit (this cannot bring the unit above its starting size).
+
+For example, if a unit has a Wounds of 2 and you were returning 4 wounds worth of models, you would return 2 models.
+
+If the unit had a Wounds of 3 and you were returning 4 wounds worth of models, you would only return 1 model (the extra wound would be lost).</description>
+    </rule>
+    <rule name="Heal (Armored, 5)" id="rs000000-0000-4000-8000-000000001a02" hidden="false">
+      <description>This unit may perform an Interact (Single) action to heal a friendly unit with the matching Armored within 3” by choosing one of the following:
+
+• Restore up to 5 lost wounds to one model from that unit.
+
+• Return up to 5 wounds worth of models to the unit (this cannot bring the unit above its starting size).
+
+For example, if a unit has a Wounds of 2 and you were returning 4 wounds worth of models, you would return 2 models.
+
+If the unit had a Wounds of 3 and you were returning 4 wounds worth of models, you would only return 1 model (the extra wound would be lost).</description>
+    </rule>
+    <rule name="Heal (IWD Drones, 2)" id="rs000000-0000-4000-8000-000000001a03" hidden="false">
+      <description>This unit may perform an Interact (Single) action to heal a friendly unit with the matching IWD Drones within 3” by choosing one of the following:
+
+• Restore up to 2 lost wounds to one model from that unit.
+
+• Return up to 2 wounds worth of models to the unit (this cannot bring the unit above its starting size).
+
+For example, if a unit has a Wounds of 2 and you were returning 4 wounds worth of models, you would return 2 models.
+
+If the unit had a Wounds of 3 and you were returning 4 wounds worth of models, you would only return 1 model (the extra wound would be lost).</description>
+    </rule>
+    <rule name="Inspiring (24&quot;)" id="rs000000-0000-4000-8000-000000001a04" hidden="false">
+      <description>(Aura) Friendly units within 24” ignore any negative modifiers to their Leadership.</description>
+    </rule>
+    <rule name="Multifire (2)" id="rs000000-0000-4000-8000-000000001a05" hidden="false">
+      <description>When using the Shoot action this unit may choose 2 weapons per model to fire instead of just one. If the weapons have different profiles, resolve each weapon separately.</description>
+    </rule>
+    <rule name="Nova (3)" id="rs000000-0000-4000-8000-000000001a06" hidden="false">
+      <description>When firing this weapon, it can be fired at up to 3 enemy units within range. Resolve each attack separately.
+
+Designer's Note: These attacks are not “split” between targets, but instead are each a new attack against each target, using the full number of attacks, and all modifiers for each attack.</description>
+    </rule>
+    <rule name="Piercing (7+, 5)" id="rs000000-0000-4000-8000-000000001a07" hidden="false">
+      <description>All Accuracy tests of 7+ that succeed increase this weapon's AP to 5 for that hit.</description>
+    </rule>
+    <rule name="Piercing (8+, 1)" id="rs000000-0000-4000-8000-000000001a08" hidden="false">
+      <description>All Accuracy tests of 8+ that succeed increase this weapon's AP to 1 for that hit.</description>
+    </rule>
+    <rule name="Piercing (8+, 5)" id="rs000000-0000-4000-8000-000000001a09" hidden="false">
+      <description>All Accuracy tests of 8+ that succeed increase this weapon's AP to 5 for that hit.</description>
+    </rule>
+    <rule name="Point Blank (3)" id="rs000000-0000-4000-8000-000000001a0a" hidden="false">
+      <description>When firing this weapon within its Short Range, increase its Attacks stat by 3.</description>
+    </rule>
+    <rule name="Point Blank (4)" id="rs000000-0000-4000-8000-000000001a0b" hidden="false">
+      <description>When firing this weapon within its Short Range, increase its Attacks stat by 4.</description>
+    </rule>
+    <rule name="Rallying (24&quot;)" id="rs000000-0000-4000-8000-000000001a0c" hidden="false">
+      <description>(Aura) This unit may perform an Interact (Single) action to allow all other affected friendly units that are shaken to immediately take a Leadership test, removing their shaken status if they succeed.</description>
+    </rule>
+    <rule name="Scout (8&quot;)" id="rs000000-0000-4000-8000-000000001a0d" hidden="false">
+      <description>After deployment, but before the first game round, this unit can perform a Move (Free) action, counting their Movement stat as 8”.
+
+No models in the unit can end movement within 12” of an enemy unit.
+
+If both players have units with Scout, then roll-off. Starting with the winner of the roll-off, both players take turns making their Scout moves.</description>
+    </rule>
+    <rule name="Target Coordination (36&quot;)" id="rs000000-0000-4000-8000-000000001a0e" hidden="false">
+      <description>(Aura) Friendly units within 36” improve the Accuracy of their ranged weapons by 1.</description>
+    </rule>
+    <rule name="Target Lock (36&quot;)" id="rs000000-0000-4000-8000-000000001a0f" hidden="false">
+      <description>(Aura) All friendly units' ranged weapons gain the Ignores Cover special rule when targeting units that are affected by this aura, as long as the unit leader from this unit can see the target units.</description>
     </rule>
   </sharedRules>
 </gameSystem>
