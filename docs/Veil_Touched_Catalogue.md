@@ -2,7 +2,7 @@
 
 ## Canonical New Recruit files
 
-- Catalogue: `Veil_Touched_rules.cat` — revision 16.
+- Catalogue: `Veil_Touched_rules.cat` — revision 17.
 - Shared game system: `Ravaged_Star.gst` — revision 10.
 - Source data: `data/Veil_Touched.json`.
 
@@ -79,7 +79,22 @@ The duplicate-size Valkyrs and Enforcers entries now have distinct names in thei
 |---|---|---:|---:|
 | Valkyrs, 6 models | `Valkyrs (6)` | 6 | 75 |
 | Valkyrs, 7 models | `Valkyrs (7)` | 7 | 90 |
-| Enforcers, lower-cost entry | `Enforcers (6–7)` | 6–7 | 75 |
+| Enforcers, lower-cost entry | `Enforcers (6)` | 6 | 75 |
 | Enforcers, 7-model entry | `Enforcers (7)` | 7 | 90 |
 
-The lower-cost Enforcers entry is labelled `(6–7)`, not `(6)`, because the source data and catalogue Unit profile both specify a model range of 6–7. This label keeps the displayed distinction aligned with the recorded model count rather than implying a fixed six-model unit.
+At the project owner's direction, the lower-cost Enforcers entry is now fixed at 6 models in both the detailed JSON source data and catalogue Unit profile. It remains 75 points; the 7-model entry remains 90 points.
+
+## Unit leader options — Enforcers (catalogue revision 17)
+
+Both `Enforcers (6)` and `Enforcers (7)` now have a required `Unit Leader` selection group with exactly one choice:
+
+- `Harbinger (Banner)`: the unit gains Fear (6") and uses Leadership 5+. The selected option contains the AP 0 `Gun Butts` profile.
+- `Kingslayer (Champion)`: `Gun Butts` gain AP 1 and Reaping (8+, 2). The selected option contains the AP 1 `Gun Butts` weapon profile with Reaping (8+, 2).
+
+The parent unit retains the shared `Options` rule, but no longer shows Fear (6") or Reaping (8+, 2) as permanently active. Gun Butts are nested under the selected leader option so the weapon profile reflects the Champion's AP and special rule change. The shared Disintegrators profile is unchanged.
+
+As with Valkyrs, the Enforcers Unit profile retains LD 6 because the catalogue selection mechanism cannot dynamically change that parent characteristic. The Harbinger option's selected Leader Option profile records the effective Leadership 5+.
+
+The lower-cost Enforcers source entry has been corrected from a 6–7 model range to exactly 6 models, following the project owner's explicit unit-size decision. The separate 7-model entry remains unchanged at 90 points.
+
+Revision 17 passed static XML structure, unique-ID, rule-target, profile-placement, and selection-constraint validation. It awaits owner testing in New Recruit.
