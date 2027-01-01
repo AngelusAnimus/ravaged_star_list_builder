@@ -2,7 +2,7 @@
 
 ## Canonical New Recruit files
 
-- Catalogue: `Immari_rules.cat` — revision 6.
+- Catalogue: `Immari_rules.cat` — revision 7.
 - Shared game system: `Ravaged_Star.gst` — revision 10.
 - Source data: `data/Immari.json`.
 
@@ -25,3 +25,14 @@ The shared system includes the concrete Immari rule variants required for exact-
 - Unique units have clickable Unique rules and roster-wide maximum-one constraints.
 - Yurion Lazgore is available as a Commander without a separate Mercenaries force.
 - Weapon and loadout choices are preserved in unit descriptions but are not yet enforced as Builder selections. Examples include PL-16 Scout Mech weapon packages, IWD Diplomat's choose-two-of-four weapons, IWD Oppressor's weapon-array choice, and the Pacifier's conditional melee rules.
+
+## Interactive loadout pilot — IWD Oppressor (catalogue revision 7)
+
+The IWD Oppressor now has a required `Weapon Array` selection group with exactly one choice:
+
+- `Anti-Infantry Array`: RNG 8, ATT 4, ACC 5, AP 1, DMG 1; Point Blank (4), Reaping (8+, 2), Close Volley.
+- `Anti-Vehicle Array`: RNG 8, ATT 2, ACC 5, AP 2, DMG 5; Anti-Armor (8+), Piercing (8+, 5), Close Volley.
+
+Each weapon profile is attached to its own selectable upgrade entry. The group has a parent-scoped minimum and maximum of one selection. The static “Choose one” sentence has been removed from the Special Rules profile because the Builder group now represents that choice. Boost text remains descriptive; the conditional Boost 1 effects are not yet modeled as interactive modifiers.
+
+This is the first interactive loadout pilot and still requires an owner-side New Recruit test before the same pattern is applied to other units.
