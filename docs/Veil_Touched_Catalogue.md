@@ -2,7 +2,7 @@
 
 ## Canonical New Recruit files
 
-- Catalogue: `Veil_Touched_rules.cat` — revision 17.
+- Catalogue: `Veil_Touched_rules.cat` — revision 18.
 - Shared game system: `Ravaged_Star.gst` — revision 10.
 - Source data: `data/Veil_Touched.json`.
 
@@ -67,7 +67,7 @@ Both Valkyrs unit-size entries now have distinct Builder-facing names: `Valkyrs 
 
 The conditional Fear (6") and Swift rule links have been moved from the parent unit to their respective selectable leader options. The shared `Options` rule remains on the parent. The static “Option - ...” lines were removed from the Special Rules profile.
 
-New Recruit's catalogue selection structure cannot dynamically modify the parent unit's LD characteristic based on the selected option. The Valkyrs Unit profile therefore retains its source/base LD value of 6; the Harbinger option's selected `Leader Option` profile explicitly records that Leadership becomes 5+. The selected option should be checked on the roster and Pretty Cards so this limitation remains clear to players.
+The Valkyrs Unit profile now has a conditional profile modifier on its LD characteristic: when the `Harbinger (Banner)` selection is present, LD is set to 5+. When `Champion` is selected, the modifier is inactive and the base LD 6 remains. The Harbinger option description also states that its Leadership characteristic becomes 5+, while the actual Unit profile stat is now modified by the selection.
 
 The implementation passed static XML structure, unique-ID, rule-target, and selection-constraint checks. It awaits owner testing in New Recruit.
 
@@ -98,3 +98,9 @@ As with Valkyrs, the Enforcers Unit profile retains LD 6 because the catalogue s
 The lower-cost Enforcers source entry has been corrected from a 6–7 model range to exactly 6 models, following the project owner's explicit unit-size decision. The separate 7-model entry remains unchanged at 90 points.
 
 Revision 17 passed static XML structure, unique-ID, rule-target, profile-placement, and selection-constraint validation. It awaits owner testing in New Recruit.
+
+## Conditional Valkyrs Leadership modifier (catalogue revision 18)
+
+Both `Valkyrs (6)` and `Valkyrs (7)` now use a profile-level modifier on the Unit profile's LD characteristic. The modifier checks whether that entry's `Harbinger (Banner)` child selection is present; if so, LD is set to `5+`. With `Champion` selected, the modifier is inactive and the base LD `6` remains.
+
+This moves the Leadership difference from description-only text into the actual Unit profile characteristic. The Harbinger option still carries Fear (6") as its conditional rule link. No shared GST changes are required.
