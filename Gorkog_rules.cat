@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='UTF-8'?>
-<catalogue xmlns="http://www.battlescribe.net/schema/catalogueSchema" name="Gorkog" id="rs000000-0000-4000-8000-000000000003" battleScribeVersion="2.03" gameSystemId="rs000000-0000-4000-8000-000000000001" gameSystemRevision="10" revision="8" library="false">
+<catalogue xmlns="http://www.battlescribe.net/schema/catalogueSchema" name="Gorkog" id="rs000000-0000-4000-8000-000000000003" battleScribeVersion="2.03" gameSystemId="rs000000-0000-4000-8000-000000000001" gameSystemRevision="10" revision="9" library="false">
   <entryLinks>
     <entryLink name="Korvaxx, the Bonecrusher" id="rs000000-0000-4000-8000-00000000110f" hidden="false" import="true" targetId="rs000000-0000-4000-8000-00000000110e" type="selectionEntry" />
     <entryLink name="Null, the Hordemaster" id="rs000000-0000-4000-8000-000000001117" hidden="false" import="true" targetId="rs000000-0000-4000-8000-000000001116" type="selectionEntry" />
@@ -28,6 +28,7 @@
     <entryLink name="Macidon" id="rs000000-0000-4000-8000-0000000011c9" hidden="false" import="true" targetId="rs000000-0000-4000-8000-0000000011c8" type="selectionEntry" />
     <entryLink name="Aegidon" id="rs000000-0000-4000-8000-0000000011d0" hidden="false" import="true" targetId="rs000000-0000-4000-8000-0000000011cf" type="selectionEntry" />
     <entryLink name="Ankarrian Fleshmelter" id="rs000000-0000-4000-8000-0000000011d7" hidden="false" import="true" targetId="rs000000-0000-4000-8000-0000000011d6" type="selectionEntry" />
+      <entryLink name="Yurion Lazgore" id="rs000000-0000-4000-8000-000000002320" hidden="false" import="true" targetId="rs000000-0000-4000-8000-000000002300" type="selectionEntry" />
   </entryLinks>
   <sharedSelectionEntries>
     <selectionEntry name="Korvaxx, the Bonecrusher" id="rs000000-0000-4000-8000-00000000110e" hidden="false" import="true" type="unit">
