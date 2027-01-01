@@ -925,7 +925,8 @@
     "special_rules": {
       "sr1": "Shield Generator: (Aura) Improve Defense of all friendly units by 1 against ranged attacks within 12\"",
       "sr2": "Shield Generator: (Aura) Worsen ACC of all enemy units by 1 when targeting friendly units with ranged attacks within 12\"",
-      "sr3": "Telrathi Engineer: Heal (MAR Turrets, 2)"
+      "sr3": "Telrathi Engineer: Heal (MAR Turrets, 2)",
+      "composition": "Fixed unit composition (5 models): 1 Telrathi Engineer, 2 Small Turrets, 1 Shield Generator, and 1 Large Turret"
     },
     "boosts": {
       "boost1": "Once per activation, the Telrathi Engineer can do the Interact action as a Free action when using the Heal ability",
