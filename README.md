@@ -1,46 +1,61 @@
 # Ravaged Star — New Recruit Project
 
-This repository contains the shared Ravaged Star game system and faction catalogues for use in New Recruit, along with the original browser-based army-builder source data and assets.
+This repository contains the shared Ravaged Star game system and four faction catalogues for New Recruit, alongside the original browser-builder source data and assets.
 
 ## Canonical New Recruit files
 
-There is one active shared game system in `main`:
-
-- `Ravaged_Star.gst` — game system revision 10.
-
-The faction catalogues all reference shared system revision 10:
+The active shared game system on `main` is `Ravaged_Star.gst`, revision 10. All faction catalogues reference that same system revision.
 
 | Faction | Catalogue file | Catalogue revision |
 |---|---|---:|
 | Gorkog | `Gorkog_rules.cat` | 9 |
 | Veil-Touched | `Veil_Touched_rules.cat` | 19 |
-| Immari | `Immari_rules.cat` | 10 |
-| Steel Specters | `Steel_Specters_rules.cat` | 3 |
+| Immari | `Immari_rules.cat` | 11 |
+| Steel Specters | `Steel_Specters_rules.cat` | 4 |
 
-Yurion Lazgore is included in each faction catalogue as a Unique Commander mercenary. He does not have a separate army force or force-organization category.
+Yurion Lazgore is integrated into all four faction catalogues as a Unique Commander mercenary. He is not a separate force or force-organization category.
 
 ## Repository layout
 
 - `Ravaged_Star.gst`: shared profiles, characteristics, force-organization categories, and rules.
-- `*_rules.cat`: faction units, weapon profiles, rules links, and selection constraints.
-- `data/*.json`: detailed faction source data used to build and reconcile the catalogues.
-- `docs/`: current faction catalogue notes, source reconciliation, and known limitations.
-- `index.html` and `images/`: original browser-builder application and its assets.
+- `*_rules.cat`: faction units, weapon profiles, rule links, roster selections, and constraints.
+- `data/*.json`: detailed faction source data used for catalogue generation and reconciliation.
+- `docs/`: faction notes, development conventions, source reconciliation, and presentation guidance.
+- `validate_catalogues.py`: standard-library validation of XML structure, IDs, references, profile fields, Unique constraints, and system revisions.
+- `index.html` and `images/`: original browser-builder application and assets.
 - `link_ravaged_star_rules.py`, `update_data.py`: project helper scripts.
 
 ## Current development status
 
-All four faction catalogues and the cross-faction Yurion Lazgore integration have been imported and tested by the project owner.
+All four faction catalogues and the cross-faction Yurion Lazgore integration have been imported into New Recruit. The shared force organization, Unique restrictions, core profiles, and common rule links are established.
 
-Interactive loadout implementation has begun in Immari. The IWD Oppressor's Anti-Infantry Array / Anti-Vehicle Array choice (catalogue revision 7) has passed owner testing in New Recruit, including roster behavior and Pretty Cards. The IWD Diplomat's corrected one-weapon-per-hand selection (revision 10) has passed owner review, replacing the earlier, overly permissive choose-two-of-four model. The PL-16 Scout Mechs' one-of-two weapon-package selection (revision 9) has passed owner testing. The IWD Pacifier's choice-before-each-CC-attack rule is represented descriptively in catalogue revision 11 rather than as a fixed roster selection. The project owner confirmed it works in New Recruit. The first Veil-Touched interactive loadout, VTAT Carnage's required one-of-two main weapon selection (revision 12), has passed owner testing in New Recruit, including Builder selection and Pretty Cards. Oathborne's independent melee and ranged weapon selections (revision 13) have passed owner testing in New Recruit. The Asalian Devourer's one-of-two weapon configuration (revision 14) has passed owner testing in New Recruit. Valkyrs' mutually exclusive Unit Leader selection (revision 15) is implemented for both sizes; revision 18 adds a conditional Unit-profile modifier so Leadership becomes 5+ when Harbinger is selected, while Champion retains LD 6. Revision 16 labels the duplicate-size entries as Valkyrs (6), Valkyrs (7), Enforcers (6), and Enforcers (7). Revision 17 fixes Enforcers' lower-cost entry at 6 models in the source data and implements the required mutually exclusive Harbinger (Banner) / Kingslayer (Champion) Unit Leader selection on both Enforcers sizes. Revision 19 adds conditional Unit-profile modifiers to both Enforcers sizes: Harbinger sets Leadership to 5+, while Kingslayer leaves the base Leadership 6 unchanged.
+Roster-time selections are implemented where the unit must be configured when building the list:
+- Immari: IWD Oppressor weapon array, IWD Diplomat's one-weapon-per-hand configuration, and PL-16 Scout Mechs weapon package.
+- Veil-Touched: VTAT Carnage main weapon, Oathborne melee and ranged weapons, Asalian Devourer weapon configuration, and Valkyrs / Enforcers unit leader choices.
+- IWD Pacifier's choice before each Close Combat attack remains a gameplay-time instruction, not a roster selection.
 
-## Maintenance conventions
+The Gorkog and Steel Specters weapon-selection audit found no additional confirmed roster-time weapon choices requiring interactive Builder groups. Spectral Soldiers choose ammunition when activated. MAR Turrets have a fixed five-model composition (1 Telrathi Engineer, 2 Small Turrets, 1 Shield Generator, and 1 Large Turret), now stated in the Steel Specters catalogue.
+
+## Roster-time choices versus runtime effects
+
+The army builder represents the configuration a player must settle when constructing a roster. It does not simulate the tabletop game.
+
+- Use New Recruit selection groups for mandatory or optional choices that are fixed when the roster is built, such as alternative weapons or unit leaders.
+- Keep effects selected during play in the appropriate descriptive profile. This includes Boosts drawn from the activation draw bag, weapon modes or ammunition selected when a unit activates, and choices made before an individual attack.
+- Do not model a runtime Boost as a permanent weapon rule, roster selection, or always-active modifier.
+- Link a shared rule where it accurately describes an always-active effect or a genuinely selected roster option. For conditional/runtime effects, the description must make the timing and condition clear.
+
+## Source-of-truth convention
+
+The detailed faction JSON files are the primary structured source for unit names, stats, points, weapons, special rules, Boost text, and Unique flags. The original Builder workbook is a secondary cross-check for roster coverage and legacy naming/points; known disagreements are recorded in the faction documentation. Do not silently replace the established JSON source values with workbook values.
+
+## Maintenance and validation
 
 1. Keep only one active `.gst` file in the root of `main`: `Ravaged_Star.gst`.
-2. Keep historical system snapshots in Git history or backup branches, not as additional root-level system files.
-3. When changing the shared game system, increment its revision and update every faction catalogue's `gameSystemRevision`.
-4. Keep each selectable unit's catalogue entry and its top-level entry link together; a unit definition without its catalogue entry link will not appear in New Recruit.
-5. Create a backup branch before significant catalogue changes. The active working branch remains `main`.
-
-
-The Gorkog and Steel Specters weapon-selection audit found no confirmed roster-time weapon loadout choices requiring interactive Builder groups. Spectral Soldiers choose ammunition when activated, and MAR Turrets have a fixed five-model composition. The Steel Specters MAR Turrets description now explicitly lists 1 Telrathi Engineer, 2 Small Turrets, 1 Shield Generator, and 1 Large Turret. A broader conditional-rules and Boost audit is the next development phase.
+2. Create a backup branch before significant catalogue or system changes. The active working branch remains `main`.
+3. Increment a faction catalogue's `revision` whenever that `.cat` file changes. Update its faction documentation and the revision table in this README in the same change.
+4. When changing the shared game system, increment its revision and update every faction catalogue's `gameSystemRevision`.
+5. Keep each selectable unit's shared selection entry and top-level entry link together; otherwise the unit may not appear in New Recruit.
+6. Run `python validate_catalogues.py` from the repository root before importing changed catalogues into New Recruit.
+7. Static validation does not replace New Recruit import, roster behavior, and Pretty Cards testing. Record those results separately; do not label a change owner-tested until it has actually been tested.
+8. Follow `docs/NEW_RECRUIT_PRESENTATION_GUIDE.md` when adding or revising profiles and descriptions.
