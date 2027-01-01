@@ -225,6 +225,42 @@ def validate(root_dir: Path) -> Report:
                         f"is missing characteristics: {', '.join(missing)}"
                     )
 
+            entry_profiles = [
+                profile
+                for section in children_named(entry, "profiles")
+                for profile in children_named(section, "profile")
+            ]
+            boosts_profiles = [
+                profile for profile in entry_profiles
+                if profile.get("name") == "Boosts"
+            ]
+            special_rule_profiles = [
+                profile for profile in entry_profiles
+                if profile.get("name") == "Special Rules"
+            ]
+            if len(boosts_profiles) != 1:
+                report.error(
+                    f"{source}: unit '{entry_name}' must have exactly one Boosts profile"
+                )
+            if len(special_rule_profiles) > 1:
+                report.error(
+                    f"{source}: unit '{entry_name}' has duplicate Special Rules profiles"
+                )
+            for ability_profile in [
+                profile for profile in entry_profiles
+                if profile.get("typeName") == "Abilities"
+            ]:
+                descriptions = [
+                    characteristic
+                    for characteristic in descendants_named(ability_profile, "characteristic")
+                    if characteristic.get("name") == "Description"
+                ]
+                if len(descriptions) != 1 or not element_text(descriptions[0]):
+                    report.error(
+                        f"{source}: Abilities profile '{ability_profile.get('name', entry_name)}' "
+                        f"must have one non-empty Description characteristic"
+                    )
+
             if not children_named(entry, "categoryLinks"):
                 report.error(
                     f"{source}: unit '{entry_name}' has no categoryLinks section"
