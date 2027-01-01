@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='UTF-8'?>
-<gameSystem xmlns="http://www.battlescribe.net/schema/gameSystemSchema" name="Ravaged Star" id="rs000000-0000-4000-8000-000000000001" battleScribeVersion="2.03" revision="7">
+<gameSystem xmlns="http://www.battlescribe.net/schema/gameSystemSchema" name="Ravaged Star" id="rs000000-0000-4000-8000-000000000001" battleScribeVersion="2.03" revision="8">
   <readme>Ravaged Star homebrew game system. Revision 5 retains the canonical Universal Special Rules and includes the concrete Gorkog rule variants required for exact-name New Recruit links. and adds exact-name shared-rule entries for concrete parameterized variants found in faction profiles. Faction catalogues should link each displayed keyword variant to its exact-name shared rule using infoLinks of type="rule". The card-data spelling "Poisoned (X+)" is supported as an alias of the core-rulebook Poison rule. Unit-specific abilities and boosts remain in faction catalogues.</readme>
   <publications>
     <publication name="Ravaged Star community data (Veil-Touched v0.9.2)" id="rs000000-0000-4000-8000-0000000003fe" publisherUrl="https://ravagedstar.com" />
@@ -89,9 +89,9 @@ Designer's Note: This can cause the target unit to become shaken before any Clos
       <description>Counts as X models for the purposes of transports.</description>
     </rule>
     <rule name="Character" id="rs000000-0000-4000-8000-000000000609" hidden="false">
-      <description>A unit with this special rule gains Stealth (6”) while within 3” of a friendly unit with at least 3 models.
+      <description>A unit with this special rule gains Stealth (6") while within 3” of a friendly unit with at least 3 models.
 
-If this unit already had the Stealth special rule, it gains the Stealth (3”) special rule instead.</description>
+If this unit already had the Stealth special rule, it gains the Stealth (3") special rule instead.</description>
     </rule>
     <rule name="Close Formation" id="rs000000-0000-4000-8000-00000000060a" hidden="false">
       <description>Models in this unit must maintain a Coherency of 1” of the unit leader rather than the usual 3”.</description>
@@ -640,7 +640,7 @@ If the unit had a Wounds of 3 and you were returning 4 wounds worth of models, y
     <rule name="Stealth (12&quot;)" id="rs000000-0000-4000-8000-000000001107" hidden="false">
       <description>This unit cannot be targeted by ranged weapons or attacks more than 12” away.
 
-Enemy units that target this unit within X” worsen the Accuracy of all ranged weapons by 2.</description>
+Enemy units that target this unit within 12” worsen the Accuracy of all ranged weapons by 2.</description>
     </rule>
     <rule name="Explodes (1&quot;)" id="rs000000-0000-4000-8000-000000001108" hidden="false">
       <description>When a model from this unit is destroyed, before removing the model roll a number of d10s equal to the Wounds of that model.
@@ -660,7 +660,7 @@ If the exploding model has the Huge special rule, increase the Damage to 2 and t
     <rule name="Stealth (3&quot;)" id="rs000000-0000-4000-8000-00000000110b" hidden="false">
       <description>This unit cannot be targeted by ranged weapons or attacks more than 3” away.
 
-Enemy units that target this unit within X” worsen the Accuracy of all ranged weapons by 2.</description>
+Enemy units that target this unit within 3” worsen the Accuracy of all ranged weapons by 2.</description>
     </rule>
     <rule name="Bulky (4)" id="rs000000-0000-4000-8000-00000000110c" hidden="false">
       <description>Counts as 4 models for the purposes of transports.</description>
@@ -769,6 +769,11 @@ If both players have units with Scout, then roll-off. Starting with the winner o
     </rule>
     <rule name="Target Lock (36&quot;)" id="rs000000-0000-4000-8000-000000001a0f" hidden="false">
       <description>(Aura) All friendly units' ranged weapons gain the Ignores Cover special rule when targeting units that are affected by this aura, as long as the unit leader from this unit can see the target units.</description>
+    </rule>
+      <rule name="Stealth (6&quot;)" id="70e0bb7d-4738-515e-a7ec-25085ae703e33" hidden="false">
+      <description>This unit cannot be targeted by ranged weapons or attacks more than 6” away.
+
+Enemy units that target this unit within 6” worsen the Accuracy of all ranged weapons by 2.</description>
     </rule>
   </sharedRules>
 </gameSystem>
