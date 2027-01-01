@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='UTF-8'?>
-<catalogue xmlns="http://www.battlescribe.net/schema/catalogueSchema" name="Immari" id="rs000000-0000-4000-8000-000000000004" battleScribeVersion="2.03" gameSystemId="rs000000-0000-4000-8000-000000000001" gameSystemRevision="10" revision="9" library="false">
+<catalogue xmlns="http://www.battlescribe.net/schema/catalogueSchema" name="Immari" id="rs000000-0000-4000-8000-000000000004" battleScribeVersion="2.03" gameSystemId="rs000000-0000-4000-8000-000000000001" gameSystemRevision="10" revision="10" library="false">
   <entryLinks>
     <entryLink name="General Alaghast Tarkonn" id="rs000000-0000-4000-8000-000000001301" hidden="false" import="true" targetId="rs000000-0000-4000-8000-000000001300" type="selectionEntry" />
     <entryLink name="Colonel Beauburron Trax" id="rs000000-0000-4000-8000-000000001316" hidden="false" import="true" targetId="rs000000-0000-4000-8000-000000001315" type="selectionEntry" />
@@ -1524,87 +1524,95 @@ Boost 3: All Ranged Weapons gain Close Volley, but lose Point Blank (if they hav
       <costs>
         <cost name="pts" typeId="rs000000-0000-4000-8000-0000000003e8" value="100" />
       </costs>
-      <selectionEntryGroups>
-        <selectionEntryGroup name="Weapon Selection" id="rs000000-0000-4000-8000-00000000254b" hidden="false" collective="false" import="true">
+            <selectionEntryGroups>
+        <selectionEntryGroup name="Right Hand Weapon" id="rs000000-0000-4000-8000-00000000254b" hidden="false" collective="false" import="true">
           <constraints>
-            <constraint field="selections" scope="parent" value="2.0" percentValue="false" shared="false" includeChildSelections="true" includeChildForces="false" id="rs000000-0000-4000-8000-00000000254c" type="min" />
-            <constraint field="selections" scope="parent" value="2.0" percentValue="false" shared="false" includeChildSelections="true" includeChildForces="false" id="rs000000-0000-4000-8000-00000000254d" type="max" />
+            <constraint field="selections" scope="parent" value="1.0" percentValue="false" shared="false" includeChildSelections="true" includeChildForces="false" id="rs000000-0000-4000-8000-00000000254c" type="min" />
+            <constraint field="selections" scope="parent" value="1.0" percentValue="false" shared="false" includeChildSelections="true" includeChildForces="false" id="rs000000-0000-4000-8000-00000000254d" type="max" />
+          </constraints>
+          <selectionEntries>
+            <selectionEntry name="Armor Piercing Cannon" id="rs000000-0000-4000-8000-00000000253f" hidden="false" collective="false" import="true" type="upgrade">
+                          <profiles>
+            <profile name="Armor Piercing Cannon" id="rs000000-0000-4000-8000-000000001464" hidden="false" typeId="rs000000-0000-4000-8000-0000000003ea" typeName="Weapon">
+                      <characteristics>
+                        <characteristic name="RNG" typeId="rs000000-0000-4000-8000-0000000003f7">8</characteristic>
+                        <characteristic name="ATT" typeId="rs000000-0000-4000-8000-0000000003f8">3</characteristic>
+                        <characteristic name="ACC" typeId="rs000000-0000-4000-8000-0000000003f9">4</characteristic>
+                        <characteristic name="AP" typeId="rs000000-0000-4000-8000-0000000003fa">0</characteristic>
+                        <characteristic name="DMG" typeId="rs000000-0000-4000-8000-0000000003fb">3</characteristic>
+                        <characteristic name="Special Rules" typeId="rs000000-0000-4000-8000-0000000003fc">Anti-Armor (8+); Piercing (8+, 3); Point Blank (1)</characteristic>
+                      </characteristics>
+                    </profile>
+                          </profiles>
+                          <infoLinks>
+                          <infoLink name="Anti-Armor (8+)" id="rs000000-0000-4000-8000-000000002545" hidden="false" targetId="be3d5976-9859-580f-a9fc-96f6130c7e30" type="rule" />
+                          <infoLink name="Piercing (8+, 3)" id="rs000000-0000-4000-8000-000000002546" hidden="false" targetId="bba2b453-b611-5417-a26c-f7b975bde9f8" type="rule" />
+                          <infoLink name="Point Blank (1)" id="rs000000-0000-4000-8000-000000002547" hidden="false" targetId="bf31031d-7517-5377-b511-0269834dcea7" type="rule" />
+                          </infoLinks>
+                        </selectionEntry>
+            <selectionEntry name="Hellfire Cannon" id="rs000000-0000-4000-8000-00000000253e" hidden="false" collective="false" import="true" type="upgrade">
+                          <profiles>
+            <profile name="Hellfire Cannon" id="rs000000-0000-4000-8000-000000001463" hidden="false" typeId="rs000000-0000-4000-8000-0000000003ea" typeName="Weapon">
+                      <characteristics>
+                        <characteristic name="RNG" typeId="rs000000-0000-4000-8000-0000000003f7">8</characteristic>
+                        <characteristic name="ATT" typeId="rs000000-0000-4000-8000-0000000003f8">5</characteristic>
+                        <characteristic name="ACC" typeId="rs000000-0000-4000-8000-0000000003f9">4</characteristic>
+                        <characteristic name="AP" typeId="rs000000-0000-4000-8000-0000000003fa">2</characteristic>
+                        <characteristic name="DMG" typeId="rs000000-0000-4000-8000-0000000003fb">1</characteristic>
+                        <characteristic name="Special Rules" typeId="rs000000-0000-4000-8000-0000000003fc">Reaping (8+, 2); Point Blank (5)</characteristic>
+                      </characteristics>
+                    </profile>
+                          </profiles>
+                          <infoLinks>
+                          <infoLink name="Reaping (8+, 2)" id="rs000000-0000-4000-8000-000000002543" hidden="false" targetId="076344b9-4758-5ca2-8507-25f73a279ee7" type="rule" />
+                          <infoLink name="Point Blank (5)" id="rs000000-0000-4000-8000-000000002544" hidden="false" targetId="0e24ec46-6ee6-5912-aadf-a0e8215bbb09" type="rule" />
+                          </infoLinks>
+                        </selectionEntry>
+          </selectionEntries>
+        </selectionEntryGroup>
+        <selectionEntryGroup name="Left Hand Weapon" id="8f04ef13-0f95-4f1c-bd6e-2b6419a25501" hidden="false" collective="false" import="true">
+          <constraints>
+            <constraint field="selections" scope="parent" value="1.0" percentValue="false" shared="false" includeChildSelections="true" includeChildForces="false" id="8f04ef13-0f95-4f1c-bd6e-2b6419a25502" type="min" />
+            <constraint field="selections" scope="parent" value="1.0" percentValue="false" shared="false" includeChildSelections="true" includeChildForces="false" id="8f04ef13-0f95-4f1c-bd6e-2b6419a25503" type="max" />
           </constraints>
           <selectionEntries>
             <selectionEntry name="Diplomatic Immunity" id="rs000000-0000-4000-8000-00000000253d" hidden="false" collective="false" import="true" type="upgrade">
-              <profiles>
-<profile name="Diplomatic Immunity" id="rs000000-0000-4000-8000-000000001462" hidden="false" typeId="rs000000-0000-4000-8000-0000000003ea" typeName="Weapon">
-          <characteristics>
-            <characteristic name="RNG" typeId="rs000000-0000-4000-8000-0000000003f7">M</characteristic>
-            <characteristic name="ATT" typeId="rs000000-0000-4000-8000-0000000003f8">3</characteristic>
-            <characteristic name="ACC" typeId="rs000000-0000-4000-8000-0000000003f9">4</characteristic>
-            <characteristic name="AP" typeId="rs000000-0000-4000-8000-0000000003fa">2</characteristic>
-            <characteristic name="DMG" typeId="rs000000-0000-4000-8000-0000000003fb">3</characteristic>
-            <characteristic name="Special Rules" typeId="rs000000-0000-4000-8000-0000000003fc">Piercing (8+, 4); Crushing (8+, 4)</characteristic>
-          </characteristics>
-        </profile>
-              </profiles>
-              <infoLinks>
-              <infoLink name="Piercing (8+, 4)" id="rs000000-0000-4000-8000-000000002541" hidden="false" targetId="384f3c90-9dde-5958-9449-d116267fc667" type="rule" />
-              <infoLink name="Crushing (8+, 4)" id="rs000000-0000-4000-8000-000000002542" hidden="false" targetId="0c02a9c1-1982-5ef3-a596-893a82e4c9e9" type="rule" />
-              </infoLinks>
-            </selectionEntry>
-            <selectionEntry name="Hellfire Cannon" id="rs000000-0000-4000-8000-00000000253e" hidden="false" collective="false" import="true" type="upgrade">
-              <profiles>
-<profile name="Hellfire Cannon" id="rs000000-0000-4000-8000-000000001463" hidden="false" typeId="rs000000-0000-4000-8000-0000000003ea" typeName="Weapon">
-          <characteristics>
-            <characteristic name="RNG" typeId="rs000000-0000-4000-8000-0000000003f7">8</characteristic>
-            <characteristic name="ATT" typeId="rs000000-0000-4000-8000-0000000003f8">5</characteristic>
-            <characteristic name="ACC" typeId="rs000000-0000-4000-8000-0000000003f9">4</characteristic>
-            <characteristic name="AP" typeId="rs000000-0000-4000-8000-0000000003fa">2</characteristic>
-            <characteristic name="DMG" typeId="rs000000-0000-4000-8000-0000000003fb">1</characteristic>
-            <characteristic name="Special Rules" typeId="rs000000-0000-4000-8000-0000000003fc">Reaping (8+, 2); Point Blank (5)</characteristic>
-          </characteristics>
-        </profile>
-              </profiles>
-              <infoLinks>
-              <infoLink name="Reaping (8+, 2)" id="rs000000-0000-4000-8000-000000002543" hidden="false" targetId="076344b9-4758-5ca2-8507-25f73a279ee7" type="rule" />
-              <infoLink name="Point Blank (5)" id="rs000000-0000-4000-8000-000000002544" hidden="false" targetId="0e24ec46-6ee6-5912-aadf-a0e8215bbb09" type="rule" />
-              </infoLinks>
-            </selectionEntry>
-            <selectionEntry name="Armor Piercing Cannon" id="rs000000-0000-4000-8000-00000000253f" hidden="false" collective="false" import="true" type="upgrade">
-              <profiles>
-<profile name="Armor Piercing Cannon" id="rs000000-0000-4000-8000-000000001464" hidden="false" typeId="rs000000-0000-4000-8000-0000000003ea" typeName="Weapon">
-          <characteristics>
-            <characteristic name="RNG" typeId="rs000000-0000-4000-8000-0000000003f7">8</characteristic>
-            <characteristic name="ATT" typeId="rs000000-0000-4000-8000-0000000003f8">3</characteristic>
-            <characteristic name="ACC" typeId="rs000000-0000-4000-8000-0000000003f9">4</characteristic>
-            <characteristic name="AP" typeId="rs000000-0000-4000-8000-0000000003fa">0</characteristic>
-            <characteristic name="DMG" typeId="rs000000-0000-4000-8000-0000000003fb">3</characteristic>
-            <characteristic name="Special Rules" typeId="rs000000-0000-4000-8000-0000000003fc">Anti-Armor (8+); Piercing (8+, 3); Point Blank (1)</characteristic>
-          </characteristics>
-        </profile>
-              </profiles>
-              <infoLinks>
-              <infoLink name="Anti-Armor (8+)" id="rs000000-0000-4000-8000-000000002545" hidden="false" targetId="be3d5976-9859-580f-a9fc-96f6130c7e30" type="rule" />
-              <infoLink name="Piercing (8+, 3)" id="rs000000-0000-4000-8000-000000002546" hidden="false" targetId="bba2b453-b611-5417-a26c-f7b975bde9f8" type="rule" />
-              <infoLink name="Point Blank (1)" id="rs000000-0000-4000-8000-000000002547" hidden="false" targetId="bf31031d-7517-5377-b511-0269834dcea7" type="rule" />
-              </infoLinks>
-            </selectionEntry>
+                          <profiles>
+            <profile name="Diplomatic Immunity" id="rs000000-0000-4000-8000-000000001462" hidden="false" typeId="rs000000-0000-4000-8000-0000000003ea" typeName="Weapon">
+                      <characteristics>
+                        <characteristic name="RNG" typeId="rs000000-0000-4000-8000-0000000003f7">M</characteristic>
+                        <characteristic name="ATT" typeId="rs000000-0000-4000-8000-0000000003f8">3</characteristic>
+                        <characteristic name="ACC" typeId="rs000000-0000-4000-8000-0000000003f9">4</characteristic>
+                        <characteristic name="AP" typeId="rs000000-0000-4000-8000-0000000003fa">2</characteristic>
+                        <characteristic name="DMG" typeId="rs000000-0000-4000-8000-0000000003fb">3</characteristic>
+                        <characteristic name="Special Rules" typeId="rs000000-0000-4000-8000-0000000003fc">Piercing (8+, 4); Crushing (8+, 4)</characteristic>
+                      </characteristics>
+                    </profile>
+                          </profiles>
+                          <infoLinks>
+                          <infoLink name="Piercing (8+, 4)" id="rs000000-0000-4000-8000-000000002541" hidden="false" targetId="384f3c90-9dde-5958-9449-d116267fc667" type="rule" />
+                          <infoLink name="Crushing (8+, 4)" id="rs000000-0000-4000-8000-000000002542" hidden="false" targetId="0c02a9c1-1982-5ef3-a596-893a82e4c9e9" type="rule" />
+                          </infoLinks>
+                        </selectionEntry>
             <selectionEntry name="Focused Precision Laser" id="rs000000-0000-4000-8000-000000002540" hidden="false" collective="false" import="true" type="upgrade">
-              <profiles>
-<profile name="Focused Precision Laser" id="rs000000-0000-4000-8000-000000001465" hidden="false" typeId="rs000000-0000-4000-8000-0000000003ea" typeName="Weapon">
-          <characteristics>
-            <characteristic name="RNG" typeId="rs000000-0000-4000-8000-0000000003f7">8</characteristic>
-            <characteristic name="ATT" typeId="rs000000-0000-4000-8000-0000000003f8">1</characteristic>
-            <characteristic name="ACC" typeId="rs000000-0000-4000-8000-0000000003f9">4</characteristic>
-            <characteristic name="AP" typeId="rs000000-0000-4000-8000-0000000003fa">2</characteristic>
-            <characteristic name="DMG" typeId="rs000000-0000-4000-8000-0000000003fb">5</characteristic>
-            <characteristic name="Special Rules" typeId="rs000000-0000-4000-8000-0000000003fc">Anti-Armor (8+); Piercing (8+, 5); Sniper</characteristic>
-          </characteristics>
-        </profile>
-              </profiles>
-              <infoLinks>
-              <infoLink name="Anti-Armor (8+)" id="rs000000-0000-4000-8000-000000002548" hidden="false" targetId="be3d5976-9859-580f-a9fc-96f6130c7e30" type="rule" />
-              <infoLink name="Piercing (8+, 5)" id="rs000000-0000-4000-8000-000000002549" hidden="false" targetId="rs000000-0000-4000-8000-000000001a09" type="rule" />
-              <infoLink name="Sniper" id="rs000000-0000-4000-8000-00000000254a" hidden="false" targetId="rs000000-0000-4000-8000-00000000062b" type="rule" />
-              </infoLinks>
-            </selectionEntry>
+                          <profiles>
+            <profile name="Focused Precision Laser" id="rs000000-0000-4000-8000-000000001465" hidden="false" typeId="rs000000-0000-4000-8000-0000000003ea" typeName="Weapon">
+                      <characteristics>
+                        <characteristic name="RNG" typeId="rs000000-0000-4000-8000-0000000003f7">8</characteristic>
+                        <characteristic name="ATT" typeId="rs000000-0000-4000-8000-0000000003f8">1</characteristic>
+                        <characteristic name="ACC" typeId="rs000000-0000-4000-8000-0000000003f9">4</characteristic>
+                        <characteristic name="AP" typeId="rs000000-0000-4000-8000-0000000003fa">2</characteristic>
+                        <characteristic name="DMG" typeId="rs000000-0000-4000-8000-0000000003fb">5</characteristic>
+                        <characteristic name="Special Rules" typeId="rs000000-0000-4000-8000-0000000003fc">Anti-Armor (8+); Piercing (8+, 5); Sniper</characteristic>
+                      </characteristics>
+                    </profile>
+                          </profiles>
+                          <infoLinks>
+                          <infoLink name="Anti-Armor (8+)" id="rs000000-0000-4000-8000-000000002548" hidden="false" targetId="be3d5976-9859-580f-a9fc-96f6130c7e30" type="rule" />
+                          <infoLink name="Piercing (8+, 5)" id="rs000000-0000-4000-8000-000000002549" hidden="false" targetId="rs000000-0000-4000-8000-000000001a09" type="rule" />
+                          <infoLink name="Sniper" id="rs000000-0000-4000-8000-00000000254a" hidden="false" targetId="rs000000-0000-4000-8000-00000000062b" type="rule" />
+                          </infoLinks>
+                        </selectionEntry>
           </selectionEntries>
         </selectionEntryGroup>
       </selectionEntryGroups>
