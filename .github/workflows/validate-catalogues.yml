@@ -1,0 +1,37 @@
+name: Validate Ravaged Star Catalogues
+
+on:
+  push:
+    branches:
+      - main
+    paths:
+      - "*.gst"
+      - "*_rules.cat"
+      - "validate_catalogues.py"
+      - ".github/workflows/validate-catalogues.yml"
+  pull_request:
+    paths:
+      - "*.gst"
+      - "*_rules.cat"
+      - "validate_catalogues.py"
+      - ".github/workflows/validate-catalogues.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    name: Validate catalogue structure and references
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v7
+
+      - name: Set up Python
+        uses: actions/setup-python@v7
+        with:
+          python-version: "3.13"
+
+      - name: Validate all faction catalogues
+        run: python validate_catalogues.py
